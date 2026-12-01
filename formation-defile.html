@@ -389,6 +389,12 @@
   .checkin-icon{ font-size:2.6rem; line-height:1; margin-bottom:8px; }
   .checkin-card h2{ margin:0 0 8px 0; font-size:1.25rem; color: var(--jaune); }
   .checkin-card p{ margin:0 0 6px 0; color: var(--creme); font-size:0.9rem; line-height:1.5; white-space:pre-line; }
+
+  /* ---------- Vivier : musiciens sans place ---------- */
+  #vivier-open-btn.in-vivier{ border-color: var(--orange); color: var(--orange); }
+  .vivier-card-select{ margin-top:12px; }
+  .vivier-card-note{ color: var(--slate); font-size:0.8rem; line-height:1.5; margin:0 0 4px 0; }
+  .vivier-row small{ color: var(--slate); margin-left:6px; }
 </style>
 </head>
 <body>
@@ -539,6 +545,14 @@
       </div>
     </div>
 
+    <div id="vivier-block" style="display:none;">
+      <p class="panel-title">VIVIER (SANS PLACE) <span id="vivier-total"></span></p>
+      <div id="vivier-counts" class="instrument-stats" style="margin:0 0 10px 0;"></div>
+      <div class="roster-list" id="vivier-list"></div>
+      <button class="btn btn-clear" id="vivier-clear-btn" style="display:none;">Vider le vivier</button>
+      <p class="empty-msg" style="margin-top:8px; color:var(--slate); font-size:0.75rem; line-height:1.5;">Les musiciens s'inscrivent eux-mêmes ici quand ils ne trouvent pas de place. Ils en sortent automatiquement dès qu'ils réservent une place ou que tu les places toi-même.</p>
+    </div>
+
     <div id="roster-block" style="display:none;">
       <p class="panel-title">MUSICIENS AUTORISÉS</p>
       <input type="text" id="roster-search-input" placeholder="Rechercher un musicien à retirer…" autocomplete="off" style="margin-bottom:8px;">
@@ -621,6 +635,7 @@
     <div class="main-header">
       <h2>Formation — vue de dessus</h2>
       <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
+        <button class="btn btn-secondary" id="vivier-open-btn" style="width:auto; margin-top:0; padding:7px 14px; font-size:0.8rem; display:none;">🙋 Pas de place ?</button>
         <button class="btn btn-secondary" id="condensed-btn" style="width:auto; margin-top:0; padding:7px 14px; font-size:0.8rem; display:none;">👥 Plan des présents</button>
         <div class="zoom-control">
           <button class="zoom-btn" id="zoom-out-btn" title="Dézoomer" aria-label="Dézoomer">−</button>
@@ -637,6 +652,10 @@
       </div>
     </div>
   </div>
+</div>
+
+<div class="checkin-overlay" id="vivier-overlay">
+  <div class="checkin-card" id="vivier-card"></div>
 </div>
 
 <div class="toast" id="toast"></div>
@@ -927,6 +946,7 @@ const isFreeRow = r => Number(r) > FREE_BASE;
 const seatTitle = (r,c) => isFreeRow(r) ? 'Silhouette libre' : ('Rangée ' + r + ', position ' + c);
 const seatWhere = p => isFreeRow(p.r) ? 'une silhouette libre' : ('rangée ' + p.r + ', position ' + p.c);
 let roster = []; // array of authorized full names
+let vivier = [];  // musiciens sans place : [{ name, instrument, date }]
 let rowLabels = {}; // { "5": "Tambours chan", "12": "Konk" }
 let photoMap = {}; // { "jean dupont": "https://.../photos/jean-dupont.jpg" }
 let paradeDate = ''; // date du défilé au format ISO (YYYY-MM-DD), gérée par l'organisateur
@@ -1151,6 +1171,7 @@ async function loadAllData(){
     fiveRows = new Set((Array.isArray(data.five) ? data.five : []).map(Number));
     fiveShift = (data.fiveShift && typeof data.fiveShift === 'object') ? data.fiveShift : {};
     roster = data.roster || [];
+    vivier = Array.isArray(data.vivier) ? data.vivier : [];
     rowLabels = data.labels || {};
     if(typeof data.rows === 'number' && data.rows > 0) ROWS = data.rows;
     applyRowInstruments();
@@ -1172,6 +1193,7 @@ async function loadAllData(){
     fiveRows = new Set();
     fiveShift = {};
     roster = [];
+    vivier = [];
     rowLabels = {};
     confirmed = {};
     dayPlan = {};
@@ -1508,6 +1530,7 @@ function refreshAll(){
   freeList.forEach(f => refreshCell(FREE_BASE + f.id, 1));
   updateStats();
   applyCondensedLayout();
+  updateVivierUi();
 }
 
 function updateStats(){
@@ -2020,6 +2043,140 @@ document.getElementById('reset-confirm-btn').addEventListener('click', async () 
 // ------------------------------------------------------------
 // Chargement initial de la grille
 // ------------------------------------------------------------
+// ------------------------------------------------------------
+// Vivier : les musiciens sans place s'y inscrivent avec leur instrument ;
+// l'organisateur voit la liste (et le décompte par instrument) pour décider
+// des lignes à ajouter. Sortie automatique dès qu'une place est obtenue.
+// ------------------------------------------------------------
+function instrOptionsHtml(selected, placeholder){
+  return '<option value="">' + placeholder + '</option>' +
+    Object.keys(sectionLabel).map(k => `<option value="${k}" ${k === selected ? 'selected' : ''}>${sectionLabel[k]}</option>`).join('');
+}
+
+function myVivierEntry(){
+  if(!currentUserName) return null;
+  const k = normalizeName(currentUserName);
+  return vivier.find(v => normalizeName(v.name) === k) || null;
+}
+
+function updateVivierUi(){
+  const btn = document.getElementById('vivier-open-btn');
+  const block = document.getElementById('vivier-block');
+  if(!btn || !block) return;
+  if(isOrganizer){
+    btn.style.display = 'none';
+    block.style.display = 'block';
+    renderVivierOrga();
+    return;
+  }
+  block.style.display = 'none';
+  if(!currentUserName){ btn.style.display = 'none'; return; }
+  const mine = myVivierEntry();
+  if(findUserPosition() && !mine){ btn.style.display = 'none'; closeVivierModal(); return; }
+  btn.style.display = '';
+  btn.textContent = mine ? ('🙋 Dans le vivier' + (mine.instrument ? ' (' + (sectionLabel[mine.instrument] || mine.instrument) + ')' : '')) : '🙋 Pas de place ?';
+  btn.classList.toggle('in-vivier', !!mine);
+  if(document.getElementById('vivier-overlay').style.display === 'flex') renderVivierModal();
+}
+
+function renderVivierOrga(){
+  const box = document.getElementById('vivier-list');
+  const countsBox = document.getElementById('vivier-counts');
+  const clearBtn = document.getElementById('vivier-clear-btn');
+  document.getElementById('vivier-total').textContent = vivier.length ? '· ' + vivier.length : '';
+  if(!vivier.length){
+    box.innerHTML = '<p class="empty-msg">Personne dans le vivier pour l\'instant.</p>';
+    countsBox.innerHTML = '';
+    clearBtn.style.display = 'none';
+    return;
+  }
+  clearBtn.style.display = '';
+  const counts = {};
+  vivier.forEach(v => { counts[v.instrument] = (counts[v.instrument] || 0) + 1; });
+  countsBox.innerHTML = Object.keys(sectionLabel).filter(k => counts[k]).map(k => `
+    <div class="instrument-stat-row">
+      <span class="instrument-stat-left"><span class="dot" style="background:var(${sectionColorVar[k]})"></span>${sectionLabel[k]}</span>
+      <span class="num-small">${counts[k]}</span>
+    </div>`).join('');
+  box.innerHTML = vivier.map(v => `
+    <div class="roster-row vivier-row">
+      <span>${esc(v.name)}<small>${esc(sectionLabel[v.instrument] || v.instrument || '')}</small></span>
+      <button class="vivier-remove" data-vname="${esc(v.name)}" title="Retirer du vivier">✕</button>
+    </div>`).join('');
+  box.querySelectorAll('.vivier-remove').forEach(b => {
+    b.addEventListener('click', async () => {
+      const name = b.dataset.vname;
+      if(!confirm(`Retirer "${name}" du vivier ?`)) return;
+      try {
+        const res = await apiPost({ action:'removeVivier', name, password: organizerPassword });
+        if(res.ok){ await loadAllData(); refreshAll(); showToast('Retiré du vivier.'); }
+        else showToast(res.error || 'Erreur, réessaie.');
+      } catch(err){ showToast('Erreur réseau, réessaie.'); }
+    });
+  });
+}
+
+document.getElementById('vivier-clear-btn').addEventListener('click', async () => {
+  if(!confirm(`Vider tout le vivier (${vivier.length} personne${vivier.length > 1 ? 's' : ''}) ?`)) return;
+  try {
+    const res = await apiPost({ action:'clearVivier', password: organizerPassword });
+    if(res.ok){ await loadAllData(); refreshAll(); showToast('Vivier vidé.'); }
+    else showToast(res.error || 'Erreur, réessaie.');
+  } catch(err){ showToast('Erreur réseau, réessaie.'); }
+});
+
+function openVivierModal(){
+  document.getElementById('vivier-overlay').style.display = 'flex';
+  renderVivierModal();
+}
+function closeVivierModal(){
+  const ov = document.getElementById('vivier-overlay');
+  if(ov) ov.style.display = 'none';
+}
+
+function renderVivierModal(){
+  const card = document.getElementById('vivier-card');
+  const mine = myVivierEntry();
+  const keep = document.getElementById('vivier-instr');
+  const current = keep ? keep.value : (mine ? mine.instrument : '');
+  card.innerHTML = `
+    <div class="checkin-icon">🙋</div>
+    <h2>${mine ? 'Tu es dans le vivier' : 'Pas de place ?'}</h2>
+    <p class="vivier-card-note">${mine
+      ? 'L\'organisateur sait que tu cherches une place. Tu peux changer ton instrument ci-dessous.'
+      : 'Inscris-toi dans le vivier en précisant ton instrument : l\'organisateur verra combien de places ajouter.'}</p>
+    <select id="vivier-instr" class="vivier-card-select">${instrOptionsHtml(current, '— Ton instrument —')}</select>
+    <button class="btn btn-save" id="vivier-join-btn">${mine ? 'Changer mon instrument' : 'Rejoindre le vivier'}</button>
+    ${mine ? '<button class="btn btn-clear" id="vivier-leave-btn">Me retirer du vivier</button>' : ''}
+    <button class="btn btn-secondary" id="vivier-close-btn">Fermer</button>
+  `;
+  document.getElementById('vivier-close-btn').addEventListener('click', closeVivierModal);
+  document.getElementById('vivier-join-btn').addEventListener('click', async () => {
+    const instrument = document.getElementById('vivier-instr').value;
+    if(!instrument){ showToast('Choisis ton instrument.'); return; }
+    try {
+      const res = await apiPost({ action:'joinVivier', name: currentUserName, code: currentUserCode, instrument });
+      if(res.ok){
+        await loadAllData(); refreshAll();
+        showToast(mine ? 'Instrument mis à jour.' : 'Tu es dans le vivier.');
+        if(!mine) closeVivierModal();
+      } else {
+        await loadAllData(); refreshAll();
+        showToast(res.error || 'Erreur, réessaie.');
+      }
+    } catch(err){ showToast('Erreur réseau, réessaie.'); }
+  });
+  const leave = document.getElementById('vivier-leave-btn');
+  if(leave) leave.addEventListener('click', async () => {
+    try {
+      const res = await apiPost({ action:'leaveVivier', name: currentUserName, code: currentUserCode });
+      if(res.ok){ await loadAllData(); refreshAll(); closeVivierModal(); showToast('Tu es sorti(e) du vivier.'); }
+      else showToast(res.error || 'Erreur, réessaie.');
+    } catch(err){ showToast('Erreur réseau, réessaie.'); }
+  });
+}
+document.getElementById('vivier-open-btn').addEventListener('click', openVivierModal);
+
 async function loadGrid(){
   // Si les données ont déjà été préchargées avec succès avant la connexion
   // (voir preloadRosterDatalist), on évite de refaire un aller-retour complet
@@ -2752,6 +2909,9 @@ function goToGate(){
   document.getElementById('gate-error').textContent = '';
   document.getElementById('orga-inline-login').style.display = 'none';
   document.getElementById('codesec-block').style.display = 'none';
+  closeVivierModal();
+  document.getElementById('vivier-block').style.display = 'none';
+  document.getElementById('vivier-open-btn').style.display = 'none';
   // Répétitions : arrêt du suivi en direct et remise à zéro de l'état
   stopRepLive();
   repStats = null;
@@ -2809,6 +2969,7 @@ async function submitOrgaInline(){
       document.getElementById('rep-block').style.display = 'block';
       updateMyRepDisplay();
       onOrganizerReady();
+      updateVivierUi();
       showToast('Mode organisateur activé.');
     } else {
       document.getElementById('orga-inline-error').textContent = 'Mot de passe incorrect.';
