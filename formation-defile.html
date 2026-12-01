@@ -391,7 +391,15 @@
   .checkin-card p{ margin:0 0 6px 0; color: var(--creme); font-size:0.9rem; line-height:1.5; white-space:pre-line; }
 
   /* ---------- Vivier : musiciens sans place ---------- */
-  #vivier-open-btn.in-vivier{ border-color: var(--orange); color: var(--orange); }
+  #vivier-open-btn{
+    width:auto; margin-top:0; padding:11px 20px; font-size:0.98rem;
+    background: linear-gradient(90deg, var(--orange), var(--jaune)); color: var(--nuit-deep);
+    box-shadow: 0 2px 10px rgba(255,140,61,0.45);
+    animation: viviertPulse 2.2s ease-in-out infinite;
+  }
+  #vivier-open-btn.in-vivier{ background: transparent; border:2px solid var(--orange); color: var(--orange); box-shadow:none; animation:none; }
+  @keyframes viviertPulse{ 0%,100%{ box-shadow:0 2px 10px rgba(255,140,61,0.45), 0 0 0 0 rgba(255,140,61,0.55); } 50%{ box-shadow:0 2px 10px rgba(255,140,61,0.45), 0 0 0 9px rgba(255,140,61,0); } }
+  @media (max-width: 820px){ #vivier-open-btn{ flex:1 1 100%; } }
   .vivier-card-select{ margin-top:12px; }
   .vivier-card-note{ color: var(--slate); font-size:0.8rem; line-height:1.5; margin:0 0 4px 0; }
   .vivier-row small{ color: var(--slate); margin-left:6px; }
@@ -635,7 +643,7 @@
     <div class="main-header">
       <h2>Formation — vue de dessus</h2>
       <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
-        <button class="btn btn-secondary" id="vivier-open-btn" style="width:auto; margin-top:0; padding:7px 14px; font-size:0.8rem; display:none;">🙋 Pas de place ?</button>
+        <button class="btn" id="vivier-open-btn" style="display:none;">🙋 Pas de place ?</button>
         <button class="btn btn-secondary" id="condensed-btn" style="width:auto; margin-top:0; padding:7px 14px; font-size:0.8rem; display:none;">👥 Plan des présents</button>
         <div class="zoom-control">
           <button class="zoom-btn" id="zoom-out-btn" title="Dézoomer" aria-label="Dézoomer">−</button>
