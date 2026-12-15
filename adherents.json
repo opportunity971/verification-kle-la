@@ -2,1441 +2,1729 @@
   "becamel-chrislene": {
     "nom": "BECAMEL",
     "prenom": "Chrislene",
-    "infos": "ElsJNH5xLobalTSz6Z8+L8kxe/NpQofaM5o+ilxc/uCWgm7+E4+i5Tw6x7oH5gSTEM2PblK/WUxoZqjzQaU6owIDqc91KWCLnrGto2C1CM88epS3Vh1EXy3IFRBLR1n2"
+    "musicien": true,
+    "infos": "DdICGClhQcjn+3Ti5HP5Bx85pQoYkQJp2XT4P+dpjXnGFWzuqn/nurcIkUKM1xChVOXjAMLImWxUKlJRJo/f4FNF02pUY6dMWtdTWU9AOM1RsxROElUDt+hUW+GIVCMU"
   },
   "parfait-wilfrid": {
     "nom": "PARFAIT",
     "prenom": "Wilfrid",
-    "infos": "T7w2ZIsyVT3nTVYQTFWhc6NTyda/LmfHLvlS3n23UvOlCaPt4d8O2Ig3q7PCDegW7bcsnF1eBXH7fraf4kPPjHHm8VUhP3AyPHnePBD3ribCMIF9P36g4I/YHbqGe/SH8ZcLxTz2"
+    "musicien": false,
+    "infos": "RJafmQ1JhPvsQY4jV8rCDnGf/E3/J/osMLph0xF4qKYKQkow4CaROslk4doqBTom9bVP9QAwTLk+wPa5lsCvF8IP22RG0uIyPdsqH9FTQggVmm7BV+C8hEvxxzm5W70NDQIT1amj"
   },
   "bariolin-magaly": {
     "nom": "BARIOLIN",
     "prenom": "Magaly",
-    "infos": "v8hN0t6YM/9HeIVyAdnx8rodmBmXN+p86HKlk042ZHxptJGpMhDQXMDECjQV+KW1PoAsAH+IZKkP6vbNXDKcEyX1EFWOag6qt6yNzxjXZxrhw50xkLY4ROI9RPHU24haneEZXHLmr8rv4A=="
+    "musicien": false,
+    "infos": "eiJiGDBDMAGxSDmEdjrW+6iDKJ8bsQ6j6ZVd6PMzy0VRLbPge3ax80t+hSf+wGUK3F3ET/LkDm7/vnzyyQWE2Mxz1J+ycZG4DJkb36IdRB0ef43ramxzjJy6Q0Gkz/XqEDor0aFkW3NmNw=="
   },
   "lerine-ivana": {
     "nom": "LERINE",
     "prenom": "Ivana",
-    "infos": "Qs7KhJVhOH60TV6TaTGXfumTovE7zEKfIWw73akps/l/x/YuX2Rc8/tyqxFz5HttuscAbwdQlVg1y5OefSbay+4W23+Vf3m4v32MEYw="
+    "musicien": true,
+    "infos": "ZnI16Zex0oGhIneOCaucyXId4vL5tHQUw3aikx0oc7I2ChgYX5/B5UxYSnAZcee/bg1izhTVjEl4DVqicRRrZWD3o33D37RiOAsJyIE="
   },
   "miatti-joseph": {
     "nom": "MIATTI",
     "prenom": "Joseph",
-    "infos": "HcegH3ovc4v33frMY4HIQkErIqUpkR1Bs5EGXeaLl7UqjzSvDI8gci2UCiMCFVgKp23uX/JwAe9Iej7M1heaists8+uSgv3VxwZxE93QN+Clu2Ea5xG/6ce8tcN/qkquOlo/WtNne3oYpyO2Qw+aEw=="
+    "musicien": true,
+    "infos": "nbQ0N6QVI2ovA34i+rUg/dG6IHGR9602wjcx1ANSgIImq+z0wAp+NShkk4REKVr4zB79+/2uTLY66H92flmkHYeiWAX+wBvXr5adZ31avteenunRnw9160zYezUpDcNZOiv9PdLxlU9T31XdVRmvAQ=="
   },
   "gedeon-premilia": {
     "nom": "GEDEON",
     "prenom": "Premilia",
-    "infos": "Gw5z4FPS2tHw6vnXbKEL20D6NQlFHktTXClK3MqVmWoD4Nh2OYYSYiP3wbRK9QsB4KYuqmsffhxpPG0kAcgU31oivoX/rgWrDINKnqkzaxh1TgvtI7/bxRYKwBVd6/sj0ZLK9HKMWrZO"
+    "musicien": false,
+    "infos": "W0abk05Imn9Fxyae62Skh21zGvprscOlrWCv+DC7OJ9qZpinPUNLngh0U53MZI9myuHzZCtgdQzqvOV9H5nAm2d+Bp6huzzmYDRqBM9xAzN4ELJue0cVpTBRaTadZhunZqxj8LIgeGEg"
   },
   "andenas-kelly": {
     "nom": "ANDENAS",
     "prenom": "Kelly",
-    "infos": "EAAlghECCHPLD0xMpEXPGsKuMc5Vt3WrH+1qz5SqMAj9tlc21zZuZ4f3CHARUr5WJLR0KdsY8asqQ3Ib8/ePDTzbXl9OD50qNhLgEV+VepTjSYXKTcSQTXantE1cu8KTME3tliuzjuPRn0w="
+    "musicien": false,
+    "infos": "fB9TR4z/yI0cyNB03nWCiWShtR8mzqX/SiF9zZBDgGSOa4OqrDBimADGmYiUZXKCNe3Y8vuDTxWaJJw1NimeZeERTFfPALQkOlvXpKSCzCAIJOEP/MVFQ4X5Y0nQ+6NTUiQS1kzcK4WTKoc="
   },
   "bernari-jocelyne": {
     "nom": "BERNARI",
     "prenom": "Jocelyne",
-    "infos": "nJXvFbi+QrWVjT5BLC0ZmKWFrLH3O9V3aWPsVBZsmlOEmAYWf3Ql4Fg6pgaep6aNt/eh3fPVYdXCGQCzVMOKTeBJ7Oe9yGMOplhJm70I3NFHl+W1YcpMrrUZ1ryrQl07w3LSbtFSMYCcOjSa"
+    "musicien": false,
+    "infos": "ChYupNXSKOLaKPCqHuJx0Mx7YancsGCLW/pMTtGUTE0sE8UWPTnou1tQxF3J8lVEhWui0mZdMJ9MU6ybeQ3VZvo/7255NhTA6ycUUYCTT2pv9+Uj+wsm1mPmmtlxm/ToOtHPsEGm9JjEM8SW"
   },
   "chabrol-philippe": {
     "nom": "CHABROL",
     "prenom": "PHILIPPE",
-    "infos": "0SkD4avk9eI38fR5jjnJI0tGC9xhvTr44WIcelPcpm4L1S/k57I6T7db2erWQYu/o498VIKB974u/iJguo/3577VcMnkjT+I8ktlR4d+x7cZnURR/lSCAA5c7gEBsesOuTzTNXMCd3r1L2jGfA=="
+    "musicien": false,
+    "infos": "7Ix04DidZpumbVOmKgls70Wx/aFcKhjZe7nrahq6B7SGfouXyPWz7RWroQEfVF5ArdrbJqleiz0w+O8shcA4zWfQXt68wsEONLCWeJmXDDU7i+U3B8UK7u59mo2y1HzCmuxUgpy1EQ9ypxp48Q=="
   },
   "chelmons-aimee": {
     "nom": "CHELMONS",
     "prenom": "Aimée",
-    "infos": "X83OR6Th0Lk8DYP3E4LS4YAh1sZXdda1enYkz2e9uROABru74dKnHy6FagMD+lVVzWvHz76ZvM56HnwM5tJSKLHT+/esCGv1Brw3xT6TJd05cInhDAgikXfbDlWBAqEkkesnU1V+y0o0fFquUgLVFw=="
+    "musicien": true,
+    "infos": "6TUfu2GnMugwLhK+qnd50ZJg1vrm1F0smBXaLxQkGR8sfKwyQilQAzAb0ICJWxCDot6yod6/MYOL4C5Ee+LuSI35iRQqByDMS7ZWlFswaou8QrMpH0xePqY2L+1qPNsAglz8kiUSlxeg7b9HjDDFFw=="
   },
   "curier-m-samuel": {
     "nom": "CURIER",
     "prenom": "M. Samuel",
-    "infos": "9aQK6aD+FVUt4AgxEKk0PpR47s7yydUYsE3lNnRxyn9UXdz9rsNzcR/LEGPe3Sk7J2tbGqd7ugUqqFnjdWCUa+l9TgC5LK7FYp+vkezTe2uO3ErRNOjq3r+pu55NzzJgR7TlGpmGtpVBYDw="
+    "musicien": true,
+    "infos": "VyQXL4Xq3KliVWOTmxyiYaLa7ErEx+8CBYBv087aZxE3QkvjjardvoEnmeSovX1jStSn0o3411VazWkVHEA1nUVtjuiiKOVlIavM5dcmH1J6OmdEW8WNzmKlqsVAXtSXl3XWCIH886qhgW4="
   },
   "etenna-mailys": {
     "nom": "ETENNA",
     "prenom": "Mailys",
-    "infos": "o4XMb08kw+z8YRerwbHw0wwVKbAwJqRZww4RXGRb4gMlIPZQgu3AKDC/WB5Nq2ZFv/wqzFX/RmMHuTDc9Ur+XrMzjGqPxXvX0oaefIc="
+    "musicien": false,
+    "infos": "ECaE3ojTcQbid1VbEpmS85gcQJElO2H0qNIETAeDxNT/A6UnxeGM6NExpiS62JPHlHmlF0VlY07cLTcIHqofne2jSrRYvjTTh4zckqc="
   },
   "forestal-stecee": {
     "nom": "FORESTAL",
     "prenom": "Stecee",
-    "infos": "qwrao7P9H+q0l+vtvXCEXCr8DymlkPahdHY81xzFjAPLSdEkppa+MY/mbu93vdhf4aeQNEgsSwaxsHWhSFWJMmfpTHEgxYluZsNZs50jJ7+lIk8D2RpZNuelSF0NUKelPx9dZFS5wD1gh+dmOcs="
+    "musicien": true,
+    "infos": "+5HsFTzirnWBbtzGytdEY6YZc/30yE8SLFVLsdixSxNY+46vshTfgGyXuFapxurQKCjER4P/hJcPdw8+EaIojrQ4FWMa3A/frwNHIC5xkfR5gQlCmdHOXhIuIispScdt1/p570ZTqaV8rzKkEPE="
   },
   "gastin-edeline": {
     "nom": "GASTIN",
     "prenom": "edeline",
-    "infos": "E3x7571H+5im/KbJsBWxq9tBOx1CNMl1RUHOJDUbnm9lAxsil2RXlSXrKqJO8SKJUVgDDQFlFFbk1T0I/ejjnABsQQ8M4mjTNrjZW0A3YO00f/cjg2kE+07IzjZsFjaSJww5mSgbOAPaiSuFeg=="
+    "musicien": false,
+    "infos": "VCa1hN1jKExEYxP1NcFOS8KAoS+TYef4c+ShEYtqh0kX0WfoRYxZftFWfSXjxZdqyZvt/yaq4Z8ixntkjAIbds8Xtjh4+e3h34CtvBsKVyMn/gHMW9UpNj01eb5FScYdtuC2MDHlFmouEBvbWQ=="
   },
   "godard-marianne": {
     "nom": "GODARD",
     "prenom": "Marianne",
-    "infos": "RfMlg0V4REQnSxP5SqBF4JBLoenDptVdcRdGtHVKLNAwTAME2uLIx569MqQkRArBWJ26Np/EChiV6dRy6koVB0HP8sb/nf+qd72tH+4HaC/hnklcAC/pxE9DIbNIY2DXFvQusierTCvlC4UI"
+    "musicien": false,
+    "infos": "XoVgg34bgQvFrAKNnmLPN98hHECfEHNdzVZ/B/bvMKHGpYJ3wn/cXsVqfl2Fh7k9OeUKqakSw822m1uzndNZQH14HZqKdQvDXU3F29lk1YkBmLlW0QoCr2ebHUE0BrEKNtsM5FN/0d5VJcGI"
   },
   "inate-tilda": {
     "nom": "INATE",
     "prenom": "Tilda",
-    "infos": "gjqSdXKg2qj8feqe8dK9M6LUGAh+uggabyARBgJENRAOZf1yR3KN2PWV32lOgKx3C65EvcgI2+YIY3unb7MmmrxzNAvaX/zDJXsOcbp+vC45ew75rnV/SsySudaX4Y5uMq5eWX81taya1Xg="
+    "musicien": true,
+    "infos": "0KRsvqBl/W2hDOtjcKyNnWC7uEbWpEctJWa8Fda1Yo0D3ZoZOpUpi9AkdEdvkNE0TPOfeskFgrRBTSUN8Q6pfnXLnwPe6+ExAvmkhc2QlmnnyzyZXScz11fYzDjU612sntY1SzIZA/jGCB0="
   },
   "jacques-leila": {
     "nom": "JACQUES",
     "prenom": "Leïla",
-    "infos": "MrD8o2yJSO4evUCNjDfkx+PfGzkpSIT/Vfs1ASv5foY1e+tsD6B9IVDF4Nq82u4U2KV3nh35aS5ynUeLmJL35687MQ2I5lYPeSEBO75ddOqmN7Y5I0Bxii+7EYDMcVcE+efPekIpGEYxMlXY"
+    "musicien": false,
+    "infos": "FfWunJbLs+FyvamlBuoTJtAGQIzRxxrMjTSDe1Dzv4+8tiogLDpixG0vs5QfisFbM4PyEfjiW2fzMYJ0xNofENy9OlAhzuAqBfOPPDaVQ3Anu1Y8dAQLwiPXvme0/RdzU2w0m81Bpf6FBpie"
   },
   "lafine-yohan": {
     "nom": "LAFINE",
     "prenom": "Yohan",
-    "infos": "B/3woYzYeqPhK8hkZZavVAAviznIAykzMo9Y8eLdDMw4xUX3xuIFo4kMpnDvXoJsYYMF8pea/cEoPqhszPp51tdmIODPDwA0T1BzUFCNKKK8RN8HDM2yWGGckUNHcDb4b1Qsuyuz92FC188="
+    "musicien": true,
+    "infos": "2VdNID/SyRPrqzqpGMDztiQkxKbpVW61WjFj7Qd0GGj0/dN13x6Gp9XRgMSBIeG17gKbEIVW5PYyGo80Q2dNM4jOB2cFtkHciIfnMk1E7eW8fNo7Jj+ZuF5J8NeTpeUMArK/+us7tRwHjrA="
   },
   "loques-jimmy": {
     "nom": "LOQUES",
     "prenom": "Jimmy",
-    "infos": "oxCyLAuhjn1wlKmGvWz+Za34/47pFZ1ruMtZYCc/PUEeMKp3UKPIUIqpaNf0mc6XBaWij3RLR65R6AdB2GmHO3IVkjaw5BHisYfQd6J9ObNKzjo+6H9SvC/flO1y+S5IbSbRoeLhfzJ6ItdTPTwm5mc="
+    "musicien": true,
+    "infos": "V/CTCe4+arVt1426wD06u2HjzcbrreY/xz8P/Zsl1V2bhV4B8g8szdjvRwazf4ZWBWafL16XphT7ywkbzZvC/C1riuGqipp+oGsadjkqp6EqElWmNiZq0eH2IAQL2TQ8LT2hHJxD1CrdwHbmkDAFD60="
   },
   "nelson-fredline": {
     "nom": "NELSON",
     "prenom": "Fredline",
-    "infos": "J1fVy5qBegQwk5mnjlP2BKfbHD3I+eIwIoUidNggsdFQ9EaHoRCWcMd7Njgc6UDOY1qGTKmBPhoKRgFV0oR+B9J9FmKmb5uG0vaaIDcXn9n3495QLgZ3GhoPrea5DoJE2kr/ormCeAB9cKpSi9o="
+    "musicien": true,
+    "infos": "cjLmtTHtIAs9rKHbbFU0CCDTaUXHLNniYDtnd51ISiPxHRWFyzZHgoniIukUAiOPwuD1uOOATm0t6zRcQiE3JUusdXVfvlKatMQ78emNQ9XTJgHNRuvL9hCpD/IiNuG4Pyrcg6z2UgOHaxUibhg="
   },
   "oualli-willy-joel": {
     "nom": "OUALLI",
     "prenom": "Willy-Joel",
-    "infos": "LOUIStXUW8C4TkJlkgZbN1piLio5FV8NostwM0skMJBFkRJ3l3y/vdf9gKgGLvMcnkTGnDKEptl+QiKoLy8xpOiQhyVPGdDGcvLdq+HpH/nDwzmVLsxNloY+eAFp0vpVfIvK1UDV8l9JkA=="
+    "musicien": true,
+    "infos": "/KEN/VfFXxpf6quEhrqTXGTGESVtaw8QIt4OZ6MTZ9fyW5BP4/Smr9ijonq8/QasjA8EFuOxdl+k67bhN7biny2vj6U3nwSxxuPVFZ7zUp2IuJxonT/kvM710/Mh+pwHV1GeRl5+vlFjAA=="
   },
   "ramlall-liza": {
     "nom": "RAMLALL",
     "prenom": "Liza",
-    "infos": "P1AO49XatBaD9qEE89GfjIQNHRW7HH3s7OHy2X2R2LBHmhkT8HtDpGJGuKvR/kmrslT0y/gL8PPNTIbMC5pZ7ZQMSAAczHeTm7/67Phoie5YHREmH4v/auGT8KH7G/LZ6ytLoMF5bhilg77PfOZsUA=="
+    "musicien": false,
+    "infos": "Qfsi2+zsbmGiVzzylTg1OougD063StrMRtxXpt+3LTBlH2P6l1BBYaU9Hw6ejHxV1zrMSIdkg1K1YkomAcOonGCDneH3exSbAAiqKX8x5oMp/gmdyhj/TanreTM9PWMRjVANCkyyQxllBhyx3mApZg=="
   },
   "segor-josue": {
     "nom": "SEGOR",
     "prenom": "Josué",
-    "infos": "vhF4WUJeOK2SMKAM9YUnSfKD0lqYMk3ro0xfGvSFB3cE6D0BNSro7lmaJQiBbl2TO6UBQ+G3GmpmwWoocVvHzgxCchtSa1ZQkBgafNDYiVIZZqzGfUgprfyjeNwQZ7vdXV+V9bL5t9gVFLUYMvPbj2ULDw=="
+    "musicien": false,
+    "infos": "cfSOQtF2auPBiOkIfTdgdLHznVpzlDpfrukJJYer8qs6FOq1Oms07WsytKroD/tiBo3rwELpwg56G0R+h2i4uvDtnAoGptUH5R6L9FChsxBUMrDfv2UluJYnpxmK5jUN+x7ZxqTkeJg+CmusD+x1F3xUog=="
   },
   "seremes-louise": {
     "nom": "SEREMES",
     "prenom": "Louise",
-    "infos": "4xSGq2VDsVAY7JEWyQ2Jst0dmneLnVkxkoK1R4qQMP8E694jO9YvIAZD+cyK2W40Q4jIb0xH7/5q7xNr1JnWFP3/69BS8rSGPADX9rMWFFJoynCN2Hu2Et29Yt3HHMFegPzjrztwbe3DJVQ="
+    "musicien": false,
+    "infos": "BVH/M8Lud/NeCvZO0Tkign5FROEzGxx/W9bZQf+8XH+SNwR1b7DTAFrnSiiwSqUwyMyf5l8N0KkeyYDcWh5+0KCluSd378yTGmOs1kutpEs9FTlV4ct8iR7q9kvbdIv0E6PGQLQzgcQhA2E="
   },
   "silvestre-marie-france": {
     "nom": "SILVESTRE",
     "prenom": "Marie France",
-    "infos": "yYSK4v5+GjeLoMGTpWpKk1MfpVJ7rpXNnubd0zuS/03aS22XV0uWJYqRxXyKL93EUda8Cq2cNBbiSL1SBlxae4F37D6yFQAuNcyAeYvkRnyCS4qjPkqjoRRgJdnOGffHp+M1kegivQD3DSD74Kd1"
+    "musicien": true,
+    "infos": "S+I1/9T+z1RpxIass/mm6pEB97DkazDMDofSWX9JRcdUeAbGbEjRcy4lr72ZRq1dIAeSeqcOAUyNKiVzwcYic9WubytXWYdoxSdfEvZb3UJ9J0QvG5BN9ZUJwVnW3xGs0m2FLYPW8pO06FkuTPH7"
   },
   "tally-dyclan": {
     "nom": "TALLY",
     "prenom": "Dyclan",
-    "infos": "CpO5wdu8kxuT3i77EnP3rh9bThFIkl5xBzzzuhFzzKY5L65Q138WndxqHnBcsKNOW89zem94vHIaEn3L4dcWU1VWr9KD2+SXUX7aiE2iKFAjXGwUq6kl1+pQhIhxBfsG+7kVUlZsyPXTZy0taw=="
+    "musicien": true,
+    "infos": "1LJQNRTGK6nwdi8R4E4gcLSqe53RqP5PCAeMD5flo7OULpv2VhhWmad3XP7OgdI+/+cqe/6AFsz4XmZaaPrtJnbgWJ3OALoY1H6SZWpdv8NJqUldQPMLzMolCYDv89O4z9vW2ZIGd+RlVkWw3Q=="
   },
   "venus-yvon": {
     "nom": "VENUS",
     "prenom": "Yvon",
-    "infos": "DsnBH2WuWJ3AbqPUbDOsTVHHi+uU0CT7/CFAnUQWkNQJ2xD3VbDzXkXO/RPMGx4r7nN8WtYTGt7ECeuBaLnIZveMgG3WdxOSy3hEGSDe+Lhzj44Wx2LzPl1oNk1EdljOTlFfQoLcPbCKn0k="
+    "musicien": true,
+    "infos": "3S6AtW8ONggetzEkHO3HHLM1le+AYeQW3DN8m4899YdMjJSw4eErO3dE+G8eeXm2/ut3Pa9poez6210SWnT10dIC77uFGgHNYRoW5Dku94nw9R26OhpWQajA+y6JTT4mjjozV/XzM7HQBLk="
   },
   "dedeste-marjorie": {
     "nom": "DEDESTE",
     "prenom": "Marjorie",
-    "infos": "pQa6rulDRD6dQfMGFGZPPrBcO1e/0xPuLvJ9XdYXdfPcjlZoqGaZyuextHX0juCZQYl0jI87csejTrMRcKZ7DQYBQ0kOWyKznOQra+Md/LSXjEEVetUKkFcCw+Oso9ZOTinmgRathzV0/Meo"
+    "musicien": false,
+    "infos": "Yd4WUPhX/94blGJsvcku8GuW4l0wjcU+n8GFvp64f9ySHNeKUPviqrI7ByJmbjoiiHy97tFuJo/3xwYqabNjYMzw/gbLMcZWLABvn6LuGOYj7dZdAdyOaa1XWucF47FyGrmOMB+Q9HXD/mOi"
   },
   "caliste-stephane": {
     "nom": "CALISTE",
     "prenom": "Stephane",
-    "infos": "KlSGr5sttOnD4XzP4a+d9z2h3qf66UbeuH17ap4pBPw33Ek4Ocqq9tAxAieM0GGA5BRU7Qb47NdnF2GLk168QYgzZegPlb87MrBMUgGVvzfbWIP59j2btsWyh55MgWqhVEZYt2IoqWlMBJXs/fdN"
+    "musicien": false,
+    "infos": "8Il7QUyVupPHMR9G2fTuiePJLXJca0U2eQ8HpEtYIzxLSp9O69M6Jm3ojfJuaja/Pisp6YIwLtj7LrVDR4xFodEaHQPIY0LdP+DtDQZ9t5NAiLevbhsTsab/QRjisBFF3nM7pI68iE8OWOl6a6TJ"
   },
   "mas-patrick": {
     "nom": "MAS",
     "prenom": "Patrick",
-    "infos": "3s9la3UzqiRBgJNLTQmjrUmF1Ruuky6l5UyyYZG1WW+vjRthkBayak+ueTS75xty3lrxYJ7ri5wwKK6cUHwpQMChmkW1miFPiPpj7LoEN+7lY4ZkaRKnyoENeBWSDsxlZBZks8HPi9pStA=="
+    "musicien": false,
+    "infos": "Nhav+sjrtEq93pJL+KF8+8OIeplPgUHJkc3Hm5dUOllrH+WoW9XnbUqoeIw4VB6/RHo3gT3Oj5S5sf8JBKfk/RY4KeJWmxqkNy1TqhYWKUcsLA/XHWy09eNVlr0tS1z3uoSFy8nb6zgQhw=="
   },
   "tassot-tricia": {
     "nom": "TASSOT",
     "prenom": "Tricia",
-    "infos": "/sIhR7z9duLYgRewQ8EbnrVln2EPTF2hwVpSrTPJD1mM6mh2agF3F19Dw7MILV2QvbzRnUqIExQbMIH4Z8s121CSnA4HbUDoyH3rloGNorF4v0PVSQGxi3vJBNbTaj2gAKIC7Yx2TknXp+x83Q=="
+    "musicien": false,
+    "infos": "j+Gp+qnEFFG6E9zyazjKetT5Ugj7jPoeL7n6/XOm0eCd61xQmp4xczM7hON8yMDAuXQul+H3u7T4Lg7kkWoo8NqgBMyHeGF7D+JZmPAOloi1YLBbpUCIHJD3S1JDtS4fuRUjKRULfhFTkEW9iw=="
   },
   "decombes-vanessa": {
     "nom": "DECOMBES",
     "prenom": "VANESSA",
-    "infos": "16mdU/nA2w/Owz4WYafFsddhsKQzcMRUlyojk+V11c5rOiFptVpB/qOXp+6r7MJzkKHetpB7Xh8nGAOr6wFJhiOD5RpmP0bdIfh3C6Vbhu307LDHoUj4CFDVF1jv3P9Bzk+YJc3aPzgkImI="
+    "musicien": false,
+    "infos": "o9PKT8adXnXanP3P8gvT6tihOVYdGZAxIyMJ7AAPoxca4iWQcUvZBnXIsCR4t8WQcqq4ufwx6sfJvSB+xZpIW3XvJgmJTZkStdMC5OyoLe6VhouDfFKhYog+u4VfwNsojFxESdP57pG+I7c="
   },
   "inamo-madysson": {
     "nom": "INAMO",
     "prenom": "Madysson",
-    "infos": "sBtuTQwE0IkAJERZnvgNxLktuOXN6Goz/PsG/dGGZmeJ3rLGZMHvXIBORbsVlvclS9pGP3uQcxPoP4tO7gYNxJ7o5sii2uol/Tm2f0R9CZspFM/MDnm19w2WsvYFGvB1ULs/aILhxoZOvp8IBYVt"
+    "musicien": false,
+    "infos": "ibvYKjHOebfRYFEaP/GRV22b21qvXVzTaFzWrxsdjBCxEFhiL8VLUR6sk8FPSUWIqo65ALbs8cDp5D4Yl7xFvDf3tNz+7na4DLUr9RT9vPc/ZF/467lwREerHKy4HlSoQhW03QECbwjTFtT3bm/3"
   },
   "deschamps-kevina": {
     "nom": "DESCHAMPS",
     "prenom": "Kévina",
-    "infos": "oMyoJFpIZH85q9MWMAaKtou2xNND0AjW9VPjgeuADVoUBBiX2VU2kjPvzk1GnhYx9s87QGs8NIEe4jVDMudBVtmZzu/mTSlRCRaYXs3u26qKlQWBstVvwPdj9QUUKW+Z81foJCPGhFk4Qu8t"
+    "musicien": false,
+    "infos": "K5tmf69rA8pNcld+vUg92UUdCCVYvQfKV4L0YygWrO4TlOuTHfgCv5ir57TTg3ehCXQB0sWem4UmZKLo0Abm3A5idP8rsZBT/MFIkzWS8SmkN/fE6EiHG0YPjGKVuqLxwjApwRLgXDXVHrfk"
   },
   "druter-fabrina": {
     "nom": "DRUTER",
     "prenom": "Fabrina",
-    "infos": "2epINfAJ4BHJIQwEHgmvUabmMevjzyT/OC4YmD/3ugcf5S9yhXpPm6NcskK6a5xChU/QigJ2C62UsHzRoaDr5M+6N7ya3+Z2nvbjsi0BkBjo+BG+A7SfjEfXhVauRrRkLxShDjknytbJv9Z11+w="
+    "musicien": false,
+    "infos": "05YxSS8BpDzScZdhrOmZ3dLO9f5xbImvT5eTH5NbKfFnuXelsCTJlMZVPBdBgyBSqT2jHklkn78yHqS0pwzKd95IQe+A92cgRn2ewssS1ub5CJTWKNQmYj/yWf3bAwuLp7Qz4Nxk92G892Pzui8="
   },
   "bhola-faina": {
     "nom": "BHOLA",
     "prenom": "FAÏNA",
-    "infos": "muBEN/QbgKBhILz7gK0Qm/xflbK1Mkybzwn21OrXoMS6x5Pk1ze2WRetksrCsTtcFDHSBRbVw4mdGjEfl2IbsaIB8UvCznk+8yUcZMpMkRyGqnLoKOQ/WtF8AlviApgsg/mLvw=="
+    "musicien": false,
+    "infos": "596Xnl4ac/T4AJHOUUJSOkuI8kCbAjErQEVti1fn9n/zHtUHlO9Fkh2qlzLC55E1+CPcdFA3h94RQEc/sEhzTy67amR5UVCHSvuVrQFlL5dWCtisxFzY3yjC96EWEBTBf0oOlQ=="
   },
   "petitpas-marie-annick": {
     "nom": "PETITPAS",
     "prenom": "Marie-Annick",
-    "infos": "JcedmRugaO4GcbJqx3U9KzOiZl/vHNRtU0xUzvm+VuappttxfuGeC3xuA2i3u/s/X0dvTo1DcuY394SkJ0orYnIPvaP4l5ULgi49mXN9Gz3lBnVz+eJiaDWagpOXS9UnVg5jegP2zXMjCadBHKE="
+    "musicien": true,
+    "infos": "Vl242IwMysWd4UrNllyqnY3zTLLDHQmYdLE8bklpMozklWUVffkGFzS6en4EFs4fgk1FSjyMAhaX3dzGKxjteyRUEUiWppUGFNhmZnWBkkY3PSqVeUiXs+pfVHbHsYucOv3OrPnnsyeTb0iwOeM="
   },
   "marin-virginie": {
     "nom": "MARIN",
     "prenom": "Virginie",
-    "infos": "NqQH54qZ75Ko3m37xj68qJKQTCx34NiItJua/nAwCzHGaQe4wxnPl4/wcBSgFoTBdpUZpPiRbX64PbslFrHUMWCeCLQEFOV1CqxIO3jo6ticeLRpiv1LsLKtDZlpNw2xZeV+mYH5cqcJUVULPj6B"
+    "musicien": false,
+    "infos": "xV1PTKhGRzaldwRm35powIcHo+7EIBEjK9os7LmhhMgYaG3L2M/lS7mFRO0E0kMzI/3VGMJOiLcbssf7eafhIHTsGodpmSoRpTD561F4CPhvbe7BW+V6DMXdHGGLzqIBK0GxkN+IdsFBNCvPtoqC"
   },
   "lingibe-lindsay": {
     "nom": "LINGIBE",
     "prenom": "Lindsay",
-    "infos": "vxhJez4I3e20jVdb/KCI+U2aX/pVa8Lil07X9fW9Cpmnp0her7cQiFFsMHS7tlkXze13DKloEToeqnG7nwfoacPNl6w41WaCzThR4IqdW5WINaDeoTDrl+gcNmvo4ldxbPeREjNXUrruMInW"
+    "musicien": false,
+    "infos": "X1Bfu47v+XYIY+nPG6FTGrB4XURJbxbTFpmhNZQMKzBffYlPnB6RIaJGbAiRn36oCggwf/Xo1n9YvoYor977dnVci9aEczGCNMNzLiwfyD1A6ZVoQFtwn3+LcWqCB6ijeIZBHz3BnceGgK66"
   },
   "legrave-loan": {
     "nom": "LEGRAVE",
     "prenom": "Loan",
-    "infos": "qIE3jTICr9swZFw23hdOltM3r9XcxmIViRzxZzDyrrDQDN6+PwHV/pbSHvF120yWggcJeRlYSO+080qGWfeMAt381oW7bLeposjGCcKwbkNF65pPQyjvExJXUXzIpbxOrfGrOEgoMel/mjwIXtKHtg=="
+    "musicien": true,
+    "infos": "ErbYtV7Rn4gAmy47qK8Hjey/DGcfljLAj9MaIxO5YZFURyHlCI+ylgJpVFL5WS1z5OKbtWDUH7LkI7dGzmdFu6wyXeG5MpotIRiMoMHog8YpM/4ATgN3xvjNEPgr38pk5jdBjnWjTfTeL9rNrZ/wcA=="
   },
   "abaul-franck": {
     "nom": "ABAUL",
     "prenom": "Franck",
-    "infos": "K+fnhBzwApftcESFQOJok0I27MLosguZ5BeKzQRCgHq0H+fdZ4bgOgzFxBy4S52k6wb6Q3Gne6TlvxlPoW0L7fm1Y3zAkFK0VOSC8OATp2PzkTOg6FTSKslrcBKNSsRcWcgO+PCt3ywQWu9G"
+    "musicien": true,
+    "infos": "OL3O39l3BE8HDeyTyg+DxOxhrVm16+sY9366gSPDIzEAMXQy0UaXxn9pNFmz6Gu3iKnuWQ8qHcyj0Slo+m84ZUqDIWfH4krbZmpVMbJvsJ8esuI8cr0LlA7rM35Vi1dEi9RbEW8gs1LInrTZ"
   },
   "absalon-laurane": {
     "nom": "ABSALON",
     "prenom": "LAURANE",
-    "infos": "jVlEPXDAG49Fuw35x9oh3s7AqAZBSkMvTwJ6XquAf5IKqEGo0CyowOfUqcP1ARn4mtnuch+uN6DM3Hhx905l743V0QxPUsxjLLqQFMdqhEvhtOKi6xQDtZXIvzaB2lHU1a+xyeY="
+    "musicien": true,
+    "infos": "LmcQhdrgPL1qU6vbgY2+IIlYQeHim0uI9lS7NggD9JnXAXWI2lCRPlgOellywKh3WZyc6fsvYCuL8IO7PfnOCVN8eA5TJTaBsz8do0/RKBNDfpGA//lQAlgqN9z+r/FfCvPK1vo="
   },
   "alphonse-diana": {
     "nom": "ALPHONSE",
     "prenom": "Diana",
-    "infos": "YMmnC5F76N84INBAl0vnnuB7dyMo3uEzpEEtiIyM2taNEyE3OfpibUwJTf5Bbx2sxwst83w0ZWsu40be/kzLsupSuTxwka5tA5eHEGLQBa6cWE8MeqLweyyChM3ymIRLITGqNJG96ZTfww=="
+    "musicien": true,
+    "infos": "O7L0OCf43zCpHi4wtot5AIwtcwnQ/xk4CVXiQuuqYgcniUR8mW77X2kWh1pq8Hnxfl5/2sNUzavKIa6TYSUjzoy2A3LqGEUfapc1k74DqnAUqoufwxW0eT5a862E4+0ZkMbQ4e5TOY62qw=="
   },
   "bagea-claudette": {
     "nom": "BAGEA",
     "prenom": "Claudette",
-    "infos": "rakTAez10l9/xQkH8XsOZb18PpY8DVvJTbfNx64ZtqaBgwyXm6/FVYa8+UvgsbAKslxbVL88nTST11Szdkwv0qRobtT4rKE9u5wv8+gP5pCYgjtbTug1MJwqTFRI8MvXVUUulUPy9Q=="
+    "musicien": true,
+    "infos": "3qBo+vecmzZtWWlW87D3XZfi+eGzbrXyzpLFdKfNKGMi3Q51KitdFtx2WnUD37m0MpM07N8SgQzEgUSv9NuShpJ5Oym6xkpZWJZ/s6oDR77Xic2Ocz9xZHAllOeyEH/KK3gOU0uKpw=="
   },
   "bajot-tressy": {
     "nom": "BAJOT",
     "prenom": "Tressy",
-    "infos": "PkLz7aOsGzz0gRpwVTXCqwK1x+6vPHs4fOOZRDe12oIczzpQFMWJyfLRvjv515mIB0ISbpuit5PYi5SqVYLK2CPoTk9OGICLdmeERyjE8m5BBGwwQfiD06JYlzgK3ChacKLPxeyPXrucOkxCctI="
+    "musicien": true,
+    "infos": "CtTijbAkX/ZAUSh5T4AUuTHkVJ/tYyOotRaxywyVcbfOOtqEm37V7qN4oWZHQ3vuS1FNMqN2/AEfW7DYZ1NQxTE4ML+LZUyw+danlkcZ3N+/XvA/Dqzuxy2S52Ca7SWJ3+N9sQM7Sne7dIKHrY4="
   },
   "balagne-mathieu": {
     "nom": "BALAGNE",
     "prenom": "Mathieu",
-    "infos": "sNqJoUK5CTkZA0kgOfzsAvkj3Izg19wkMKK9D35RKolfJOhUf84f6Glv97cEFBcxD0kCuXtsmlpEOFUsGNyG1aUC8jnNKkRDTFiL1UkJpX7tL5KTburunALHCx4rC0m9ub9OqDc42tNRgFaxNA=="
+    "musicien": true,
+    "infos": "t+wtoZFRsiNZyu0L3PgL8pXD4+mPCB3x+HLRg4K8v6A368LQt7fJ5YVynG328IUPr7NqoqiqU6p325O/xSrlPDLlxZcnaHrKAlRL2Y+jGQ0pwhpWkiXgsSChSRor025IyUUBvUCujdSzarFXCw=="
   },
   "belfort-kennedy": {
     "nom": "BELFORT",
     "prenom": "Kennedy",
-    "infos": "1K73J4m+UVovvf94U+isEasPh8Y763Hux4b+ZZUPPufj6GSi7/JNa4IVLROYuSi7/38AEd3tqofRO0LUN07zkAX/QK3E5WIptnz3dPAk7Pn+2Ie+w2VFS20bfnwANPtjEYHZGiJ3x6V1lac6Gw=="
+    "musicien": false,
+    "infos": "9Vm5ze9oBSmjMAp+LE/NBl1brvlDxXHqyal4dAxjt89D3WTVWOWd/QV37oJFNMERA+Pn73pG9pSvTJqZtqo2Ko2PuRtZ+cccvrDtPRewKXc2yDU9iL0UWVCMz8paH20yoxL6sR0M6MVhbE7JOQ=="
   },
   "bigord-rudy": {
     "nom": "BIGORD",
     "prenom": "Rudy",
-    "infos": "MKI5G1PShkxU8wcLXDp5IdaFx7Vvk+BMMB1AZ33h0Jy3jfLNAi24tp+57kNGLqC77PtItFtLCZ+4o/nTggm3zxtdbhfpabCFAdbQ3+A="
+    "musicien": false,
+    "infos": "2Jx8YlCJ5evDbBOfHl5rDqlom3VKnXSatD6/+QYEaqHiem+g6Gb2ONU/l8fqYkuQ3Us3fqapD/g2BcVBcu7xIM79IpzDBxEyvdf9350="
   },
   "bilba-diego": {
     "nom": "BILBA",
     "prenom": "Diego",
-    "infos": "/FpGxW/OodlqafCRs52oMiFnhaJ0mDI0NSGDk9KR1NUwp/w1N69wO3aULVI38Kk8BtabqGoeAijZ38jqVWj5joKpYu/HcuCLquXrBbqGjs8svsXI937l85O6YYwLi91fhvorpj/XmVJk6l8+"
+    "musicien": true,
+    "infos": "/tP8saSsI73PI2bhry2mshVHoqGM1Y3X/8CdeFj0oDttQiTdwalnh0Jts/o/anVcNY53jH0yNNaPE/A5YS2XJ0sgr/YeMiHcKI+0KDUEIru/n045RXoOriaa0OVRR+47NMWHntuS5f2DMYsH"
   },
   "boucaud-christine": {
     "nom": "BOUCAUD",
     "prenom": "Christine",
-    "infos": "3yxdx/i1ZAy56yCr0Js5n0GYp6ExKAEcN6fp7+IGrOL/DYk4EIAiWEOeOuNiUxh4mDgiglgk2MYb1AGuV1SjP4qwxR5zfhEl/WnaQG0="
+    "musicien": false,
+    "infos": "n0FwjQLt5rmwJoVtIg5Jo8Kn+N3MZb9CGhqd24qljvjbxVQtTY6lSdWDWYQtWsCm//ZoMIeeHmugm13LjL5BhXcKzuZ442pmd5PHoxY="
   },
   "broussillon-naike": {
     "nom": "BROUSSILLON",
     "prenom": "Naïké",
-    "infos": "mU5NrHffQet6CO0epfQ4W5WvFXz33b0xOJqQ8rRIMfuJNYUprbnk1RXQ4uuN0eBNpL3u/debbBPmxEmkHPy65IWewZjZqg2INJoQ0LKLRrLKqYN2ZBsnx4vilhRbQCxkO3AnhpcdQBYqBn8="
+    "musicien": true,
+    "infos": "GXArrvQ/EK/NzE8lu/Ryq5FUgHLY4iEsfMFe2PJiTZwAIiW/KHE27kl1YsMVXlRAvqlW6ezov9fmwaCDjJxg+53aBPWQj0uQYIwPdIaTqmsblonb69TOmJVyrO7xcwLeaQ4YtziDTrJ2/pg="
   },
   "couchy-heven": {
     "nom": "COUCHY",
     "prenom": "Heven",
-    "infos": "H2AjTI71NyzH1TGA8EBUHXOyaoTeR4z4QIl/dtSV0/7XLMBC11Twb20MBDzcc6g5Vo/31YmJRbovGBKaab/TnztwZvNuv9NuQIr8JKdOZQNESY2wIFw9K0fzk2hcGicCA23e7++qCED3WqK0wA=="
+    "musicien": true,
+    "infos": "gstU3KBTzcRVdPvY3yNe222YWHOPnc821N8GM/DdslXZOShTzDtCPO/HU1StEhNfO4LS4fiUJeo9QI17DDQDNYXWxJjXfYNpQepna+83MM3+nDIpd37RieZdEMY7NLu6kNFhpOvcfR08LoWALw=="
   },
   "dorilas-christiane": {
     "nom": "DORILAS",
     "prenom": "CHRISTIANE",
-    "infos": "U0iGT4BvToUhu4dlgNlxb2Zmbu7UXQOsyhti5ShkpzltQq10GM4eacLr3Uq5LOgaRHnRwO1EQqavu8AgNgqWDCM82dC2xOrJktcOG0Es22n/dtaybKVzI8ggWNmTqcLRzyhWMGDqopBj"
+    "musicien": false,
+    "infos": "yH8rzxPnWg1BZYIUzVu7NxlKnzQ/ERxro01wS95cW7kS40Dq+4h78AuSNeoy+rA3qP+GxcJPO5PtBUPwbkpJOXWwFYr/rwG9cj8BcV2gqQrhbSY/ddk6wi9yUL5iFMzW6j+FuaIUajBr"
   },
   "elisabeth-cyril": {
     "nom": "ELISABETH",
     "prenom": "Cyril",
-    "infos": "4iHPRSWteXRtPwgQm1mh6bSJMO2myhYk63B8abEXdppKJlCLWemmkrQo5kLJbhlO209c+OPspzdO2PRlUQQf6J/pN/BfM/xSEyf5hYSJjoqN8krkEroKFpmalgU4GoCCWgc90z/hhgE2fw=="
+    "musicien": true,
+    "infos": "O4UlfBljwcA/5aE/HqucRKpYvOdYgws49tmcmkmFoPHEHvLb/O/ctYn2pDU5n05tGPhA4mG7XQWDalmNkxKCCsFSLeAMVTZGCoVC/FR0Z4VwL07gnJvwt7KeanLR4L7YF6LFeEG87/9p/w=="
   },
   "elise-adriana": {
     "nom": "ELISE",
     "prenom": "Adriana",
-    "infos": "+5yQtzU2FqBIKJvqPqLADXU1NhIH0MXPLGlfhP2FlOIJwZ/R7+OuKVyP1OIjZGQBxlTsXoyIugCXPm1WQcXFwS/4Gked/6oY5H7dcI/dYZNiUwJOKysgWOvFx1Sz23f6y+zIYlRQ6Un6OtE="
+    "musicien": false,
+    "infos": "DzNei7vob19VBPHuqk3m+DPlCmZkdS0/nyfAUX81xFNds2DSK4/VL6Sl5+CrRwsshoa8dx5lfbsLx/a+wvsCEF3aICzbWGxXZtOg/Vk8+eocDaZWCfEnkPtyOFFfhSbNH9me/SBWHuxwQec="
   },
   "epaminondas-elodie": {
     "nom": "EPAMINONDAS",
     "prenom": "Elodie",
-    "infos": "CoDs+nIcfuI1Uy+1nKdMsoS954S/npXCiN1cXGCXHc7+8ZYJGp0W3Hevge9v6rZFdFAEJ7UmVGP2neKJkm/woYR6PZp4yr/sIF8/Kg4ZOdR4X6q54ywvE4nPHIphnGv2bNHaAvnAui5m1V/Wz1K1Lb0="
+    "musicien": true,
+    "infos": "VBJQEEr5nhq8AIZCV2HaMaf13F97HpH3mp6JMcT4xTfWz1QiaWVBbUtdALzmHjESe3k2RIZxCDx16WmjHBJa9cb3N/dJ9tRY4uaiMXHFyG4Kt7h5sS3tkfr9OQMzqH9K5TGsbHyFgXTyrDyFJuZBEJg="
   },
   "farial-line": {
     "nom": "FARIAL",
     "prenom": "Line",
-    "infos": "xvLqwJOdgPBON7YxTrF2GL7U+l4CONi8ISqb7TuTx0S5+PaqayEUEdjUS1B0eqqorP/6YJRztwbtOmPefS3JsOi/eHgNWuRYjcqcyYuaCXiqkcNiraF9nQlEMkzOnzlY0VlCSTNd5RuGgumnJc58CzGQ3g=="
+    "musicien": false,
+    "infos": "QkQHSmH3DzPScWIRHPVdRVY10zEoixvdwLb+FvM5DTf5hA7KDCb+VynAYGy+3kNln2lhs07PfEehB0iSoVbrYFW0oR+99EmoI1tyqxcah8lh47dfwUfdKwXoEpunXjH7l1ibWLB506Tal97PfI90QaxqBQ=="
   },
   "feler-sarah": {
     "nom": "FELER",
     "prenom": "Sarah",
-    "infos": "8HqfyG3aKB0J1pzIcHfTEhKNrDyry6qk7zFPwT4N+05kqt/T++5/MrYzzhAAXiGYVnEAmIEYJ+pfEAyj41DuTrRJFvFLj3gB5aAeX23faEeygxhnBXKIDsT3fFYxPiE9BZWBfLcU6N4/7n0Rta+dwA=="
+    "musicien": true,
+    "infos": "BMmJ7DWVnDP3KFf1GLFPRcm76Pjw//fSL0zngwi6ZNzK3rq7FBqbATTuGgokFju19QAuVveZSh9tPvUeE0UFg5/DIwtCRqTyWUAn4hkmY9VTjPV35GQVDrTAJ1ugK7FFNODx2pnqTDhA5xbh5JxDzA=="
   },
   "guercy-salim": {
     "nom": "GUERCY",
     "prenom": "Salim",
-    "infos": "Fh+sDjc1I/X6uAMrIbXyWiPG0GUbm5awiH5qfkhL83zpsGgpth1FGO+IpPqGEx9DgQ4v5BzS9OTmsBp9YzkQDoBjlPJ4ioFzYrc214FCHy/aVCvAc0rXb+QLahROI5IoZyNyc75nUqW0qANL7w=="
+    "musicien": false,
+    "infos": "LT4kVq6Vf+aOOW/gy0m+cOYrw2pyqAlRGnnyKCjRxP5OEREMw0TVndQPyOgzgaiRlB3dY5ouaEiX2o0ahqyu4v9AGaf5F+6Pq590K63MX9oT8Wjo+rLHOtIpltNhrewOA4GR7wPusHgWmqKVXg=="
   },
   "hortensius-presylia": {
     "nom": "HORTENSIUS",
     "prenom": "Presylia",
-    "infos": "kFBIgcjzcuCZXRbg8SDlJ6ySCU6wgilJRE7ZhdgbZ+Ka8ReXPdQs3oKFk5TFtYKGuYM2Bl9ar7RnE7uvNN3sDabHYjC7pZ2BoTt9SnkO3vxJUaNsOpRj7OP6DvEavLnBw27SWGTMtQS6Ll5jAK46aJrD"
+    "musicien": true,
+    "infos": "Zoy6IbN6ShzFpg3BkcGi7cM/IN2iewx5MK52rJ6SDWKKhZTC0I6aYjCb7g5qDM/xxxv4fLNgFvqnLXCZTu5GX7bNV3c87BnlatCYNFrNO8Dxribr4cYQsd3qmS/2o5VcnY8T+aLZfaB5kd1y1VXeaG2b"
   },
   "jean-baptiste-jeanne": {
     "nom": "JEAN-BAPTISTE",
     "prenom": "Jeanne",
-    "infos": "l6DGJnVfourjx8nP3kKYgfxz1xkz1RwqAD/DDJfxwpmMBOx9363G/gBuS6z5EDYO9OVBo0KcT7uJLSDbYtGqexPS1s2qcc6lo7/tt1A="
+    "musicien": false,
+    "infos": "/gcLVQBunp8pqwI6EGI/8KRbinIyqXmI2TrdevC0pqLB4k1Wfn8vNvpyClxWNfhOmH0ddBB/g94pGiNlsBdW3JOXCFjjEjtjG2lT3Nw="
   },
   "jean-baptiste-janael": {
     "nom": "JEAN-BAPTISTE",
     "prenom": "Janaël",
-    "infos": "WtEElpKtXzqXOCstJMDIU7Z07xcMGX0iAQqJT9gkFeCTNXqJmQSndrlO57vfblthApQEfCSail/Dm+MBSskd1TZfnkT9kNpk5fM+0WiuAb1ukmnAZhANBtLVWz7oK8/hLMeF5bLq/S1wQI5y/huZtY4="
+    "musicien": true,
+    "infos": "IHXUUBRW5VbX6dmOZBkVxBNvcjXZftUlLRv2h+uo/NVv6QOPaCFlcou7Dr7pA5MVu4bGb8OI7wPtby6a1Wx8Y0I614fb9hYpfmVeZJphqOKqzZ1Ts2EImxp1D2WVH53PmJpdXw39I3R1h7kOAmzxwAs="
   },
   "jean-baptiste-gabriel-joyce": {
     "nom": "JEAN-BAPTISTE GABRIEL",
     "prenom": "Joyce",
-    "infos": "TCutGzF2QaZhMLz6dV4JSIrXdMuagfztd/KyUGFDeHCjUX5viiyNfXl3xqy44h+k+FEu7ycvpuEdOa4X8bSnNxLQ0PyCupzDgU+/QwZSyTy5eqo+rzQLYX2+NwVSuofWcZLK84EC4j4OijJovJ2OnqG7/AXKZ1dwdO6g/g=="
+    "musicien": false,
+    "infos": "n3Rec/kx1zfXQDj5P/5A8wbLua3Tz4s1uHM+jbD9bjsUIR0xzP5zBzV/V593sgMbNrpZELJMOHwHrih+OX4p10yWeiWL/bMc1yD3fiLfjKbbD53E7RvGMRF0dNQRX9kQAvvDEUvsSw5X6Jd1p+cxK2KXLYNvdnSaYpo57w=="
   },
   "jourau-kelly": {
     "nom": "JOURAU",
     "prenom": "Kelly",
-    "infos": "nm0G1LvsTlhM3yvFvHwr6uBJkk/BL/2rhCclQxyM+3j4ptaRPIoqWyGhHTNLGVAkuRt0EUBPDMpPuQhMkRCIuFfY1S8jhCVqPpiFjloS2EdJuR0WFhkqihDVljJGdmt6LfoGNWF8Qhn+NNTB89o="
+    "musicien": true,
+    "infos": "eug2QYDClrb8862pAHmiLB9NohBxyNf8H/mMon/E1z1lKYLbATx25oxz05RhTBW97TA9Y6u+kbRWHlhx+BUjTjM6lpFNaEjOAwRMjFdgT2cWc2UhYDodicnJd9ci9hASwLiGv3YCElksTbaiNqk="
   },
   "laupen-william": {
     "nom": "LAUPEN",
     "prenom": "william",
-    "infos": "0dFtAVSX/B2fjcUZOPtKfzbVEZmrRb7aIBfEBp5NwuizrFbAUC39WX4IYDRMhXj7Fp8Z3lJWHXUf0GEDDwhDs+kcewRb/972y141xbOCMLVx6/UrBpWYApD+jvJNO75OxT3/CwTxcNCKUcDxDQ=="
+    "musicien": true,
+    "infos": "MUY3pyVASUzqK+vILX6XqH4XdpQzVrvcsUEkTViT0l1zu6Z5oUD6drNpTN/ImxRImgSpg5iwO4xTOJZ6f5e1BiuhKd+g3W0kmlnjTyQ6Qxz3FaCoS6ATIqDGXFHMwwJfj7YUs7t+CFv3hbuOXg=="
   },
   "loison-laurence": {
     "nom": "LOISON",
     "prenom": "Laurence",
-    "infos": "nP/hiZYye63eo/2sT75J+ueMii0Qv8Rj4y0UBkZHMJai1c8DiVW3QzR4YNw923hdnox6PdujrzUzwWB21jaggiAsVJkBFU9A4naoSI4eik5mFcRwNd41WAJnPVCBZqg89sKxuN76QJZkdSA="
+    "musicien": true,
+    "infos": "0ondBymEGSpMR0bBoHV66YSBh02gdGpwJs2HN1P1xsjS26ZnyxZWCjl8HF+mpjQzbOs+XIKGs48W+cJEQTXpUzx2ux46e11sYrkvrGMDh/FgVgiY8pJbpBwA/GoROSFQZbCar/R2YVO7uco="
   },
   "longfort-smael": {
     "nom": "LONGFORT",
     "prenom": "Smaël",
-    "infos": "X0LhgFcOkdvEQiI1gbQlAQHKiMfei+N/u6bvMPxCGCZleYEnRkRpBrBcHwpqKnX7bIi2KfBdTAJEjQzdpcSAA23ZhozzSd9nQraJs5ctfOu+NCiAEf7Zv8rolkRGQFkAf2GDpvEJ/2UKs7LhQ1k="
+    "musicien": true,
+    "infos": "QMeLModPbdD00ncmj49RrJoTRbFKNMuYpCMCZLsh7gBzlJCKsbdignwCeAfxNIMpQYOxqukQmYWLl+wzqBjtxpi6VMnl6fTW/75BldFaL/VyEsW6yVECBIhlpw8DHnKadLftjscNTBZN/qvNFQg="
   },
   "luperon-cassandre": {
     "nom": "LUPERON",
     "prenom": "Cassandre",
-    "infos": "afQo0iuWtMeHzVZ9sUY1xKVncGqfagZY/sJeAXB8JW11uSGoPzCvHW7RoLdejjjoLJD98IQP7tpHRE6TCxYA0/xDFfd3Cs6ooIg4G1a+ilRHwBu06oCio6b4mdw7/Y26xMQRMNLcix8FURcz"
+    "musicien": false,
+    "infos": "dVui42uK8eWPkzDUh1Ja4pK77KVJMI+r5I488CNUVpcNDs7NtBWjkqJYHvVe+Ih0wqZby9TDvrhnNCR2PIyWpqrpVi8Jmh9TX8/KLEQUxfGmHMgWCyLf2sYRYwC82+lBL3Lv5SV29HlwsJmK"
   },
   "malialin-betty": {
     "nom": "MALIALIN",
     "prenom": "Betty",
-    "infos": "1UA0Gu9c6SWJFvCrFohTk2AXzGO1M5Pgv3ccdWBnYg6NaAatYruwxk2q+3Wbt9w6C+ypZlWyAP3MPh1R41Th8Wvz7OaeRUq2IRL3Exu1DPFXwUH5G5OlfGN8d+lfsMtRrl1QYwFnYQLGhl0="
+    "musicien": false,
+    "infos": "rC13t7M7l616256yGfkq1mfOB+2uMNcdPoK6H3+tr9vMYSzn0UtzRBqffLg/GKhvUEyJ8fLTp6ASbcvI80Tt/ZEmgq9MUBgmQ8nmF2F6yMitw8WPHc81J3dFdibiPGocZO0GtRjKj+aN4fE="
   },
   "martin-elodie": {
     "nom": "MARTIN",
     "prenom": "Elodie",
-    "infos": "CyC0MVha0EXhduwG9cpMIwC/8kHXt/ptjgyf7OjMFKPDSimXO5wPKcL0lhm8Iwvyc25Xl8fO6tBpsKoFUcKD7779ZgNq7ZNoERLecoc0arxuCOBqQy0DGlkKDXBmgbVOj90dLBpIHmpskNB8M8qk"
+    "musicien": false,
+    "infos": "TqgThryITVtZM79yyrRarW3RlQs7jND3dtYiTr9unmr6Y6EPzjAsyuEH2d/WsNGFptjNDlUNNeY/lTsNXkbgCXEpay2xYB4JKUi8Ku7p4KBTSGa8U6zeUzjODOr9v520M4YyyQGqx59jYIvMOgW7"
   },
   "miraculeux-norah": {
     "nom": "MIRACULEUX",
     "prenom": "Norah",
-    "infos": "zAWbMJMydcAQT4VjK2C+vZGRevzlgSOamO/8IZUBETJhRBD3GDzeDCcI9huTVs1r1hSu/iEZvPHXB4a5NRc0r4E8PBWctDQNMOpmOiILHVWJwz1v1V/ui8t0phppwLeXN3Hf7kJDaIokHwxvV0r5"
+    "musicien": false,
+    "infos": "EmC3kuoMCE71gwwqDvVNc+qyUajx4tIsMTapBfgKkjkQwzEYsRt7CFTjevxahfLYeJeSAPJz/SWL2NOm+xxEAdbu0OwNN3/vR/Env1ezprvsw7SwwtpzoN+BcfzYzUkNdDOHZ7bSqj5FfkTI7hmH"
   },
   "moueza-tresany": {
     "nom": "MOUEZA",
     "prenom": "Trésany",
-    "infos": "BspIGGfaJQcAVelT24mzinn8yvpDI0pgj+cSsdujyoBY8aKW1dnXVDmFcJMAPDaw/ltb5Jv3C/147miNziFem/cL6uqZZ2lohE1Zffdh5VU5cMtEeMwVEL1Ka0DdHL/QcBVEkAJQJWpi+3f7"
+    "musicien": true,
+    "infos": "zn0rS6f02cmsiwv6qLHry1jmO3+yzU7bSU9wbvDe97zlRQWlpCGgCyDsUEoGKfcTSCeBgCTw/6YVRdg0PVcjPNXQh+2YbmD/6xn28gVs6KefWNR+tj5Jbka4vJTLUoyKsma6IE96eMeRwPSn"
   },
   "nimajimbe-marie-louise-2": {
     "nom": "NIMAJIMBE",
     "prenom": "Marie louise",
-    "infos": "Mwf+PdWE3WZqU9uiQrUYfYG64OKcIrvUzvO1Xv4u5V+2ByXJpMNRCvrmEj77PJdsh//UEuxTH5l00rO6fIAyV2f6tLs9xycONhg3xyILmrSRePBtVO7TgMacAK7cwJ5tDgUp0t/SBddVbkjG"
+    "musicien": false,
+    "infos": "A3GXy8r9QYzHj24Md1IqBLcs6VzGvnvJG2enOrd3FZSBRi1VEDuol5ajciDxWmLpCBABT8B+TgV//dfMXSFIGx2wS7TBTsEYIWYBBbRT/EAiqUd7ZvMJd3XbtPJL+3eXHhXQyoDN2c5PdQry"
   },
   "pitolin-mylene": {
     "nom": "PITOLIN",
     "prenom": "Mylène",
-    "infos": "UFetiK+TXN1FKziP17x2R9JvEz55U4RVSyBaPVMN1/Ojak8q6EGmwQSBVrOxkuGKkkBaP3bFFuIWNZNCtgl748bsQ0g0FiMH9vEm2O3iK2IpEaYEH9DxzV9n0Ni1k8fmls2mLaqibMfaKtj1QA=="
+    "musicien": false,
+    "infos": "vKxQq1H4LBIzcPeFESe+6tWz8r2r4aKy4Zl+EYlWyLQMdRwKTkGUKmo8raAXZnjVR6YniKbS0yNO5cqSv13euJvuk1fG4DCUOSf3qUHrIzfTn5yUW8fAbEg00M7braFybeoDi6QxT2kvAF41cg=="
   },
   "pollion-celyllia": {
     "nom": "POLLION",
     "prenom": "Celyllia",
-    "infos": "x+G8WqWM6MJ1Ubp5zbkZKd8I+eDkUk7ff22Y8KupslexSJ6vp81jYK6NZHMNgGWDuZwp7/k+Sti23ATFXbxlctOo/Emk5Yh5ohh5GnaiI1K4MfjuK5nsG3z53hsewI4TkymG4Oosd0NY6feN5Q=="
+    "musicien": false,
+    "infos": "w7G/HzqUe3uRHGKGbDqYvsBei45OOMtpqE8evyz5I2Bt4tIId8Ps2fRsk/GeFakMAgxVcQuWzaEq/4UJVytv6Y8KUl3HmnHR1ez/k1CWBYVEPpfy2ywSJ3wjWXfPDeCdlZcuHKbVzlCrZ7/Pfg=="
   },
   "razin-betty": {
     "nom": "RAZIN",
     "prenom": "Betty",
-    "infos": "nY+Gwi0Jz8EH4t4Vr9WohaP+j1g/5l8p+5ndZ7SQAaip5I6BAnITpWZUbMkbkdZPREdwd7HcAI7ZJSNTqXqIMXLh62NZlvxsleXHcqdZo2fOJjRcOC7RbfeHkSqmH/M1O1mnMHRaA1I+eA=="
+    "musicien": true,
+    "infos": "SntXT/VjI2+bp0+omxRYNZo+YqR/HRhrg+yvHZlmg+y1ekRdSz3dp7mpBeLMHPUDE26sy7pnRKeTBbu+ODBfh+Shdt/+LGy4VGRlrPGfOn92IITMFvbSbKr3WRpc7L6lCPdZa4K8FRO1kA=="
   },
   "razin-katia": {
     "nom": "RAZIN",
     "prenom": "Katia",
-    "infos": "LHdOukxPTrnWZN6/bsdXLmqaC+RDF2IC2axlltZ9nJiRozOF6P0Lm+Yq1s+7w4qCfdPBKFv6yCzwWUCc5dAYmZNQ0T80Q5ZtH6kmzO3R1uHsgmtr3siSjAEifKoKepTJtTQpS1VjHpFFvA=="
+    "musicien": true,
+    "infos": "1IiUK+4mQypcMDO+uZ4Pbt3WEeXHNfWcGvT4fYp7fypiZ6irUSgcANYmd+GyK9q+TCADDCv9DoBSoXLNo5pU1Mpf3iQJeF0wWrnCKNjHRfYrtLz9DaT6I3WhKA3ZtyLqYlZ2USHpyk3RqA=="
   },
   "tassius-djahnel": {
     "nom": "TASSIUS",
     "prenom": "Djahnel",
-    "infos": "rPi3IhUn7W4GEsdxqHL7f6EuQDt75jkw37usT/Mr6q/jWrv90UdyAzoZo7mqqgOHrgZHvx+7kCpJMnajXJW61OAyRiLo06Y9wY9ZfHBffuWXmQGbNpu2pdUUYDDHWY3N/7Xim3bn4EKfCpdS7iuWEBrFri9C"
+    "musicien": false,
+    "infos": "SgAv7NodZ0P3w75hsydz2ZQ/2uCarCqWTSXVpE/0SWBlUJDFqY9vNKXpuzLBHznydJF8T1DLT+Xb6Gavp5uQXS7FmOoKYtNxL/3apfknavP65qlxY3s9JiaWpSeTflCQKtVIGRG8UlJUmolb5osxPmzQlRVp"
   },
   "taupe-gwenaelle": {
     "nom": "TAUPE",
     "prenom": "Gwenaelle",
-    "infos": "qVK+gVb6hR7xKV/dhnVdlV+uuTyIquAEpSTDtIYD2oYb1fFqo4tes7TzBEpt8InV/6ueTKApaDGYcc5ngpsEpXMX+J4wAcjCmJSoeYXs1Jerbc2IVJh9QO8VDNFZZA6vaAYqIeM6rxPu"
+    "musicien": false,
+    "infos": "bnHAHXR2pQX6yZr03bPKubTz/c/QQ2RJnD5UJbPmItxDlfzuTzNCAJ7+yT50DzCyFx7D5sr1Lpo5vsQY756DOCCtmExtKRNWpvJ510rszQVzRRUaGec+srK9qphBgp94ayURpJBxm6kZ"
   },
   "thodiard-frederic": {
     "nom": "THODIARD",
     "prenom": "Frédéric",
-    "infos": "vtkHB/RzoV/JmJJ7zJHeIDXsj3i6DcFBvheLT5jbSo0846hLjbylAhED+04wHPfRi7xZ4gip8s85d0SD63kAX8FcKHwwxPn5K7qQgzmdHQdiXEaidnAIzcU="
+    "musicien": true,
+    "infos": "MchRo7jK7gj2UwjAZg8Z4YX8QvTi7nlYQSwSdij8fxpYlFs5X7ekKf+x+pmu9ng+eR734rwpNm+kOahkN9xGRZXzDb+BOoTG54E9RUMR4ESFR1i1GyyH0qY="
   },
   "bellonna-anna-ly-na": {
     "nom": "BELLONNA",
     "prenom": "Anna-ly’na",
-    "infos": "IGhTlKXXuMgjpg1u6AOs2SETiTWac6IZM34lsdcJs/WUUs4TQjURuZ8co94JPi6ZXsrGAeBKnRdeqxZMQ4w/cL2Iv64duvq/xdhCjCp717aibE7W6E/MqBLnf9FmaVIzf9+H/Q=="
+    "musicien": true,
+    "infos": "6JqTQHCmRPdsWpcaEH0oxL7ACfVaghcDI1JLvHZrj/FHbwYO3cc8fwvOrg55duFFzdu2tr9Oq3iijGq5nUAjZaEFmd+7KBA0tDbctnbdFvkOkBHNyzUZExFReJFb1s4IBSBY6A=="
   },
   "kora-anabelle": {
     "nom": "KORA",
     "prenom": "Anabelle",
-    "infos": "+vZlRm/w9RHw8mz5NriY2Tx/lQd2SyHMsD2unexmWlmK+jSCCH6M1dORA99Up6QJSwjFwCzX5Ova1ryH952AkvWO345Tx+NFZEU31tOXHsIpmOtLQivCh2IF+CQ="
+    "musicien": false,
+    "infos": "0irkf4zLdUFwiXvGlQ7HC5DrJpN7jTp3e2UpeoYecHh4NBGEKIJfcjveLic8mftTvbBcOyzuUKN0vm0GTJeDELDcXuTU76djHZKDXeLYJAYCxlNVyYT7TRuAJqU="
   },
   "garcon-elene": {
     "nom": "GARÇON",
     "prenom": "Élène",
-    "infos": "VXgH3ExM/4U0/9+6MmpXwu3Wh7lhOm1G9mcvY8Ocx/lFwLUSBhGaRtZ4/MEkMFzK5+z1AOYx+SAARcmx66N6NL0BaHNZdcyrXvFy215tbMj+7bQ2Xg4j0EnPERvHlFlp/uPSn3XNdjsoQrD8ohYhrWs1IA=="
+    "musicien": true,
+    "infos": "Ae873iD39omrtjbk8Px+s/r3KPts4KeUvrkGN5syPYWFg+hJavaDJfzS+Db4/Y5KKBl8Q5Gz7L8Dp5mJt3BBoLEm3he8Tl7NGWNJxKro/IJKIGRlHwGbC50gdSKZeJeyGrj3qks3ReEzUSb7RnbCHU+RZQ=="
   },
   "elmudesi-jean-jacques-2": {
     "nom": "ELMUDESI",
     "prenom": "Jean Jacques",
-    "infos": "Shw+bCtbOmuNBQdvQZgis8RD2t7VjJkROUgAna0nouHa7UCAgw9fH+R4QgDW1ryw1Q4iuAZ0Fp9hhMEHbTNKI/LSJwXzbVesqV6tWFx/5emT4UaGmDQwzlUXqt+Hfqj2k6bVozha/DAjS2Bj"
+    "musicien": true,
+    "infos": "SImzewcSUy5kQrn9Ywfq0GD325EAO2Rfy3vv2jtv+W3aYT1BV5kFrcX26FiCs74xAYq81pIDhRknC+ecfC7N/ROpX+xQ8QCjbnh8JOd+BQqZObB1uEaXJ36Fg4Su8b6tAWwvYckozMpdNL6O"
   },
   "abelli-yancy": {
     "nom": "ABELLI",
     "prenom": "Yancy",
-    "infos": "rcdZ/vQKnOMeAcx6J562NAwAn3UP2ctrlkOpInwWXI28X2XaxICylXsrflOO/SeoPvwkSQzmQ5GBP//m29+nkmkJfZA8m1Sp8YYE8c+2roDhDUxvwYWqya2NNUjDQU+UmYXv2sl6cejllZJf2PI3"
+    "musicien": true,
+    "infos": "9JrL9fxpgbhCSI2G61RVBYqVbVtKovo4qNVFF7p3n/hsawfHnc0GyI4cto+umzv6bx5NSvikdjJevvxbKEUtf1uQs5VSTaST1xTelvwi8GyaPCFyIr42YAC7NfOwPX8PAMTZme3qFnUd54mrdMvX"
   },
   "abrin-prisca": {
     "nom": "ABRIN",
     "prenom": "Prisca",
-    "infos": "3OvS/Yuovud9EjYNvdust4Sf8nbW5uJCz0GoGS4X29YwZfR979AJiNjjWhBww+f3f1sVro3mNyFfrrzK0N6bQk0GLpk2gjbyCCWUj6yVkBGTJmEStvwfi6hxGZPg9PHX8qLcxPiiIK70M6h06iA="
+    "musicien": false,
+    "infos": "cHNc/yJ8NOusAdpF2SoVJiEuqy0qJNf8mUta9llDeR+2BeKhaTe00uqkNBlrjBxosrRgvxHiP562Nw5tNr4b37ftIUhCSbg8lX+45LUz+Xk292HX4gZtGIc3jKo9vSzpggJiIjwOj2fLETCwksQ="
   },
   "banaias-sully": {
     "nom": "BANAIAS",
     "prenom": "sully",
-    "infos": "ymyFVrJiuSfT20iwnIa8BapYIYNsKnh0TtwSsytlQXTJSaUvGJ6ABwEq12LBwodn+Vp83qm9RNxninEWjmLQ29pM/13jGiQYzCMXD+is3Ctx28oZ75D10b4CVPan1y034Vyb9TWUHrvS2rA="
+    "musicien": true,
+    "infos": "B55rvQwwqzH623Fd2ETJpmOmP0yAaKWGK1qZGXW3sJtBfW//vr9WITSmbQ6G97ffouNOps9r7jgYGvZV7CIpRofegMO8zu5TrmwtfyOt8vV/Awa4bqwIJ13LcsytrxzhIzj1FYIDB977RgQ="
   },
   "bariol-nolwenn": {
     "nom": "BARIOL",
     "prenom": "Nolwenn",
-    "infos": "cxFzWha09LUV2PBSUoKC0aP5UbzXkU28Fg+lvoz7fllAnK4cn6v1L5Igj9lhPLjXSpj+BLnO1zyXL3ygXj8d49rFYmjFhvsd3YiP7RQNFiY2M+Ue1MfMre61O7At/4kfMfFE1gtJeRvJbTgq"
+    "musicien": false,
+    "infos": "o5cvrour7Fs5dnmVv2pMO23QgZ/F3tqbxMmVmn4NotsnPdyD+6OIs5EpDLFkDSjK07ChD4AXxf0JXSEz+z0WcDBXfLGeoa+d3KDzDOg9Guqptv+GwX3Pa0MmDtCFWCg0wrJbYRjp+IlL+BXM"
   },
   "blain-christine": {
     "nom": "BLAIN",
     "prenom": "Christine",
-    "infos": "yc8YhXZjpkjTJA+Pw5c0jpTqrcJ4pbqQw/1OR4r3iTvq5y46LD9qkonN9H0K1VwKEOxumI55VKA9PH23zrVXMVF6L4DYfEz4L2gKNOk="
+    "musicien": false,
+    "infos": "L7FbdCeYR31Hvtv1UEU4HNL1VG/p9MH7Wnj6pk9iYSKR6fR/oeJ++X1eF8duXGVeeeW+JMIrDGfBsucSe4PyOYbawrG4Yvq9ta0K42E="
   },
   "candou-christie": {
     "nom": "CANDOU",
     "prenom": "Christie",
-    "infos": "Q+pBjB5F66dljQuIvhhkrcaPXKi5RB/50Dy0VtKnrK0AmLIpwCZjRIwkchVNtF19D20cAtPRC2hSrj35XvrJHfWE9sDjMZjypH1fqgk="
+    "musicien": false,
+    "infos": "zqEIwbshWwswa+SM/2SUN0p7oOrGLPBkqItacfIyXimBzksNvPteekmNety2XDMSMHbi5P/xBWGsYcRVfnqOkS/mZVp6ePseurm8ALA="
   },
   "carpin-tely": {
     "nom": "CARPIN",
     "prenom": "Tély",
-    "infos": "BmAsx4ci7aTaukFPCrEMK0UsNfdY1tiA1csJ9OMWsbjYXQMWpqfBfIWhUqYnYaRQ36Yo9vh2yVKI4G6iQZSgKBrISIC1xQy1JgbsvcwpYI+cNQOZDSthTp5EfJfrXcRfRXfxN8KBEZFJO8p3"
+    "musicien": true,
+    "infos": "/1ay3WafbY8sz7fJFcGJHHBDMKQ+JOAFFZt+6PNdk+ctvtsKtBNkbyYXIZDcrFos/EsUHm+RKkSqoJ0SQXeaMznkP7WrmTbUQM1m/9AqJXTnVtRewOYeyROabytK/YOwLc3k4iuC06euZfvx"
   },
   "cesar-auguste-stephanie": {
     "nom": "CESAR-AUGUSTE",
     "prenom": "STÉPHANIE",
-    "infos": "K/WrZm1lPR4qh272GsGqtZTpLTrYX2DI6wyxRoRSC5yRFN3kVb/aOVZ9td8wWKC5/KFYPNDxaEFAVJI6R7FLwssmsNihJ2om76l7aSf3eSx34bdxrGVY/rtaxTZQZe3SToRffju2hrHAy5+ip2q2HH/FEyk="
+    "musicien": false,
+    "infos": "N6fKkVGTnQIA4lSP3tqF4YL12o5q5xh/XUnVqT50Ai3fIZ69PUw+kbMBb9Iny8QFXkYbX2yYEZaRaxFhWet/c0XO0AdK1hoXCaST4j3qRdvDorVVsnD3j/uQvVtPRxNhyNEj1VCDuzqCEuppuS+Q/AFXVk8="
   },
   "christophe-kynsley": {
     "nom": "CHRISTOPHE",
     "prenom": "Kynsley",
-    "infos": "17RdUE2piRKNOkTXjuUHwfv2DuutD2norVlJEYA54rry9Uc0fq6tdBbPnisYRnFsPtCpuhWtpQour44G9BL0FockcXPvO2MG+tZQuCM="
+    "musicien": false,
+    "infos": "uzu93Ko4WlKcuLyhd/abkxGOsjkeRbTsMJpnV2wIty/j3wyrejKDzBQKZyziK6p5EZWqTMPFKFR8YZEPsUXYFDCY1y1MLuroou7DOuk="
   },
   "couvin-fabrice": {
     "nom": "COUVIN",
     "prenom": "Fabrice",
-    "infos": "Y8v9HRRpOO8NQ2/wUsFTw78rqmMIr6zX4frr5CfWHqMOn82GIYJtZg1UpwZ5yRvZBShSkrMImvk4DturtkbxuENkDWvVgo+glciWYxxVIY+hMFo6lYGs25aNlKFhsYllqOxyHotdTuQga+mk1eQz1HXd"
+    "musicien": false,
+    "infos": "9MLBNOKLp930ums0Yn571JR/v0CjaEstHYIjrbuDPz9huamG7OuUegefssUqKaA3Du811VE2nn3JYCqOlevkccZ9Q29Y8yGbQtDUJVTABsYHPa+nxdn50n9z0Ww+bZJM6Q3X6bnIsgMyRFdHmyzZnSl5"
   },
   "couvin-ines": {
     "nom": "COUVIN",
     "prenom": "Inès",
-    "infos": "wfOx5b1vd/c+rtY0PGhTVjhvn/T8spiEZjCZDZ3Wnvo97rDOWGJwf6xmXvkqyOj6sSTlr21tPtQ9nobKJ50Yt7izEJH7KsMXS+To0xvVvAv10I0XhUDsYWAns3SBeuCO0a1u9reJAahOnAs="
+    "musicien": false,
+    "infos": "doXQEpnj1UtUj7J40t41dl5wMYJCLKw9BQjO0O45fLqtc+JkU4gb1LG3pR5apYFVUVi9CgVc70Eyg6u9xqhDgHc3NYl2WuYl8zBV1zGltBtGTzm76NIX+H+2/rsETuXGpj89obDMZ8VJDMw="
   },
   "couvin-marie-laure": {
     "nom": "COUVIN",
     "prenom": "Marie-Laure",
-    "infos": "216QhHVhtHg/uzikuvZ3kcSPBcByW6U+gnYJHKqPQGJyRrbOxGjEWpGK7CJD7ICP/ylEU3tNvE0B/ANJYLhpkwK3jk3bOiXQFWsJRoSUPNP+InFc5aBaFeqaApiLKaKNC7vTyhIADGPuzHWHXA=="
+    "musicien": false,
+    "infos": "n8c3GTSoOwm5Z8iOS2X0YreOpE3xrD7RZ2znDT1u05DmZ7WPFcdF2IldiB9NLZGs6QeOllyELHGqkfMyqc+FOwzdIuEPkMA7JdcgNmkM7yaGJWvKbqEu5gYszsVIngZMDf+Pwx+5TL3Lz8j6Ug=="
   },
   "danier-kessen": {
     "nom": "DANIER",
     "prenom": "Kessen",
-    "infos": "0utQg7b6zjwGykhx9zOVUS6t5HjtXXHoI+uUa/BtAEWtqGUORRoGQ7ho6IZFhI9lnKdEebXnt9CyhwxUHbN9u6WiryHbDH86qvI8OPz7LZLPxZZmGRG/pf7DbKs="
+    "musicien": true,
+    "infos": "Kzh2rqCWPuRuY1RtMMgfdazsmpp3LN4VrhTvaL9D7I4V3t3xyeFE+fv+sXJvlgxMY7yK3236PZPgallgSHOV8k3Gu6eqLucBS4v/8N8qHvxSvrOApwkOpfRI+/8="
   },
   "darin-aurelie": {
     "nom": "DARIN",
     "prenom": "Aurélie",
-    "infos": "ZUWUYlzh+VCS585/J6lMnh9Kw5YsZ7g7lR4dIs+lJfu+1tcVq22o1ywpZ9nUeJltJvxSHcgwZxbEiTn7+OmAumTYy5N8QeliuotV83TzkJ9/vYA0/mUbV57mFHn1XrzSf1jPhVgCxjrg7P4="
+    "musicien": false,
+    "infos": "Nj6BDvXdq499Ky23anKgrwpPzYCVHQDviGQai6My1junAlZZqu/4nAqKOaRFOZmrbqQno/sBTXOmAWFmqbwpV6+v/qGXRB38gjsFFyLmN9P3EsQsV+kV1oFj+EIkD/+xu+KZjxYdVGHuE2Q="
   },
   "dartron-thierry": {
     "nom": "DARTRON",
     "prenom": "Thierry",
-    "infos": "LUJ73MS+lajMWUiIEr+67xPYAR4eidg4ImtHeRYrjXONR36LpB58Ir2TMhHMiN8S9ffpGPbpv+iXpXhVjQVDgJDuk83OTnw4hEnB0bvF9olhHUVz9SJVuBU3Y+UmsBYoP2xgnvquPN7+KyrEC9C2"
+    "musicien": true,
+    "infos": "kT5kEcE1Y2QQo+4IX/0K3/zfyeuU2UtcOyV8Ok9aXjtZvaXvtRrNyI7v6nIRtcsmFik9M0yn+zGoIJm1npJ3Xyk9D/+ANXS8+o10brq7qwknrCbB6iHrxzltGSMFEnlObULu0sLan5+hjqrzYoYL"
   },
   "dartron-dollin-katia": {
     "nom": "DARTRON-DOLLIN",
     "prenom": "Katia",
-    "infos": "BikOKUTuOccLaPXt2tIQCtTFWUDfebDNXegMWAFLq+xqym0hJHCzloDFiXI42J2oS0uITQTzDh0eBbNmDgvVJvHXm4KpjBfYAWbIYkUajz+bC6Mb0FAVluTgzfaM8IHVfcWHcmGaZPXvrXofJg=="
+    "musicien": false,
+    "infos": "dXbhuPbW7yVS8H2ym+5r2eOyF+NOEcJxV2GWaidI1NOx6aKdsOJVbUXA9rrRUfPdu+8HH3+HX4TYudJqQW6POhalcDADgE3yjDo0xYF/7D5Npqo0bdOByV1/10oUpHOPC9zHBwNBVECcu4L+hQ=="
   },
   "debs-ignatious": {
     "nom": "DEBS",
     "prenom": "Ignatious",
-    "infos": "7AsP4ys+KgSXklReyHFvcjWdnobfUdpQAbmbYceTQ2e0vsucHEWxjJdE5zY1AELW9lPTDDGtjvMvUykE03m4MKeBVDpe1nQtUAhLmtWwQAy+gD8xOks4Zx+L790deMMLX09zNwaEi+dpx4jfuIE="
+    "musicien": true,
+    "infos": "3eqXHjiE/VHEtcWEeYHD+q2wR5GDwx6PNSGGsU4eGFbPoaUbpG/RBbQg/LJa1Ft84aLL+K/z5OvDlg2mH8PMDO40lqS5l4+VI71En1Sa3BexL3mleFnidDKc6q8d+vW9D2yKCtDE8fuLAkHgxzQ="
   },
   "destouches-anthony": {
     "nom": "DESTOUCHES",
     "prenom": "Anthony",
-    "infos": "RxHE19hR+W6cZUDR6RhJ8fdodvEBIQKFwP9bLCaVwtair9cmwleeZDpSgyEF0DHIv8YDRRUPEPmSH0fH/YfBhKmOJ/dFojeQ+pCJakO3PzcGi4TTYJbmxBrG0q+5RgwwBthde7JfOSxRf3er/BngZg=="
+    "musicien": true,
+    "infos": "CykJXGWLWl3AiOCRLhbS86BjFHuCbo/Cg5+bBjRz9PXdXnkpd3wADMsiN7xushs8Tch7srdfu+FYsiQ82oGudt3CzzgegmNfbGdZvsyM8YD9MGgwL7oAfL/8t0RObpyaryTI0LoPFXyzvrVxAS/sbA=="
   },
   "divialle-audrey": {
     "nom": "DIVIALLE",
     "prenom": "Audrey",
-    "infos": "tlAKVLjPwwnzzT+jpeG7EpafPESLl5wmAiG+20zp7R/7Pet2qgaXgYW9SsLnwLqdqa3qZgSz3qsJUmq6MzTXpHw8d7EJoONa6VEqfDb0wzeTzAnAFNcWsJEQYnZFuRtZI6h+96oKrVgakQeG4yxoV/+3OdRZ"
+    "musicien": false,
+    "infos": "eNif95WxrkHHt/ECRa54OrMkCiwmzBJ9zZPTrjWhzS+2+wX+DIit6lvF3ggzYkqr6cNX9JfmUuepr/gbxqisc3b1psk275GXE7CdMuGvD0Ymv1ZesRR61Wr93jq84Dejcdei0BF9KActOVHzm4x5JnKk8HOO"
   },
   "duro-kelian": {
     "nom": "DURO",
     "prenom": "Kélian",
-    "infos": "kd8OdFONT/ORzaV9CLSo+A8OxkWGZG20X/fIhIJg6qnzruMUK0iYtZ1IZUtagHcs61IZGtsLBZSQMxTKWbMRQCz51vddEN27K0O9JwRdaJFBJSTpgPXyZTXhmgWsaTjY2PTKJcpsnAE="
+    "musicien": true,
+    "infos": "d9+WtoNabtQth8I0eKG7wq4h5UnffUxvNXyWfF1Y8iOZGm/uRbiEg2dj3ZgDiiWqF3LeEgI5m3KYnC6qZAyKmFtJLCm/Q8YRDpNUgPj4++Ut3DkzuLvCIV++Yd1xZZAGChLx0UH8N4w="
   },
   "firpionn-raika": {
     "nom": "FIRPIONN",
     "prenom": "Raïka",
-    "infos": "MR/NIgIMC8PKvQFwXjMXEnoSefHQJ/oxIhnFitqiDaFR2ptLX0oWSdNKyYYz+XHdDZ0Bd4uGSL2PWw6270Z9A2qOaV3QKUrfIC7zt+c="
+    "musicien": true,
+    "infos": "St4GkvR9HsT37iymG5hqls6wz0GJqgzeHQWhScivniYEZfp+CbGf4whnyQ+0/rneiKoq0zrjWZYDqSb4FwORIx4TkIZD0jsXDdiljuM="
   },
   "firpionn-ludgy": {
     "nom": "FIRPIONN",
     "prenom": "Ludgy",
-    "infos": "yCl+HopD0a7x1HgJTy1S9Hoym2VVzhsHBDcVp0ILAQH/oLRtm7EbS6KCuHzOhICVdjbEjRoSHFyvUOhrfpGE4kuono/1F6YO9uYMEg4="
+    "musicien": false,
+    "infos": "V8r02vgZ6YhVQknqXlNsgEIRQQIHHK9YW7VKwSYc8V8QPPhA8haOtvbwBiQ7uNCDd+Cv06P1A3LE9OhkkdVuQlk+mSxU7+ikhmkgTsA="
   },
   "baltimore-firpionn-jayden": {
     "nom": "BALTIMORE FIRPIONN",
     "prenom": "Jayden",
-    "infos": "Tknx/CrdO3z++b7lemSmNcThDDaYpXvrvXbS0Wp0qazzvUoQGwpgIy8S/tTn2xEpET55QnXfPQw7NzKaVVuTZL1YWP7qInEXBCl0wzQ5H6cWS7SzOx8CW7D3egl2nAAFyjsnk/xZCu8DgtsUPg=="
+    "musicien": true,
+    "infos": "rWF7iHV4JeWT6d4mf6KikCPbMQ/wI4lU/uOunPaffHwyCy1dfV1Gf2SGgcEieME8rSC6OZ/7V+78ME9k83RFtims4VlGYtmnq8FwPM/rVLLwe0/g7tWPT9pL/l6tejJdCR8AswZi66Dc3exKVA=="
   },
   "fulrad-pittere-gael": {
     "nom": "FULRAD-PITTERE",
     "prenom": "Gaël",
-    "infos": "2gbIJNq6OBkB5Ri8FVz0NpZvlsAYjesW0LjNnj3uw2WUhhBk9/OydoH9J9DoRpAkg8MyPWIS9lD6nScPni7ty1hCKvUgokOrjAb5CBkXbPhBSC0Sn8A8Af/laySrEey51iAO6l41mYpkSH3JeR30GjURyQ=="
+    "musicien": true,
+    "infos": "GIeQo3Ygwhvk2QPFP0DnX5BnoigNGGIB4dtUlk+IlXifmIgXAEpuphQ26c+g3RuniiHOfFumdzqkdQciXqaVi69CsqJLRttG5+Frz6K24hei98eBpsZjCWNlNWt7n+wEDd8QmPXf/BVKNOc4qjxb/VwARg=="
   },
   "geoffroy-sony": {
     "nom": "GEOFFROY",
     "prenom": "Sony",
-    "infos": "zb0Pzs8MyqiJRSWAgMLYcBdqnTqjLuAMMHClPccblkB8WB9TMh5b064kStbXcMVxuwNiD5CyQQERW4IFQTyDTprlvJbIBkTKNJi3curWgoOR/pnKDpNzCqgt9Gi2XGhT/nqsrJZvVZVsmd8="
+    "musicien": true,
+    "infos": "HkSb7jJYO7PncmZwCQNUCQLcWTn5c5y6AOZ962qLdBsDVSsxsD9pL5h7oEzn9jZIB2hcodUr5qMqlJRMzObM+WV9SPmhSnFPM80Tj0ibSyFhPfwPpT+0vnON+R4Frfkf+jPabdb72Quy/M0="
   },
   "gruel-lyonnel": {
     "nom": "GRUEL",
     "prenom": "Lyonnel",
-    "infos": "2DqhosGmnq5WBRay73DqC++4MLxS6xWLtLN6uloV8MBj/CA5Un+ayTQNdCNgL+o0E3F+HJOWzM2YAaNcChOHIALsiVCEpXtusA28I3xJVH+wmaL5uwy1te4hKbqtyxKDkvZBG3biJiFFywIAEutq"
+    "musicien": true,
+    "infos": "b814S4gGXbs2VbRsKFdxa2DCkzFWmHdVPNtoguZPci711iJ/bO6ivPvaZsfTmoQ4hga3SihCD7v0kZN42V4WeC2EOO/fzjaUn4jbs//QwK+ahv5X/qU9wCQZGm1qIwga3GKps0C2vL3FjojEfzX7"
   },
   "hebreu-stella": {
     "nom": "HEBREU",
     "prenom": "Stella",
-    "infos": "yac+ZVtYU7IvcWOnEZpQzDqIP4EedEj8h6FC3wSECgyJdm11Vij4lHfuJWl7FvYd8tXZ+NhRe5gU4Mhye0ko4prh9HjISeMVJPuH+59t4yKyq2rFLWf++nmUCR+zzIITXM9B8sa1FeoPQsXsSthkjmcQ46A="
+    "musicien": false,
+    "infos": "J1I9r6Ryww+zN+z9+y5iXz0hTOqg4IZaVFhaZ7ctCmc956brWSqvMiofz32tOYu93kk6zfEANi1SK9pRSN5ulH3SKoYll0n5cB/EweouYLOqBXaSS2blyh20dloWTyDFuBbcoqeHnszYldGo0E29EET06RE="
   },
   "jochel-widdy": {
     "nom": "JOCHEL",
     "prenom": "Widdy",
-    "infos": "lt8QoBQn71oLKA720E1DeAAy5ylrToh+nlxW3S6PzG/MuFf1w5i4PuzdvhJ+iJ4c8jDnI1x3WhedQOzVCz3nkCI0hXgZJFEmW6dlHj4="
+    "musicien": false,
+    "infos": "HLVJ3n4bap26rs7AjoNh34u5fEcr6BOfxVD7OWwG6iLk82XvNSdX4OLIeHLV5JHRcrncn/NrfhYqGDh3WddTnR2bDOFWGwCwPX3IehE="
   },
   "jombert-sebastien": {
     "nom": "JOMBERT",
     "prenom": "Sébastien",
-    "infos": "By4xR6PwBxjUIQsdJnQ8hVRHfDYaak404mukWmmK7Xibq+thRbm00Y9l0lUeN1L1TPVIXxROed0HT5bzExydpiQvpNK7kOjktqskvyS5o15AVorK39cZx93vNBOZZPHmMaLUM5u5cnAp2A=="
+    "musicien": true,
+    "infos": "CnBk+BsMPxbrpodNwoAIkdAl8aD8dRp5hORzTc+8cv7QYpVanYpJOlQqGV+tEzSruaNQORwQjYBEYUX9ro/TSlOoj25Ft5xJeG7nIyBxfGdJIjsYkAbFU7Wfof3ctwvNW1nPpTQ5oW0LlQ=="
   },
   "joseph-lockel-linda": {
     "nom": "JOSEPH LOCKEL",
     "prenom": "Linda",
-    "infos": "anKXNNJr0TzkNK7IG4nHn7r37YpqO2AUCe2rWZaT8tSU8kD10JQpGolG51RMMTN8rFVfAjePjETMnDcaXf1Z5vGEFaAaIh2o6DdSTzUDEmvNMIW61kPdmvsME63dIwASGZ7G6NGkq0fB2Ptx"
+    "musicien": false,
+    "infos": "Wt79SssClWIMRfvnGc/8hvQek/h7hiHQ6Bya4uQs2QkCD4uVl/Pvd9M/XhxSLKxNYjeb3+gGZpegbhLB8u6TWRR/jo1Qab9Sufio+5jFTtMJHyVS8WoPHrfrpr9HBlkMH94MSv1WXi12JYic"
   },
   "lalaus-marco": {
     "nom": "LALAUS",
     "prenom": "Marco",
-    "infos": "ssEYiUDvoEruclocQzOsJtZaRN29F9ih33eXMSXd9LFSMB2rAB4wnUqQYDHRZx+obZVslJ0lPCtg8ZYOVy9tA6lVDR86Z4jq8yb1Tc075F7Gm5LXowMKXlCxctK3+j4/SmFihlrvZtDYb8cmHzizqVI="
+    "musicien": true,
+    "infos": "tcm7ydJKkwjuSL7rBJoSb2kENH9xhvNzQkNnfkeu4fgr/ZJKCqO/IyKwYvUS6v1nTu9EgjL8rwxxZA9orFmwjFMFtjSxk1UkKYEvirrqEqmDx6cRFH/5tV/W4ufZGLoHmp2i5zyksiRfOvNdMer6qcc="
   },
   "louis-maite": {
     "nom": "LOUIS",
     "prenom": "Maite",
-    "infos": "FE0M2D8vzzuhgkTBo5tak0JWcwHfJt/Kpdq42ZqA7w4o88fEZYiEaCmU6onXf8Xquz3jOm/6sCDC/OGJjV3zTbJWvWTqKMvBCl5qZFQ="
+    "musicien": false,
+    "infos": "nihZ22O694Op/ba91pAPXShVsKlcot8wRZsOjHKTU+WoJrcedzesfWWP1TY5lHiElJKYZC3UE6WxFIZGIP9PUGTszSF7nH2Oybdp4/E="
   },
   "louiset-sophie": {
     "nom": "LOUISET",
     "prenom": "Sophie",
-    "infos": "MCZH6pUha0x4mxaNHmG0yFlqW0/A7X4WS+QxCZChI1hdILk5OkNFjnd2Fy+lJOxfeHW9PNrUwZkJlAP+sqtKHLJowwSx7fK2mdET9X/TLA88+8f93aWRreUjhiI37J02A2jFQgUcrnxSXdYSuJs="
+    "musicien": true,
+    "infos": "3VnNKaxVo/G4B0qS7zS76Ys81PrvCntY3xxvZvFkshe9WvOOImjFLndU4EJO27dVhsCDNnEh9BF2Gw41t5pXqA7uGbxKApQ0vCAUbMJ/aUtxitx+V61m13utHkw9nrmcNmeefav9crviR1wmwq8="
   },
   "magne-meddy": {
     "nom": "MAGNE",
     "prenom": "Meddy",
-    "infos": "HQrZ8fn5ZqyEXgOeWtFi55GYLjIIDbvW+oOhoNemHvzo/sZBx01bvehXcnxAzcLqdQA8+vJ4e93ilRZADsheo/MsyF/xkePxQnahNeDWJPsBaifggkhzMe+2BGgDGYCY25jWPltfPotG"
+    "musicien": false,
+    "infos": "bx+eG2qkiDx87f01Db0F+UcXpE3Jp1mtxqN+MFKS1qD/KTLTzgZoH+NKng7bz2+43dy7KyjiOur99H7zYrGxVCvPooCt69YH+ZyH5dH3ueMcbOBbw9DjDnHPVW/dlZL8Y20s3ViCSj/a"
   },
   "mandine-karine": {
     "nom": "MANDINE",
     "prenom": "karine",
-    "infos": "H6dDRnSTkdtW7YCWwmoj9uN1bPkaDYuWwYeN2kEAcMn6qrK0UTHoKeYymU4D1uA/zfDIkyI1HOLPpjkCUpSuLErniQ/yWsQ4CKO7hxhCYP4EFSVV3Z4EvGVNrYipxtXbrOiG5LCtnwH5YuwiiFIDzA=="
+    "musicien": true,
+    "infos": "u/B0RMBvha04JNEQmDqJiRsYsRbNqjzcY6aioR6LJ67Tdz0YjSotgCoWpnP37Xadc5Z6p6uL+4eudyBsPDvS8SPEtEzNQNj1Y9ukTNzKQjucGbrVeau7uVQjcqNMykP+jLgSPLhEEwNsJaWGvK/3Zw=="
   },
   "mandine-frederick": {
     "nom": "MANDINE",
     "prenom": "Frédérick",
-    "infos": "rAHfIPGGUbTbxuO+B23rIbXdYKfbIemnXm/OS5IyybNeXgKvMYuFLwi4AfhOL6DhJblFC44um7r5f5nsfnmta8i8VyyBDLm/mY8CI8ZmwIBVzRreSCDG3tV8tatYINUdd7GHLL1TZ2F1MDU="
+    "musicien": true,
+    "infos": "sDW6GKeB38/qzFQFhzmMe3nJt84iGb5ypQnz77QCbIpjJfGgs63SQdR2jsG+/DFKfxoaGIG6MPPIWl91UommIiE0QO84ZXChhm51lLZzGhE/oyCxNqMLu60dTQYuPbU7frQD0lyBF1FQNas="
   },
   "mandine-enzo": {
     "nom": "MANDINE",
     "prenom": "Enzo",
-    "infos": "sr1+85ec6Tl0qAK2PekzkjGUnsSND9e2yo9W5e7Ltw+AEIn8m7oL/t1NSEei1HPr07fSR9nJcyHdFxCZc6SEqI2Oy0r0Vna+ff1n+lAu6qawyEwyiqyU8TtZ01bWsfniPm91oUzRrKcg6Do="
+    "musicien": false,
+    "infos": "1h5P9yDiVtcNikX6QLr+v2ZqUJL/dTjbwWr+4ywALKNs59DZkU8TZf+p4Hjbz3Lhq2k/jxCmtaqpOMFLsy2dNtPGuxIXcL1ThC7twqUIHoavmykX7k5JLgCJMDRaLgl7ru3yHOAmDK6bQgo="
   },
   "manlius-gael": {
     "nom": "MANLIUS",
     "prenom": "Gaël",
-    "infos": "atgYa4wcNcYJMgjl6kEhvvZ/NjC/wpnn4L0mHGjMUyDy9P9ehXhpbUR8D2WnCPDPuj/b7XKVK7tJxmmXzW/gPZX0ZtTNuYXoicQS6hM="
+    "musicien": false,
+    "infos": "JFkoc54DAkfcgduO1Yj7m3Lqdtfy7buvl/fK38R23gFmsXaUcr+vwKlnqaennMdPIjUvJWTgjXEvVoyFe1ZXfSTXPKfe0CEDRQZc9U0="
   },
   "marcel-cindy": {
     "nom": "MARCEL",
     "prenom": "Cindy",
-    "infos": "BGbrUdJybAHjMPCmSbM3dIsmBBwdgjz9+WXUrN+UwIlFDjluJaedpn/qJsvdX8tPNF69EFwc50/kS77XhzcnNdLBjDPwsUqTU59xw/3t62zwdQot7yGmE04zh7+DHV7RfmFD9r8fXc6JIg=="
+    "musicien": true,
+    "infos": "SLI7tReGG4Jdb7JQz2+exPxO9xC5y+r6ZBadiZJadv0vKyazEre7XMLxd65pnQ+8wU/LPBfV1by7NKT6KcUeTsUS7R9BKs+EcUE+j3fxevA9ymKU41B64eetyut7hYr1+WvgjxOa1DfUNw=="
   },
   "marcelin-anthony": {
     "nom": "MARCELIN",
     "prenom": "Anthony",
-    "infos": "oGVItnhOKSMrD7+WSXGjDq2bIf/5vkqUAHK/AKYGPdO43lg3qccTFsJ1MkA9JNJyGk2pVp26GrlEPRjVn2db6nllujeNOghqB5fO8Ls48iVPmP7kepFsLnlDFBeSZfaXg4JqYnaA0HjUO9OeqRvVBw=="
+    "musicien": false,
+    "infos": "O1NYNK/jIzDzckXjUipm8kv84UDByLZN3KdXygwnIa755x+5dQmTBZ70RGStbUFr2r0134DQ/27Yc15NO3x12EiR2Ars77vsMftkmvaFelqIOUWF43EgQIXb/qRMcNpTEHsJJbHqrrkEinjkyfVtrg=="
   },
   "mathieu-garry": {
     "nom": "MATHIEU",
     "prenom": "Garry",
-    "infos": "Z1cEQl3dDPp1hvE20ivaFtfe0l0XxOMW/wFU+7t+3TfqjDHg03Ivb3ychyTRqFGJ18MO6FgnbRQsemwAf+RrE8LqtA97sPep04MtTINkuS25wi2t8H/fYi/4goryALpAqLd4GGE2htwvUsWA10tX7Q=="
+    "musicien": false,
+    "infos": "/hqdGBTaMFhMZmcXeUXf+xNnbdExuUFOu5+dGBTg5kWSasAeY9tEoi8v70UzYvef4v1zaCAYCfTGtu+RMnDwCdcG63eUwM89Gf0umjk8QEaoRSD/zzFuESiaoqRjo8PWVvDAtDNtWS72Dm1xErEmsg=="
   },
   "mayoute-mickael": {
     "nom": "MAYOUTE",
     "prenom": "Mickael",
-    "infos": "+jvE+WnUJIfaQccN5FX+ErRZVOA/VIqLzZhfMSCyKe7tyrA5ObxM1nhCD0BuT013oG1d4qu2BOV+7OJVuZ+R4wZbRLoJXZ3pFIFRKxGhGbf71EygC60B+K288hGKMr0iX3Nd+fJA52/v9BylAA=="
+    "musicien": true,
+    "infos": "xhBfa+d73fQDYN5Tmqu7ydwr9sjpw1wJBp3dFV8Vs2M9ctGuJUYsYcTlL1Xed9MkmaInQnAIwAEy0Okj1qVR2zVkfQhmqPi1j9xHYNTGvQVICVHRh2UBDF2VA4zoe5OIEVvXOUZxImiWiNclew=="
   },
   "mieulet-maggy": {
     "nom": "MIEULET",
     "prenom": "Maggy",
-    "infos": "Z1xqMRIGdLz5bl28s+YiBiEWhrcgoYSVD4xIGlQ8Yru6lqIyGugc5va+T3FqRhzhlWO02OmvID94VGrS6pgfhzJDwoxrEl1Ay1ur9Kc="
+    "musicien": false,
+    "infos": "xy/Wy4KKnZDaIMlmaI9+a3KNUCT6JmfU3k5HrubRazgs1NsnWnhSqWxpp178yN4c+u5f8rNACFLUCV26fas28NyQmbgDxMmAIAIgGtw="
   },
   "mieulet-gregory": {
     "nom": "MIEULET",
     "prenom": "Gregory",
-    "infos": "S7ohr8Sl7TCIZcZcMduD04EHR3h/SMSU7oaw42NCOVMXQNgacylr/eMSxccsKgiS6tTw9oKM7y8vUPNsBDrxEfKmO5b5SuZVhWnjQZNvJUEE0vG0lSfL5qbDQTUIAHLXfZdhLbqDh+npRa4="
+    "musicien": false,
+    "infos": "sF/N9707HuaD+Hw87XkLcxTJ69LAOlbRC2mlWekU7jhHwX/likiJDymBL/HLvmlWqCoKe1fAGeL/9jBEAt4/1Yb1pnpn388KE4ZFtF9mqG5gEzoiCfLauHGAFeovUvVjNlhOtyo+SjSkRig="
   },
   "mounichy-katia": {
     "nom": "MOUNICHY",
     "prenom": "Katia",
-    "infos": "Wfhed/NsyGWxDQ1b5/MAuqcoo00gPQO/M8tNBLLb5Mes9rMVi2yq9CNPqpEzeqExZ0+esvier4yXCOgM3Lo9T8Qi1SP3Qk+sfLpX58e70NrLuzFpQe9ul8tfGyHzhUzUUw2xmthDvxYPZp8AuwPE8r0="
+    "musicien": false,
+    "infos": "F96esKrlBLTMc2pz4DUbdSYIE4Kzvu8qW51Nrce30sqosTRUjlZJ/yX887POeAM1eYw1Kepm9oOq1uo8329WVr3CyfjQYKS/fhuSBN8khMWxZNxdkXdNnTrybFUU8T1OqI00JwaCZMhJ7YvXN0nNBjs="
   },
   "muratet-mathilde": {
     "nom": "MURATET",
     "prenom": "Mathilde",
-    "infos": "VqUjaBQ2uBn40W6KbqSIS4XOYD6fkJHMGCePZdGBNGfiufUzaFoy3NA84RLXE/IdGor4LimNXT786grPa6SmId020RUS1IzxHuI5k8A0zH1eQbMJfJgN78gd358iwsbPlqRYayHtlx2uloiI41gcKdyY8xTR"
+    "musicien": false,
+    "infos": "RJ3LLoFiLVGJahnSf9/AzTY3WG2po899sV/dKLV5g44dqdaS3et8nddIquc1eX8Jfh8lm+ab+Xgkm9IPYPD7xEAfscr8Pv4aOzTr89f0pscYE5uFMCxyWxUws1wglJcR+CaWn+Fk0371dHPyAZw+Gb1qhWtF"
   },
   "negrit-gilbert": {
     "nom": "NEGRIT",
     "prenom": "Gilbert",
-    "infos": "/dbbAjOD8ksWoxMaKUYELMUQAmL/CFgn76fQTtpAc4nCdT4jBFfhXaUlkqgWXUDLsVIHwlIQNK+XAxoV04zFpogODAFZzdt5OoinYwnJNLnyjxZ7bhfRhMIwZ87UXg7WdAw6vzqYlyVCDPn5iOs="
+    "musicien": true,
+    "infos": "j7MnHdcEKVXkI35ZKGMN/JjAy0aSggfuBqwIzRrEMJ1Ugcq9Nzhp6plwj7/6OJYfOVI5N+3pZEthlyA+oiC4fpd5QRHdURIy+RU601CwOkZE00GKdjtn7runOHLGqVHU7GRRSi8jnD3zkwYcuFc="
   },
   "obertan-noah": {
     "nom": "OBERTAN",
     "prenom": "Noah",
-    "infos": "xOoELfiMGFmL76s6ddYwKdEqMXtQuqtzvma9qtGf4IKMJrZZw0DQCp63agoF/kSPW4CuRj0b1Xpt87hJ+M9xZSfC3u+mQiIu1rzUbYg="
+    "musicien": false,
+    "infos": "KAzRoTkSbb4ysju1nza1Mx1I0QCoQeG1plk3eg9R94fdhy9jPJy0T1Aa1UBcG/Q4qIrSLIyI8IqI6hhvzHH7QwB9nT/ty+v9XtIrNWw="
   },
   "pancrassin-malyka": {
     "nom": "PANCRASSIN",
     "prenom": "Malyka",
-    "infos": "PxflV4wIhvExiTNqOPfTeF/Nd3msqC3UtigIMEBgVh4zroNZuxmbAM6+xruzMlgvN36MvrOaoQzhd7Mb0l5VUCGX30C7Nm3knOjr3ym0/qQqJGJqE8rn+IZX99NBX9okbQdQaEfzvXNIq1W3Qw=="
+    "musicien": false,
+    "infos": "KZUDCPLFxLv6dUyi6Nb+uRqBPDQ66aKudHe+eB8lkwJpi1NKFpCiDHP0VVwJqGNeSIGcYsPOhSCFP6n2YPL0l+tIAuOGAQDWabvQnp/yQWdQHXh83/o1vTwEv3Ui8NUk/GhDZTXSSHZxWSOvBg=="
   },
   "papeau-joel": {
     "nom": "PAPEAU",
     "prenom": "Joel",
-    "infos": "7W9Xecb4JvEmhP44AKKGk3ZK8D5DdImhuVZFOoZ/RFDcBSxwOQ5G6VBdf/VsIdwdJ2rFBjhHCCvBi6KBWZ/qlh3yQjf5vlA8la8QxMQ="
+    "musicien": true,
+    "infos": "vvmsSGDaC5H6Aj4IkcGjQy5EmfJWKxqm3koD7Qsz0K2BqqlV9C0C0HTRVqRJKnCtPdBg10hGK/+ei70XmQZpxsSVymusXeHxL+KON58="
   },
   "pean-jean-marc": {
     "nom": "PEAN",
     "prenom": "Jean-Marc",
-    "infos": "a9epuvUU1KGseACGGYXAIosoRZ5liO1Hgi+P7vDflJ+siQvqlqhMqAY1fX+0LgPwitg+b7gR4CrKY5G0sVPmSbOaUawFI5ji2Z4bYBtKTx5Xxgv6gwaIiMueoYSKWY+vNEDuO/oz1ghQPQ=="
+    "musicien": true,
+    "infos": "75cHUQ+91jyxRMgpmQMpzQWt5RndorFbzOWaSYCBkvqHSLJPr0x+2Qz8RX+93BdWGbpm+RkkEKS9huVVUlA487StG1ZGokpCgSxmput3gDx4lucRn4yaaidvd/B85IoARXbh2Z/UFOKJjw=="
   },
   "persain-marie-line": {
     "nom": "PERSAIN",
     "prenom": "Marie-line",
-    "infos": "vl0nFiuFPRzmGC+70RP2LO5oeh+sZAZjkDoz9ZUKhp+DoPOyU2R8NTjYu3OYhyf1AgQ/Fp2R0HpgyfLFozvKtuKs+klCtUXQnQ1C7Kp6rDakobSLzft/WNKb6KIXe+A/58p40tUmOYgTDnsjcA=="
+    "musicien": false,
+    "infos": "zVF2EKNpXax9VVc8YMQfICoAMjnkYSXubW6SQzRjpHWcknG6gIY1nntadQ3Sj7EMzCbqKFerrHTI9D2X0J/RXtfdt6JyLw6frUhxTsUu5hldh1NMej4XXngovOJIQA5PLtyndmptwsDB6ZglYg=="
   },
   "carey-kassandre": {
     "nom": "CAREY",
     "prenom": "Kassandre",
-    "infos": "JtQR3Zr2lYq4Qw6rOu/NrKdl7W7+QY3/Y7+S/0bFEkcDTP2tQSO2oiR2KbLRgchHWLpERA3LhcN3++JGtJwgvlnfOYZMoqwVkhUwBu7HrqMLTthHZW6jfvZRliIymqMinXJQ6TkVOOqyCvY="
+    "musicien": false,
+    "infos": "1sLvuZMRkvP4HXYcxhfiwaGmUwDhUr4cVcqZCGlqn4ErUEU8jdZVSqxV7++EycQJ90/SK3ysdsRDn7wscc2qZD5vFl/DWF9E+z/f9WlHQWKSFlVuMrzROCRo/ZS4i+bNNl4NDeMv9k5OvNw="
   },
   "peter-lucile": {
     "nom": "PETER",
     "prenom": "Lucile",
-    "infos": "NTXCbb23HvKeXUl3OpbMbI91xxeLGSDpkdE65QHJ0ac+k92xdEtElTS9a4DDcDChoedtfjCfJ5bW/lSlSwA02GLXUrNFHdQfUxt0uWzjmQhGCIwuEzgw2FUQQiijT3Aun/GWpvdXMA2EtF0="
+    "musicien": false,
+    "infos": "KTWq5AGpi7ekNyUhSLz0QSYfJmjvcyTIP3SIr77SEVs8Qzcvx5F/2/G8RDFHKIB67dgTl7Gj1Nfnv+inpRw+TvoGsLLJ0qQT8oJus7AOA6rPYFM/t8rrAtntmkeGhDbKML4lh2+lQW06vCA="
   },
   "peter-sabine": {
     "nom": "PETER",
     "prenom": "SABINE",
-    "infos": "3HlJ5aegsWuzKUrUO0dl5VCHploztUw0qYiRar5VTJ7FXIuP3zGGC0tLP1pqI/2KnrnPeCirEicWBlhZtbW2zS6RS4vfvkrH46ykN1pKGgWzPXDfaTlO0YIVd+fBbwRmZ1SUWSOJbxJXwWo="
+    "musicien": false,
+    "infos": "FiCq1NHbK60RdKBzLWtBtpxN6HjMmiA0mub1X8fEPrlRh+7wtXfxO7eU71w0KZEezXfNzfdhfuyhIkeKDUoqSpa9cIJWlD7oPd3M5XoZ59li9DFvzuqGFiLR7OovzwFuewcnKL5K6WiKfEM="
   },
   "pizeuil-yann": {
     "nom": "PIZEUIL",
     "prenom": "Yann",
-    "infos": "wdL4FV85l8bp7Li3pjB0zrxRuXlJq/7PNNOgxX2QoGZYCHbCohIdfd2cM9mr6uXSYZjNocti+s2+MzDVo1LmlGWO6JmJsmSe3jT2Ztagz1h8GhrXIgd43MykvxW7ue3uNCi5T0NW+drveY86hA=="
+    "musicien": true,
+    "infos": "i961wjsEziOJ6d/4RtTKKSm4L9Dly6mY87EEX1AiaOVrXIN/ksAJ34rgptDXr+eeOE9S/b/vdggDSA4JwHp0ftFHerCnoPibel8/U5s2iEjMt3uB2Jd0dJuaYiglorPaJ/Lfg+nOozYQM/ZCcg=="
   },
   "placide-sabrina": {
     "nom": "PLACIDE",
     "prenom": "Sabrina",
-    "infos": "HyVu1e7igoQL7TMqSXtcqzKQL0+z0NaaSkqzlKZHEMBkHcpmnrXGbKi2QByUmnzNnZWwVxMDQDuaas2o1WfIz8YMpngiddyF58mPSKfGoNZZ7bLuIISMmqPDupk6hnCN8WXv9EDKv8lYnkNA2uc="
+    "musicien": true,
+    "infos": "2dxpy2J3jT3GTelXM4UJiYHfBCSFUxo9iFIFMM9/tgkg8mtFBYvy7/HxvF6UKKmUMNSVJxerNqkh654KwMzwbQlY550gpBNZEfRqrJ3XFA7Nj7BbwvZTwu5bbPkWAahvKL79ROI7LdH4VW5N0KY="
   },
   "popotte-patrick": {
     "nom": "POPOTTE",
     "prenom": "patrick",
-    "infos": "jrljPiIzuYrzlt1eEKiIHN7wWTm0Q0QgkLGUlO7//iZtTqXTlwcKdSVFsSuln+Sxaj617J4JR9+cIwAnod21Fw5buUGhR8Fcv/kg694+jeHqBe1Nzq1kALOhrslmDyVMJ+I68bFbwRY="
+    "musicien": true,
+    "infos": "BVPkKMQGa5WTUECWdNjnzTuma4DnDNcDUeIfOspeit4H295kAWqNOOG1PnC2PA04lmwzfUrPDonU4qyXXjQz3lOeaTrlvHqYMLHjkwChgAWNsJEFVMVsQovzCMRZBO+9ak42UZIW27g="
   },
   "popotte-oceane": {
     "nom": "POPOTTE",
     "prenom": "Océane",
-    "infos": "SZSJnAbcZX7WAFonMtKnMaY3GgWvj53+3HjSqm61+E76yr6djBqSlkXT78dDDXsjlmfTSj10+m1Wj/TErGALW0AgEDUMHKRkeHBcIwuACbmshtX3NpwaTS0Clo6xDoHxVwxBjNNMJenRmVMS"
+    "musicien": false,
+    "infos": "X6VOJv2dv94s5/1YGUYGYge86t+civlJjr6MkTr73eJypX/aAPE711ReyXnV2yYM6E6Mvk816jEZJH7g7XpBgngR+sgJ2cR2hal1uSYlTs2sxAfuBCFAp5lkmdr2H75qMRy73MraZhdN9h4I"
   },
   "primeon-yann": {
     "nom": "PRIMEON",
     "prenom": "Yann",
-    "infos": "o9OKYRLkeY5aLi56iU30JjZrJOS/0lbbcadw1FIMQImjCI62+W6pUzVMw0STz2UMzx8flLrNsHnmPA5RG+NWG9+tapMjRu+WeJoXdHWMHZN3GwEzVCVC7ckya2U5/Zg37nWWjhIeEEFcDwh+JHGVoA=="
+    "musicien": false,
+    "infos": "LR/NEzFwrV8NBRemfCwTnahdZqZVxV+dQbHznkXsLYAOiq97YjakuX/auVCgk4wH35jqtSQFbxOEeD0qu5MfvLxsrBFmF6dTVbf3CiCvhSRXioyPl4+mwQ5TLAfJOj64dcWSrDeDSeDY4nOG0TMOug=="
   },
   "quinol-carl": {
     "nom": "QUINOL",
     "prenom": "CARL",
-    "infos": "8O1PtYRxk989ffKaKTZ2LfFessZat1pUwiE6RJTwyt+ZEzZ4yIwTd5wae1vVxaSz9Ou/mStIjMlwkTbfYt7dB/k/va0VHghwtZ9AyYs2OK5nbAj9J/dYV5D6s1csIOxu/CCertO3vVrhvK/V"
+    "musicien": false,
+    "infos": "bBL51hL3Hb9z5IyaSREFKJ4NyLeRIvRjuA2bNHP7FcCF2uP+83F2Lesh8WRgBT3qSH/rQF0rBiI5JrAAYpPH0lBxmdebQes0mu4GUZuGN9gaKWL3auVJDmzTrrcBC/RQzcgCsooC4d3kIzyF"
   },
   "seguis-kendy": {
     "nom": "SEGUIS",
     "prenom": "Kendy",
-    "infos": "l+3DmnYozYjSGOJ/J0e/eTKVL9yiOxWTZyOUvoN3pTbrvU5EYENDKhxwNRxcjER3cx0zw7aJQszJjpVvzr9PZpfhUSI/K+AKYhIq3QhsLg8uIwZss51aClpfunnmFgRQndM3TTUR9sgTzHvIPbvU"
+    "musicien": true,
+    "infos": "Jg1/wvLDfq6eJQk4kfwr95uGcIdbq5FqCfOts/B/OAT/a4mLJ4et/IdsYZ3FQtKmo07e8FqqgzVz/Ljh+INae8hvbA30WdgLekj8rZgtiiIBcRNaEmAQQCVqyC11Oy5FKMNoFSex5gHbU9H9AQqW"
   },
   "tarin-alexandre": {
     "nom": "TARIN",
     "prenom": "Alexandre",
-    "infos": "bdhEIUglFk72gileMySIrG/P3u/LdbmQ4Vu/u7JeaRU7Kg1G6tUE1bj4U/lfahRekoZUdcCZqe4fc/M4JFiBNDaZjOacz33V1JpBWzdGkj6T7Dbuf/n9OfF8qfP2rRBichFDT7JG3YXRRMW1GfKTvw=="
+    "musicien": true,
+    "infos": "T5b+3Q4tRuwQMcui0gu68JZAPY8yzaXGmYTf+E3qOJp7d9H5xJYIddyGu1lnWnczhrrJRtNfeIgUkMmcoFAN35PUMII6XVXd4nIB8op/x2DqCwGCYDNBzu3JPaNJyLdq5IrlDClCEZWiDpku6HCQOA=="
   },
   "tresor-agnes": {
     "nom": "TRESOR",
     "prenom": "Agnès",
-    "infos": "LCs6a6remJ7bLdCG/xrcl0EeuVIY2MxBtNRaEWSRxzEjOSzm2AhSUZp04bRxZtao4ASth0kqULigCiUQj9d1a1aH/S2AYanXWofDy/suea20TGjTxgEriyDp56tjl6ehsj/47dm3Z6YeAlJbMPk="
+    "musicien": false,
+    "infos": "R1o/CO91QSQtwdI+ET/7TUUpOBrX6QidQhUFP3iMzuy3Eb6OvGmfLuM72BePnqzQLY/V34vy1HS+QI1IcRR+WOJ4ReADnu62EndWSr/J/zUhKpho2zqGZbx59nPwS6We+nLmV39dEk1pd1rK9dQ="
   },
   "turuban-chloe": {
     "nom": "TURUBAN",
     "prenom": "Chloé",
-    "infos": "FCmpjcM0k4p7uAqq8bkOj44qQD7G7sBa+YbmJZz2SPNiyq6UatTJeCca5tO7dDcLrY1WPon3IaBwxNNVPpay9oFpvy+OMMQDporoUalI3w=="
+    "musicien": false,
+    "infos": "dwzwGfCGU6YOLOE8gl5H0bpTKhpndr1EmkkT74EEd4w0GZ/MIsGBhy+2Z1ghBsij1VdJaePym399ihmD0BbEK6Qv/2UCKaAt79mOBg+Rhg=="
   },
   "urgin-jean-rene": {
     "nom": "URGIN",
     "prenom": "Jean-René",
-    "infos": "o1ZAND/VZGdWLYqVo+tvL91tcr8IDWfSNqfHFMaj9HNQSnWPFfOFhQTOmdpNoOW76mepFkprF3cja7iv/burZEX2fzjF+zH3pGz7yx0="
+    "musicien": false,
+    "infos": "gPiMEC6/JRkGmHf3NB+HiL3o8QcUfkxYfoIKQ7Mzyl83dgvl4VUU/6/rYC1/UHaAacad76z89EdZsMk1g0AtOlO646dNlcniLoZqnRE="
   },
   "valmorin-ketheline": {
     "nom": "VALMORIN",
     "prenom": "Ketheline",
-    "infos": "1XSjlIrgsPYGd8p9/j3O+aYQB0DtqgLXkdU2nnyObXx7A0rbYrwnwFWrk2+TEjAzh5+nxm2+kXQplk/NgdJjwv6KwvjVR9QsPTS3STHD9eM4ZB5RF+R/HrFb9QeX6jZjvpGt9VEAL9O0h/3S8vws0Q=="
+    "musicien": false,
+    "infos": "1Q4ijEQJuHVrBmYm5YH+6scMnblvVe7dFkO34tXdX1JQ3Icpcf0INZpYnGfJRjcs685qLwDEi1m6BgWGuRQIkIeGuRpwuEadDwCsYQR2ewuPSdiMaUOzgG6QEkb1/Kq+AtzNq36lhsjdlODQbzBuAg=="
   },
   "vilus-cassandra": {
     "nom": "VILUS",
     "prenom": "Cassandra",
-    "infos": "YS8w5y6aV1V5Mhj8AJr7Hr06+aQQVyz6Ncl0XDH5lrbypRedvh+VA5Xekm6EaxbxKv/0CFpW7ypvS3bic1Q2L7PRmr84pC3hU1lU7xhwQHUDEVhFHbgW2VNy9vRvTS/u/F2qjwX2zGMpcuY="
+    "musicien": false,
+    "infos": "pXemiToPlPuIBBmv3xEXeUo4LxRSHbb91docsTu3pWwNqH1wUran265nrnnWizz3DWQiN9HyFJ5uMV17yyUVA6MJ0xO2XPxvwIbg3kvLV090+0kNqjYpsAI+53n2xGfuGesHm9r9snyGOZk="
   },
   "william-deyssy": {
     "nom": "WILLIAM",
     "prenom": "Deyssy",
-    "infos": "2jmMwjZ0z9er2KNZTI++2KUL/QEBx1MPZSZMgyIP3blcYInR9YurAtaFEHNLCZqJ9MfsHBSCD8fX6m2O7Gi1bWusDkmyXQMsT6QAFo47POELP0QxS2/5Ol3yI9Sq67rQYSStargT39sQ"
+    "musicien": true,
+    "infos": "OJe427veYr1ltSmh+PfHmd1u5p5rf9x/4G+qAqBHkVYdvXEnjVOJmh7FtNEV1g07YjDo7I3nyLMqWSMvVezvsvLBJgkAqrys+KeKB4i/HqmsIpJfsPrSF2pHUyGV6+/URwHOZOkZRRwY"
   },
   "iphose-laurianne": {
     "nom": "IPHOSE",
     "prenom": "Laurianne",
-    "infos": "h/UO4KhtGAG3Qd793EoANdAF7ZpPV7PXS9iFfsZi48ZKN0U4eq/nMI2URRNT68fiNsdGRVZLg4+o/VXg0t9YP/B/Pdui+TSbxO8YsY/i5/yxd/74rcikEhJNf9nZ9Aij2wOgAkGco6b1hvRb"
+    "musicien": true,
+    "infos": "OtQlbU1cg70DGJ2oODspIs+eJEabDjZh6E+tVEFN1D4WN8l/espRYdX1b3IuzTra38QDcWx2XGAiTYPAngHIUi5Ld8buti7aBytRI+xHXedaE3Kkhr8P7PCCSDTKkpZZI8tCEJ3BRiBO455c"
   },
   "coudoux-ella": {
     "nom": "COUDOUX",
     "prenom": "Ella",
-    "infos": "o+1eevBlF0iZKpzVVQJLlYNWDhSslB7R4AisUN6l/HI3jNTALCExkj2VTHV6j2Idv8k2se5dQrpsKizZAbylzUdtmfIAF1TmlTqRl3NLltauyk5l4OFR3WqzHVNaF33SDgYJwVd05FvmzMTf"
+    "musicien": true,
+    "infos": "I8I8IEODaGh+d9R18oRqiear5/9aDsGH3C2t9sYOHf3ZKCI8LpOI3lcoUb3ah8E66D67z6bClNGkqoThu3w5S2N6DshEIREEI6PfF1b8SG2VW9WHTaZqgTGD/WcZWBS3Y/O13uziTUBwtTBH"
   },
   "loial-christelle": {
     "nom": "LOÏAL",
     "prenom": "CHRISTELLE",
-    "infos": "6hYv+D3eZFd5WPybEtXQ7UuapVIeViYwGpcV17DvAsCRxQ9drvYJXS3mQugQWluR/oiqBCXLUSUJdfBBWqfVy66KP4Vj6GlPOaJrIue2dthmkytLt9mJNjejV3TDZOcpEmUpMALNx+LeQ8Y="
+    "musicien": false,
+    "infos": "50Qw2rUDSSNIM48k9CBbEAtCwPHDAQLOKswNmeaWrJE0lxUZ2OIiZmgW5MRYv7jjdkqGGRu804SkLyHXbwEPfQS3erusld4NeAZNWFu8uc80QI2+r+p0+U9LoAQshIO4cyqvy7zk62fEsJ8="
   },
   "loial-eddy": {
     "nom": "LOIAL",
     "prenom": "Eddy",
-    "infos": "D5tjHXqt+tqTSYSjPFNrfvFtv+5dLr7TkiBVt3nAc6TueSuPrtWB1qhoXeFuWZ0vqL4RecA5SlTv20Y78isSNwzg7bSA7cgf5IG3+78eGZyWOFvzBE3sS3oYIN/0+rH/9Lq6mPaHAT2pu3FIsjns"
+    "musicien": true,
+    "infos": "nZvuzHdHoeWJoaYG7TFAxC0Pk1dqHoXpNdFODkqVpCISu2THelOKx/Gnw7Cqz+97yQw/nKZSH+phm/vcBTJG8YWAGZGEjxBtGYF94mIMK+spS/nkhpNce5m913XLYsbDLpzKB6mbBlgB2AxTikKS"
   },
   "bertogal-tatiana": {
     "nom": "BERTOGAL",
     "prenom": "Tatiana",
-    "infos": "X8w+fuPv6QLvN3hCsopJwTd06pYLqSVUYRe6vYUlR9G+2vJInT7zElDqvF8YCE9/vZurvtRgyfCkM0BRP/2Je4KQLeO6BwWSV815ljwhzIh85CteJ+tGDwLM8iRYFIzW12xLwE/9zj4cuOMdxm68"
+    "musicien": true,
+    "infos": "RcRX0r0VmFwP3lO57J65C91666UMLJfsp+l/QHWF2leHHWovatDU4+uzqkoQ9LCSHc2iq8MZIncLXZtNK/IKvckvqdrvUYyyQtRWfG8+/VLUfv8fpgITxGZuhENmQAPXPph7wuFaJXh4QQG8JUkI"
   },
   "combes-naima": {
     "nom": "COMBES",
     "prenom": "Naïma",
-    "infos": "a3sXJnAiRxnjW1wmEd45uXLo3P9wRwNZV17QEsYjM7paoa6nLbXa2/nv3MQR13HFc8xFkWiFhUFFtXtJBrAyUy+PofZbx/R0t46W3a5zp8xZL50Ydc3p5jjbddujEi2gaOi8v5hx4D9e"
+    "musicien": true,
+    "infos": "8q3xLHPti26/mXMYUWq4f5J+2sLI+FAXMy1oK143xLmxQgFodsCHeA3pRUFseWO9hFbGbruLkQEY80qKMF0nUuUxlXarrg97vhWa9j56HTZPvGlqi2vFJJ7hfp6LRx8884JTqdrmj946"
   },
   "garimede-jules": {
     "nom": "GARIMEDE",
     "prenom": "Jules",
-    "infos": "dBcDVnzABalu+U8K+ZvTDU3COG2lMIZzZbjMzaZ7HZf5+2D0Pv6HEug0hZAwsS70SDTiYwl961DEnlNHddGAXAfnXTNI/7KuKLth2V1dA5aOkEc2KVwgPS6B7GvxCPQ3u3fSwVL3cAPyWOXfGMrBmEUc"
+    "musicien": true,
+    "infos": "n0REAu8w80jgxEKNOY1lvUyJOCVUwcRnfZhlIO2DfYrvuyY3q47i9jJNlryW+I4woezdW8opBIM69dfRNxcsvJUJ1AWJ4H7iku+xVUtb0cWxlhYZOHtVCjWgRrjZeaHS4G7Q6me8eCicwU0SmC916yfB"
   },
   "landry-kingsley": {
     "nom": "LANDRY",
     "prenom": "Kingsley",
-    "infos": "RZQTTicKJEKMPo1mhGGA7hra0sbeCPcjuUIuiX66TVfuWWKiA3ZRHm8Xlwe2Lfrlae52i4mYPoLrWqlVhauhcMQzFUwuxXIDBqkwaEQYBERzMZfomgmipvkGlpT5u4YhZkMZcnuhAG8K"
+    "musicien": true,
+    "infos": "YY669oo8juL2BOOdU5gPndLWsEfCZMXslzziLrDgJ2o+g6uEPdotJkuBUug3iJtCzxRSKWNR0VEHE37cqwQtrMnZTf4B+eEDvojfnOsqxCqKzCBlrvVM8z80dw6qHzhEjUKoL5ExYk5V"
   },
   "luce-chrystelle": {
     "nom": "LUCE",
     "prenom": "Chrystelle",
-    "infos": "DW3Ow0i5nMsaH2XgXmAlyL7Yxnr+yzwp64EW6ZDgNNf3HSJvJxvrX7KFpHzkCE71XLVPslyGe9gyx/JG/dxXpVJ3KsEQzoC/Tld2tEl7arfLtTE4z9ILJuCl"
+    "musicien": true,
+    "infos": "x1UmB2CPphIt9wlBslYrz4rjbbLMNfJ46fpkljNrMKsvsjaSb7J/n5AsDqbLqSmfdYpGNJuxXaX5ZbksQBoNs80TBFsVa+SEHoBIQfNrV8JouTgGcxcxYqGN"
   },
   "sennoaj-damien": {
     "nom": "SENNOAJ",
     "prenom": "Damien",
-    "infos": "LNlb08fgcf3UL/fDo7g8YYKae6NwqBfX1Z6YHCfow24x18BD+FwBc9osyRbULX7OTRf8DJIuOEARZ+SwyG7772+1LknUEr29etwN+l3cc8Qr/Wc5lo+e7CxPwECzcP93nKaN"
+    "musicien": true,
+    "infos": "Hs1PudF8vrc8HJ9qnGy+lK7N8bZ1rEF99PgJ9KKaPI+MhPJf5wxZ18GKeacdwEBgCSuh8b2xmWT6lIwb613eu1AzHoE9/BQJV13914LP5LJstsa/jANzW6O+aeHDaIEh825R"
   },
   "maugran-meida": {
     "nom": "MAUGRAN",
     "prenom": "Meïda",
-    "infos": "21F+aM9/3tHUpPmIiTxudPVLbpfO5nfOBV5YzpAhAs8UfTBu+7flp9hiVZ/jJQpq7aMit7pQhNt+SMMNN3ewL+5DxxxvAzWfBUmFjSk="
+    "musicien": false,
+    "infos": "TFJsqr+gVKNz5jHmzO//vzL3URnOSwiSxmqcDKYLi3Nh+neHR2iD33Igb5OLw/HNC2YjjrIUHpFwb4k+ZpYYhOdL/i0w1VcJIXwW1lc="
   },
   "virassamy-jaidy": {
     "nom": "VIRASSAMY",
     "prenom": "Jaïdy",
-    "infos": "qeEN8c/UsFGl/cHKMNA0d2hbKF1PuM+FDOBO8TBEaRyd2w5BbCiIrwhUiRLHm5cYucZswrdw+C6ZOLKyRy/EA8fDtldKBJu7SiEYc9w="
+    "musicien": false,
+    "infos": "3db5es7Z4ehxE2IjM1NjeJ77/FsbWkfIsVOyiohlRiQlogF2J8xTAcrS0Wr5G8g8BVNHXMV6qmgNCRnTQzDGza/rQ6fOR5UZy/6bD9g="
   },
   "francois-felie": {
     "nom": "FRANÇOIS",
     "prenom": "Félie",
-    "infos": "5P8ff3nb7RnDhox6ydSA7a4pMBXKkr6PeFPZpny4npJVyz/N1jwSFH/yjoU49CtX0xFc0HtxBIfccS0PFxMsPDLvp/EIjqVF+DM8DVGz4QY7LwJsPRU8Kpbb0xxxTqcfeoi/qeRVzJZgU3g="
+    "musicien": true,
+    "infos": "S/Uro3LKNizu/IOBbC2EynWHbdhGVBpnh5gEP21JYr3jON4/iHlU/zcjIdvhsXCprhrpV219+ux/34p2grgMn5Y0CWmKSsWDVTXbIYbhj/u/LoFsIxzg1k7VTP7S9O00k/qQurd5L7KJQuY="
   },
   "venus-amely": {
     "nom": "VENUS",
     "prenom": "Amely",
-    "infos": "13dhp9xacdAS0LpSJLPvfUmL1XPodDZzEec/jFBNlfcNehUQAObGmD0eqQR1Z3LjVcBdgAb4vtWCsxEvSK/fVl9eQH702YviJSPtZHNfHpEtwHWfGHrp2B22UcFjsjoQMCc+kNAomw=="
+    "musicien": false,
+    "infos": "w79OM5/o94xdQcWFQ31hVAzZihXkXxYsFLiYHQiPKS1isyxgsLUfS7KAYwjU7QWHAkZhN1KB4C7LHh9PhEsEUCmzsKYdq7Hv69Ubx52f35pbJD/JnP5Diwmh4WFY9nznaMlBBk0c4Q=="
   },
   "epaminondas-jessica": {
     "nom": "EPAMINONDAS",
     "prenom": "jessica",
-    "infos": "XcNtJRPIZtCvo5YCt7O0/nJQAJ+VbJ42oMO7YtfCWJOcunI4x+z2Xg1ZmgQcxaIDXez1tATmCFm4HIXkFxzyQIf03yR9nP662te/XCrRE+IogNhKPp+14amtg9+KrF397DTHoD3QTYNe/K1bo+HEnb2Lkg=="
+    "musicien": false,
+    "infos": "mA2PxUxKlAaVfxyHacdigxdo1O2x1NBgEwohjuIHUDseKOVmEgMx+CRCsZgmOcCWnNxe+F3LVvyx/Ff4+ImNbOrLxNjAn4dfafMwlWDHYLmd/E7kP8g8rnw1EWVbxyCEtds7PQC1XtuFm8U4AlLKmTsmSQ=="
   },
   "tocny-sandra": {
     "nom": "TOCNY",
     "prenom": "SANDRA",
-    "infos": "u8KJZPnkssWQDSVJhgOnnQgIodW6YdmEozSbYhdvT+yqUjC7AmEUSmuxRu98Z5rO1dQqKJAfIs72D5ZLU0ZyhwDf1H5VtzeUx057ii0="
+    "musicien": false,
+    "infos": "wQ54j346Yy7dYkt3VbDQDo2k2haQoN0Xj1qEua/20TBNQBa5sxYrYUMB9CGo/mlcWUemVGKwdZ+B4QfxNPbEoZKxq4GdEOfQlHcqpyg="
   },
   "clairy-marie-laetitia-2": {
     "nom": "CLAIRY",
     "prenom": "MARIE-LAETITIA",
-    "infos": "A98bT4aAEHMqTcCfu7KmdRHyikq0W5Xv8JpU8dZTr9044QW2F9PRg/Ebg07Q3zhLC895R16xKGMfhZR8mGEVkbg2zpPLGk4UiKIDalGeq4eF+i21w2k4/m35GE4EjMLXP4ZU08f2AHmvRAgfFlKgCDti"
+    "musicien": false,
+    "infos": "6APKuMk8DjxWQP/62pxpiTPdqo12GpEyZeFl0QIjO9ONDrYL+HrsoEf7loHCfywXaBbxOSrGXHxbd+ZO050o3ZJpurK6RlK9F92r1VYjgcT/Fi+LJM9yUMv2VdG+XkcIsB3iu8Py6prbBU+e4yUodPJa"
   },
   "erbland-amanda": {
     "nom": "ERBLAND",
     "prenom": "Amanda",
-    "infos": "3iU3uZdEKWqEEacsKQfMu/AiqTXPnDmOG+o4Ztk7hg11/O5TysCpGjgFWdLyUX5Kv1W0cSRbleYqkTf72AY8PeFS74uEorzeUMfAVQJ/NOQucJgC/dVzc+pFesokc0uKkE3bXDeObeiYQfc="
+    "musicien": true,
+    "infos": "QabpfU1cd4V+l/HUBtWBOXPcINpaasMQg/Vgjic2XWt9s7gGD7kGGS0xvZMyKOfivh8tuAdm9vvBW9JWnnRNXGFPA3510UrjI8Z0cPfR2F880bhbWZMSo0EaJDuZW0vqeNmvEARCvd3g+5M="
   },
   "prixain-jessica": {
     "nom": "PRIXAIN",
     "prenom": "Jessica",
-    "infos": "Y8sWK/jGqZZeS9WZ2MEmzN00By+TWVDovMfU6wWi0sN3QDN4UCAC8PpeAB1tf5AvMfUoN6GvjehHY53LV35MOdl8//RdkoQp8wBjFxnYbmzxGBWei+8y2efKPFvUjdjLnb7WImvlpyAPmp0="
+    "musicien": true,
+    "infos": "MxVcAAuFOGnPVXeqNDzo62n5zmPp5CTmZIuAVuLh70W2JBCAcUfMbJabymsBskFnDidGut7ylpeMCHfMUfGAO8wjGi0kjgaZZxLscLcmMm8wDp4SV7krtYiCjhhMUB9/HgSl+X7fvNczQtk="
   },
   "desiree-cassandre": {
     "nom": "DESIREE",
     "prenom": "Cassandre",
-    "infos": "AdieYpUS6UBMXrc+J1XORVldHW1E+VvwOmjtZwivFfK9L9JPtNhPnK9R96ae2wo6wTmUF+ljL/aKzBIeuLoS8yWlYChDdLYxm2lYnMVvbbGm3rKMcdAEBKuxpli+iYh9rhePmZIU5PQ4i1WbSg=="
+    "musicien": true,
+    "infos": "V6K9kuSuswWR1o9pbQ3dqzGz2I01/+oQXm2XSbmg85fgHC1/g3BvHeOyt5DUShjJQ26y0/V08xDJlE02rnKrIAgQvzxjzAAP7aUeHOODb1WbB2o3bYXr7T9T2WpgiPSGbenNYVnPx+pBLjrcXA=="
   },
   "vulbeau-gregory": {
     "nom": "VULBEAU",
     "prenom": "Grégory",
-    "infos": "+otTKjFM+fZ1fcXtsQuyHy16zFeQXfAQUfvoVNbIeKJuNxQ0WMgP+yKdkSdSSmoNY3fj2WXj0rRs/sw2dV1j8JOUaCo7ZT83aPbYJDuiQCDwZ2yBBfRKctUSCailMCYCjIlZP1n44e9iVM4="
+    "musicien": true,
+    "infos": "IawYcgYMHC4A6Nh5e8xXjnm5XeyFvSNH31M2VltFkMqRCGH6VtJ2e4e0GNOfwce4SP6dFLQeA2Bob3CPsQB7UHGF+gjrzHXPZir/RVnDlJATEhawJUz8+29U+ISyjsQ2h8sQoUVgWXTUhaw="
   },
   "cita-turlepin-coralie": {
     "nom": "CITA TURLEPIN",
     "prenom": "CORALIE",
-    "infos": "WbBl+my6jQZ4CXmeo1YOVlO1Bd2epGvDKTouUY3Omm8MOaXZAXxby9PNLmW9Co1ifULUONDrXCa0IOiRdtpimhoD3zMsitmY9AIeISQvmdBxla0xfCzXDKaieh9nKxSPtFPyvY6hKqg="
+    "musicien": true,
+    "infos": "jPn/ttT9Z8FPsihC6BHgAX9T4P+IaJK1KSSKuWP6UxfeCBLiYyQSfR3JTYQL5jB0amCL/C2/bU4zAmMHuB9WSixF1RSLQ0aG+jcmsATsQ6dbQ3TOe3NTH7wIzY4RGcFwShHX+FOCkV4="
   },
   "alidor-pascale": {
     "nom": "ALIDOR",
     "prenom": "Pascale",
-    "infos": "9iWVJuSDFCkgtQM7hgSqYgRtPUyjPI5coKby0KDsxlEuJbBhMi99YqFozfmLVykh3IFWJBnASTA5QuWKPPcUQiQeRuMLqAIMUMQ30fS9SHUUiyRsNCjMfy4lL4O2w5nJv2slq1kukssz4mMCdg=="
+    "musicien": false,
+    "infos": "VB9QSJNm/yOuegbpMNRQtVcyd35V3m92H6Ze3XZhCwsa3CI3pKEiuSdKawg+QCp52e8Xo0VNsys+9doKnK5ql+kSHoR/VYzN1jLLOVSgCTbdp5dFEsG7vR9Z2z3QfHF0Y2Q+0QAHgbKxjDpifA=="
   },
   "acesse-niza": {
     "nom": "ACESSE",
     "prenom": "Niza",
-    "infos": "/fuPJ0kYNXg5g2/27wC5kXv0z+N9gbYZLjDKsgo8ua1Q6UWCn6U8SZWqH6gUvWgfScx8XJPLlT8PuX+i43iPByzME1jorP2W17RwJGz9SuJmaCSegGrzm7UxYcqQ3MiDG1+ljsHAkmdG6IJy"
+    "musicien": false,
+    "infos": "+lfP5mLNs7a/eftAoEI9GxfziUTE0Q+USMAPo/c6OpE5Rb2j5qw69QIN20vzcitwC/vFMJEpIS6nKAQoAJIZj+f7ylm8evOnjXoPtJgckPVIR3CpuhFEhgc5/TTbvd9Rtap22RwezyJ+X3rS"
   },
   "alberi-florian": {
     "nom": "ALBERI",
     "prenom": "Florian",
-    "infos": "B2tvd4LSoyKPv4l9ZKyx8Dpc+OHkhr2OGJOYNQkqK3Nkpzzzp4s+NvT7709Y9bZX4jfhrWkpVmJVGM/tH3vTdohnCC/t6rw1Q5KTL6UMtV0DD35ZUBgujIqmqnQcz8UPJvDzsIE12DOxcQBO"
+    "musicien": true,
+    "infos": "sCrQaMulel+gW7PYBQ+moMuSYNzu9N2+yKYQ/zk+mtyMqGy4TJhjO7tXKRGN4nv2vnxE1rEE10dqA6asVSxL/qzeiZJbBrpgAzV8HxewigWU+v0IUeIGmvFSQcRSO+kWRzFaThNnf/fhrxUT"
   },
   "barthelemi-michael": {
     "nom": "BARTHELEMI",
     "prenom": "Michael",
-    "infos": "HLRTbdNTpth7LhI+zf2PEXkmSeyXftxbfDiPbun911r4cY08jllhIN0lXzELhp48+x2AiWo9W30nIgFVEBFjX8BvcnDDnHxzXb1xYxhTpXHfxMd9wNnfeuBqyLolH9zFRbTvDeM="
+    "musicien": true,
+    "infos": "LX7QosrF4W+hoPYYZchJePwplh6xf2GVG8v2q+z8XfsLOcZ+Z0IOxSdfbBY+Zb3tpWLVKeqIYSDsi3L8tcMZRx5gtil2s3qYbtkxQS5VvdpRjCXEVa5iniewYvSpehE/wd7aj3Y="
   },
   "bohico-sorrente-aurelie-2": {
     "nom": "BOHICO SORRENTE",
     "prenom": "Aurelie",
-    "infos": "eu5HxkVSLurnG1iZBG9BFUtE2EbMjiyv1WuWLgXkrRmbpk9ZFtBOOPUtOaYNgSNY9tRlsHXxxQ2aLCmziNokETbh5/5k9Xy2yIhwwOoaVkwj089qx8fBBYUZMOguL0SF939oAIIUyTkCFD8="
+    "musicien": false,
+    "infos": "E75MTXJ71qy5GKhOuUwyKpZeMkmgo/wdueDQxgc1RMt57fQ1vuwunQKnwKZknBBXXeKEajZremTdUsEDfXhiDMSmcgWYaAJEc8NsFtjeGwFsJ+Rs+3U4YC0ei10e+UFxwrXo7NHGJ2D7SJM="
   },
   "boucard-rehane": {
     "nom": "BOUCARD",
     "prenom": "Réhane",
-    "infos": "a+ZGubDL+Lj+228YODEO0WYYnWvFFSa1fB49fVr61bEfyISkJD8zJnGgrebdssbVPp9NjcqqmEqwSLEruJBmPHxm9EXIHdTiTAMJAas="
+    "musicien": false,
+    "infos": "OeijFG9CzxYESUJL2ILNXOWdgwmw/mBBURjupY3fSyjhvC+3PLog+hU2GTH2qs/Mhqs01NiC+UtpzSq3QBk9UjcK1ZsumjuaR9MOcYI="
   },
   "celestin-ako-kelly": {
     "nom": "CELESTIN AKO",
     "prenom": "Kelly",
-    "infos": "bcQDv5TDdzk50MLybH3P+v2h7/w4YJGb3rHFCt1fQ1eZdaerabHmysFQLStd7oDkcx2iJMslJOiAgRI0zXmE8VQF1OclgUPQdNwHoLUIkB/0M9mGjmHxGjiM489SnX/uaLVcvdleyZM5"
+    "musicien": false,
+    "infos": "kYiKwq4slruTR73VvaJ/H9RDeqCXz8FsBB4ZeJfq3+JmKN4CCBHfB75VBIk+vHn2MkZ/s8nsDUCB2jkAw9fJB6iLqMsfgHnaWoREXkGrM1L8dCFVnMsDEefwBl041fdKdSBGOh3MxtoC"
   },
   "confiac-tony": {
     "nom": "CONFIAC",
     "prenom": "Tony",
-    "infos": "x/mT57d4UWXtAPGcD7AzHQfmIhdJacGNVj+9rksCsydWt/RFR9/521l2mmKffaux6mnoyrtfTkli3/h+kk8XRaPKTt/ulYkISyJ6BB78RNx4N8bnkQvYHrepQLZAvkDXGwf5JgT+XcOfeyR4"
+    "musicien": true,
+    "infos": "VlFjSo9YBgw3F+lfyQKx8lYDvL5rZjk2VlZZt3wkiydaikIGFgpJapXATXHHmbBkrbtx/IY/YbJA836UwECqY5Xe4+Ek2wBm3fzoMePQX56gavD9aSWrg8WP/4+3duknl9v3a/hICT5SQ8ib"
   },
   "coralie-guillaume": {
     "nom": "CORALIE",
     "prenom": "Guillaume",
-    "infos": "Dxz2quDCzgTX5AdIosH8EEdZLB/byLx7QvEQppEQdlbqxww7YrdCieYf7DnkIZKzPEJjR40EY367A46PyrIQmaHCwSJqtAmzuub4NXc="
+    "musicien": false,
+    "infos": "E/mD+ySExeoAbvsKJjiSMaa6y3ooqlxEL84dGUyNfy+dPbBnb9QeOXteWGeLItApT2utXuS3VYPl889Bj/TE6vCIIGGHJkLOSLxt1eM="
   },
   "coralie-noelie": {
     "nom": "CORALIE",
     "prenom": "Noelie",
-    "infos": "0/ArA4ntCLcIwh8oQW2EAr1stBR4I2xYtXBAenFX+s9Ebwpa0eLU74SmhctkAdFvc086mgp3qeGlApwYCezgcwJeDdLKfLq4t350Rxc="
+    "musicien": false,
+    "infos": "HJwrh/kfZcTNWRHeVwcQlmM9J/cuwHfU6SHFcULdtxeR6nDGiVcjdKoRdfRN8qH4opsBX03RVGWL3hkjg2zK6iidk6/YCBl7U31yCOw="
   },
   "cozema-uriella": {
     "nom": "COZEMA",
     "prenom": "Uriella",
-    "infos": "B1k/yFNFG76E8r4/d90U/qoSA4BXnOr8CNZ2TYyDTdFr8ud3TIWW7LHgjOQRjGAYiliml2jmUnbHT6JKuEyZtHVtnq4gkMNKMQeips8p/z84Dax6eHNi404gcgpQNVr2+V+vVVWjd635uHPf"
+    "musicien": false,
+    "infos": "C+0WBQ8gds7+xZ7Jnaz38ACzqKQI8elGmwU1WnpPR2GyRfptgD/9/IX0cuXSVJDfG0szi/WuXIyu6DjjZhYwb50RMfsfuHLOAAJWI8YDxTblDs1aqSW9s2xY0GOZSi77+5+DWpaQ2LA+2Gco"
   },
   "danquin-audrey": {
     "nom": "DANQUIN",
     "prenom": "Audrey",
-    "infos": "VFk3XjnME0mT9Y4TB9T3Xd5CJHR1jUqu5HjENZ5jM+3pKNYTVPAXIO7oc44jXkT1tTQ+p7t8WxTCyqAKjFqR/xu9meR7UWeDiEPcMeXdhhlPwhfUxQKwxhj9KrjsrHx2HH/a1K6YWxRNk0s="
+    "musicien": false,
+    "infos": "ix8iJS3aUauSCUYP6I8WL04U4KoR10geZ+7uNeEQ3o+jGpg6iZJfJZKCOmFo7nHAW0RD74AE9OIamrOqqUTV7wFAnUrsGeFWFn/rAfnKmLjYdFLsGKx+67vFQ6mmX7R8WCoWBmKEWtIjvmY="
   },
   "definel-ethan": {
     "nom": "DEFINEL",
     "prenom": "Ethan",
-    "infos": "sTs5GZ+F123G06tzaQzFtiqihYjobppo6vPtvxfBKe+8FIFYwjXwz9Dp5sfzPSnhxO+W9lZ0c8pn/s2RzkX4V7jN0UoysH7bG8NFTCjtWIH2cxl9KzcyIxwpasx72x3F2u9gv5nSkLPqzl8="
+    "musicien": false,
+    "infos": "aJYJTbK+73LLk0tpw7GDlJ8ulvoTZn0rD00/auB5Xwf1/d3bfW0R7Zarl36cTMywsquqr0vQgCwImayg5vBeNWn/z28k+rVr2+S9Ko5WPpbIsMkIwLwTCbT6F6tOKFGTKn1enikLM7c9qzA="
   },
   "definel-mike": {
     "nom": "DEFINEL",
     "prenom": "Mike",
-    "infos": "gI3CgSXNQ+QFDMqNAfLV6vVPyPLDedI3kHMtTsStV+krmyuy/loxW0LtOpor0LksalZyjw/oM/Rr8Qvko9+1vYJiOzinSj2VTgtp9yU="
+    "musicien": false,
+    "infos": "NzMAecDwGPx5X0EAEGE1K1DBOcTYej9N0ATuHxeMPY/D7LcnHEXp73bCWTq/uaM9leuMlbeNQze6Buf0vCa3FybsBOwFBtK6qAZSs28="
   },
   "desbonne-epse-brute-jenny": {
     "nom": "DESBONNE EPSE BRUTE",
     "prenom": "Jenny",
-    "infos": "pQF70chzZqqm9lqfL6CDum0KvTprpvE+JkhJwKgbm8UsKBGCkmXG7gcq9ZeJcdXP72L3xjnR+xc4+pLYRIY1HXQQuYLsaOgrbESwuzdOURrzhSqE51rjnFmz4ctzlNE3A5ZbzsCdXpA9tIqv"
+    "musicien": true,
+    "infos": "qhGps8YSDqisvpqrQSFNYxfD4IS/pyAbFEj7/cYzKFObi7gkHHsEuPis3DJ+o8y2D3281pN6JvYPxdPOB8lHmJLEp33IA3GJHp1IbXhXQgDqw5uWeL5YqXlCveSKXky8KDhYadxaWQt3FnON"
   },
   "duhamel-lucile": {
     "nom": "DUHAMEL",
     "prenom": "Lucile",
-    "infos": "/KVKPXHQtzsdoMLlLjq4/q7lNX+t66E7zg2WtWcJ0+OSZCp5ow8mqJvrPT6tiKravF1HCKxbiUYkpADBN2W0+EcfPMkf/09OXnzipKnqRv2AH5lc6/RnANqF3983TKItp8eSBW/h4qTikXwLvYI="
+    "musicien": true,
+    "infos": "/P4hxFqB3Zc7I6lpXzOTCTLZq+K5+5YmINmLxtHuYPqcTpHYrWo26icFBJWybG0ioyTS63wu6s+TH0jI3Vo92vizoP3rdkmlIxgXXSM6zx5E8Nqe9+ynGDoTKi6+360sUH5blrRgNPm/R2XKXhk="
   },
   "ferge-yasmina": {
     "nom": "FERGÉ",
     "prenom": "Yasmina",
-    "infos": "mufJii4nIQw7g3+0AQnceK8erhASd6KSHGHIUfu/r0ROyTdDziK7ktqZtShhHyeNcsvKmajNlnkaUXVS2BUlH0E5DV7r4hXta3uOf+w="
+    "musicien": false,
+    "infos": "Agni4eSdeehAfdU9tjR8esoxrjjqu/MK3eTGsp9HidIyjQEx61pZGEPPcRrcorm7f73WhjQJuRX/HsqC9tb5fOSasSoXzLsjaZxA590="
   },
   "gastin-eloise": {
     "nom": "GASTIN",
     "prenom": "Eloïse",
-    "infos": "ntVar1g8HmRHZnsJs3AOvBPoMtv7JbyX68uuhwkDE+bN5uGpyznOr1xMqt/711I8lbUf8rrtC/EjbG6K/jzrHT6GFH6J7wJABjQG6bCxatR+R1naJ1oaSjECn8nTofyXQ+eAMgmilF8AyrA="
+    "musicien": false,
+    "infos": "zGGmJDsxGVfd6jUVdKbvpl06Y2heOqw50jzrirTcOH7Dr0YaTCP+FCiBs2GdqOQPav8GN9RC8wP3j0E0bRtb8jGiS3UDGmRqkppJw34vNFoWeR6tSyx/SCEAqff5TTlKszfdVNADDVhvH50="
   },
   "geran-raissa": {
     "nom": "GERAN",
     "prenom": "Raïssa",
-    "infos": "h3gcoBu9737PO7P4CnpPyUCKnAMnHtvr/VZm+zBV2NoiP1QX4qJiyoT32DmM/vbIJMbORv8a+cfHBG1mhhw2b3gN+17LbcL3nnk7t0Dmo87dBQIvjNBwlxuLVDqskmyyONfhQg5SFJamrKQAXrfHVKo="
+    "musicien": false,
+    "infos": "5aav6n//3dR3W8k2cc0ZbA1fy+u3fLoz1e9M5onJuotAwA7+6cH0vQUPPT965gyEmHh0RW657/QkzpRfZ3SAMleXm4qnGoQrbOP5RTC0FkYwhPnepAP/uctSu0l5RiViZZFo/+L0pgo4oUkGpYVagQ4="
   },
   "graham-cornelia": {
     "nom": "GRAHAM",
     "prenom": "CORNELIA",
-    "infos": "r0YsrJbkhQ8M9DNj7dInTM+IgL4e++xAyVcjOu5W5RR+Z606vKM+k2NDqFyP5R5oyJ4BukconVgrSG/a1/ZQgppwu6GWgTYNwdKKP3TPNslXnkotFwMw+NozqIlpIe4pLT0HA/8j2G7SbNYq8+qdWuMeBH6q"
+    "musicien": true,
+    "infos": "Z9+3nw3cA/pMsHBSvTvDObiVmeMMrff4yHpNo8GdaAmUJL4Mz4/Rj1m+hbYMG0JyPkH9jTDK+wx15B+OSofIY3ReH1cBZl9aol+XP4UnqN6XEqsConXhdA7oPb3A64SLhZVKRCWa1HE9vikKErNsPs9p/46G"
   },
   "jacoby-koaly-christophe": {
     "nom": "JACOBY KOALY",
     "prenom": "Christophe",
-    "infos": "OIq3hF6crC9ocQadgIJoAJgs2EYjl5vNVWNwssXBD8/3mLwWs2KWfpagwFzsUt5T7gTBPaOUqqzcc4HVzbxz7sB18xNH/MUa7Kz/dcYmpO8ES+5BJwDEguIJwhW9eNF5MbJvIdvZ2KlTuySoNCl7aA=="
+    "musicien": true,
+    "infos": "Bd4F3qsiqKnIEfofCZJvk9JGC08KKPPwjAVt9l5NRR+5g11pQR8gfuFFSn04VJt6h8gWfWgGQsaKGR1SgbH1sxhteLFd88+n8/fnABQj93lCNV6jw7iWLGTXkK1Lgf/vI8zAb+WY/7+62T/UZ4yQRA=="
   },
   "laps-gregory": {
     "nom": "LAPS",
     "prenom": "Gregory",
-    "infos": "QQz23+JXPSroJyfl+r/PC2pe59BcGloqFMF+j6XgmcaGSz0UDPx7JKWwmXGuKSR03mAUZ5cVSTeTdV45NWOKaQJBY+PLGBmHWw+bJvc2ei3M9udey3sxRtS3gJSHVi6aH8x7vViDEdf9tjfefNI="
+    "musicien": true,
+    "infos": "q5EKwT7oL6xE1iSSk5wkHxRtieMWp6YEsAFWYx3TZhiEa71BrE+ew1zqnaT+VRyPraG9/jxQMRSJLM25/vJC1CAspssbDAAOvmkWdazoeEjEewVfXR7G9BgRD0kWPS7qttZpgh08KoVu9qjUQNE="
   },
   "lascary-maygan": {
     "nom": "LASCARY",
     "prenom": "Maygan",
-    "infos": "FyFOD3iRiBf89yoTnrOEVYG6b81IlYPGeFWT1/gdwdkrHx/Z4oT5MVt0NSzA+8DuZeNRaAPMszuzYeTul+wah7XKwtUKQjWjWHeCXfZNPAVLxeK9c/9b78Nrc74pSy3EQlE2cTqytYotm5S/KA=="
+    "musicien": true,
+    "infos": "ksNurcW06kkHaneJUzlIIApFVl2Fr+IQ1F/gJUTVayD95pbGzqzrsIrKytdKqL4YR4aylJwQE187MYVTD1hKDdbjiQt804uu6vpDzlo2+OWqIRSt7XzrryLlsF72mQRHaTCuzZFcA/cTEOIZwQ=="
   },
   "loques-christelle": {
     "nom": "LOQUES",
     "prenom": "Christelle",
-    "infos": "eelEva+BPmJlY598Xo9RzcxWSBf2OXpqA+Aix3VfgNRX0hcKf5UrrlKRlCMKrsvnE5jBvwI5F8m/uJZsUhSP0n4icp/lVh9zblAiAI0bzzz5J188Q9D+NqL5YdlZCsl1XfgZs6MvK19J5onFwQ=="
+    "musicien": false,
+    "infos": "dat5OUv45ZkV1x/JfY4GJK0z+pfF8Y0U2AiJO2EFDavjuoxMWTT28QnuD1Jp8eDS31Gfty8K7lXrPK6zYPAlefW/pIh8NpSyuj4O5ixvljw/tYdcNFJ7jfiMF3TdX4uahzSfm/VQGZdcJeZWeA=="
   },
   "marcimain-sylviane": {
     "nom": "MARCIMAIN",
     "prenom": "Sylviane",
-    "infos": "HlH9PX+gskhZn/gqzc5GMpc9xZbfNoGhUMhLS2US0b5gDbepm+AjyzNYm4j3COImUVi0H8DUImMmZg2zNM0hmVUDa1s4r6Tv14+PwdRHJ8NtScTv4b36RNpNT6JVE5okyWyvYrFxn+ItBto="
+    "musicien": false,
+    "infos": "D8mySjRZRUlNuC3dRba8wE3ZQV4KbUgyf+UUo56gwRsp5IGxfPnlckr0rsGD5ckBujiAk6dtw0MWf1JYKwlEHESMQ55An8A5Qw40qpPtxmzkGvfbbrlo0UD46yWMDNsdoMLPJCYYE10+kto="
   },
   "michely-besharone": {
     "nom": "MICHELY",
     "prenom": "Besharone",
-    "infos": "zp84IpcnC75WVUlmHr10dpjLeyVGcEmDoIhtJ8xd4Y3a704wEdx59YWIL3S0GnRpenXOzRwPpQ7CkFlNRm7wvLC68An4JIWwb6QyRfisk5h0x7fK/hYy5cWBTL6hppQtv78zn4oVRDd4kl+Q"
+    "musicien": false,
+    "infos": "LZ6/xeuAvPJ480Xi4/bNTAXlBY+sG7iVWsi+/nGQgCvXoAaPcOg9VHuQEQO1WOUS515Y+oGTQdMR+wqCD2fo0hDWs/NdJP7R2SX2GvX1ZnwY5Y5P4L1MrbfaekkKLnMadeLzgTFn5aqYoXY0"
   },
   "mugerin-saint-charles-rosine-2": {
     "nom": "MUGERIN SAINT-CHARLES",
     "prenom": "Rosine",
-    "infos": "c2rWOY5i/4hXFmRUoFmY02KXVKjslhgpSC2gaIfodsRuxBWtUgMk8atJbjmWqbllkmxOFYeF1cf6AkCSpoY0GjAheNA23Gz3eFEY2oCmsfZb5rfoXZpYUm2D7xl12WytbNHmOJ014TcDmWD5F1M="
+    "musicien": false,
+    "infos": "n5pxbWju7CnkiBgOEzgGpCFTEM6pHNecsnRzcwYFvg1su8ax8x6Z28aNHMaMqRkdtl7AxtUNEVQGVSI5ja9YNBrKFspJtWz4Zv4bYSoEExp0yQWCTO7IOeCHJPZz+BDdMSJxPM+s0YtTPa0EzY4="
   },
   "petitpas-samuel": {
     "nom": "PETITPAS",
     "prenom": "Samuel",
-    "infos": "Ct10clKjbMT6mTERguDuaSnibQkuszQQZ2GkQKPuT40nN1dNvETlKQ1UbmaXxZboUM5dYBUymeo6I7lRywfmRvCFDaiTVvX1I2NBNvbS64JaH7f2ab9882KFcZxJivUDDfgZykNjhBXEUZw="
+    "musicien": true,
+    "infos": "EKZY7fE30C+g/e7rkgVx6M4evIDYEg4ZgEk8Dz5rZOkuO4PijVsJpS/vrxE3IYB5D9lMa5sH2QHlNuYbLClheiQYEm3Q0X3RBJ2+G/iwh6rKyogNHVMdXyta2hw/OEvyICnr1VSNrYho0zs="
   },
   "podan-pamela": {
     "nom": "PODAN",
     "prenom": "Pamela",
-    "infos": "KCEXCWnMIzIJFQRW1U/mMsBeMulTDtzFYu4FlMXneyKGAxomVb8LfPlcqIrijHcXws/tV3YzODqifp8oQCbJLj6EHNuVOhjTHlE0q0Ndd2w1DREeAwJQxOiVLBBcBme1xQOfNcfaKCUCvWQZ3fBaFw=="
+    "musicien": true,
+    "infos": "qla4dmR6qHiLTX+WbvNJz0HoNP8/uWmcHiw6uNuziHGNRR9ZqjUkI/OVOxPJCl2r6urBLF9RjHWUZQEF8FxWXKpZu2x2lKW3JZeDfFp6VS65BbmVJ0A6GaAXHLutduBNhDHMx+7f9z9yqlKFQe/HeQ=="
   },
   "ranely-verge-depre-lessly": {
     "nom": "RANELY - VERGE - DEPRE",
     "prenom": "Lessly",
-    "infos": "bG7hJW+jbnXUAP5t5b14NV2JUUE6N6Rn6Eo7raPPW74m27fHzbW4y7tDnSJFL7wGdzCkhpw4EBR3bHecv/2oOSb0AoW9oZ2X6/aNToneedw7Kx7AvMH6F539Oj1Lqnecp23GY79DgEUGdH6louDHEzCi7SZW3UHK7q4pWIJ3jw=="
+    "musicien": false,
+    "infos": "v9u/6+piMyYUabQlS1nBXcTxyDLIM0CkucDc+VdK43POSXzDrFgRd0N8shWI1SOVfwkloTNFKxyDvvOcu1APlC4Yhm3KYgqOCwfkuG/XQAroaM5IYDtt6jQ0rbVPCXYJ1gK2s4Nwtn3aOR54tCnyqbff8uz/rZHgdv692178iw=="
   },
   "reveille-fabrice": {
     "nom": "RÉVEILLÉ",
     "prenom": "Fabrice",
-    "infos": "8ZB1u7SDK32WKSamY4YSh+jWkt6jO2TorFgizaD7wLNkvhyBwodqiQICJbaOUlJkhHnBV6QlANdAW3+OUyA/6b2EZHKfRWpVmwS3oza+HW7jLM6f6G4dGuVJ6wTJo/+eLj9MFyF33I/uX0YE"
+    "musicien": true,
+    "infos": "cNFjHg8KsLZMMQtBvBD8c+D0MKVGmMrrNcKmFPTesaec5BsCQF/5a6SgvOTxm1YJ0iL1/clHFyTmCWgx+97aJIKxpMLI8Np/aZ7fm5plrO4AJIcKAAjFqho/MDGRfKRrAm0FSGBs9n6w84cm"
   },
   "rodef-joel": {
     "nom": "RODEF",
     "prenom": "Joel",
-    "infos": "DoX7tjrTnQSOk1eztKn5mkeO8N4duj6NQDzMIk6zs/6uPPoyjCqI7mdaUIZbBAG8eQeXYaJGnQVAnZXeqKsdk//NVlXe3KplsgaYWOSvyRDkbCB4tlkdsrf6E32dEbZWFT9piWBWKfEBf4kW4A=="
+    "musicien": true,
+    "infos": "LaOgrjSdn0IRmo3+hvJi059tquHgnrSlVIGvwASSU/AwilSTpcvGN6m9DAMEf4ZNR44S5Y3Hak7i/XZQFGZO2nPJ4DcAETDXjKipej8wT+vJZJZV6+79dAi/Hd7VAghRpgzpW1tfEKc/tptS1Q=="
   },
   "sorel-regine": {
     "nom": "SOREL",
     "prenom": "régine",
-    "infos": "ECQST2I1lT4XjhWMl4W43YNnQyeWvlQCTR8dXrEfRu3Gq7dJU4mlQCygaEHj3tT1pFmzjSLezZfk3EhbFvLY/fqSfCR5Ho/ztKcfnclEd9jHnm3UTcmzzHlebDTaX9uWG3/110rZiEpkyICbE5TeXbkfEoky"
+    "musicien": false,
+    "infos": "EMMp04hxcR1Rf64Ox4MKYaxLkyVW7M242hEQsjAaMCbALBn0v3CaPUtfIp+0e2dchAnsuBbNkl2JdkMRfAukxMDGqzJLC0cXyGZ8KZ15RubYU7kZOvmi2dG/k0nEOcSn6zm8qtd80nY7UalpQS3s26lY0G9d"
   },
   "thalmensi-muguelle": {
     "nom": "THALMENSI",
     "prenom": "Muguelle",
-    "infos": "KgEVVFZf0oCPJEag4EGrC/ygO081vySs4v7gDOHxScq/g/3IW0SdqRddQ3j/OCaFjGMMFiStvby1b71SpNaulb/B42VQ4cCkd+jc/kOV/Qy49jHMsP8aUJp1NJKfYtD5B+mukLPaxBqR0DQ="
+    "musicien": false,
+    "infos": "YzdgcOpYZUBa44L7TcapzSAY1OfaOcl2Rnla4Kz1uH7Jyl7gbP9LRiDrbz9YVwndNasz6041Yb1+L4fDvIlsKXJktCAeCCdHJF5220Ha3Xd4/dMfNQxA0UzNF5b3VgzmdHQDQBsZAk58+T8="
   },
   "tharsis-meloe": {
     "nom": "THARSIS",
     "prenom": "Mélöé",
-    "infos": "llQR+Qt1AjgOO18yHfevfv2vajZt0chZrTi5bPcXv+ZxZ8t3cEaxzKOW6xo7dXrchFWQXsS+QiKsxogjvdru8bCsb6SBt1RI2of1/9u61UjTRu9WHVkXBfpZVzkn6sLrXYwDy30l9IT6hwk="
+    "musicien": false,
+    "infos": "se2Tp4Svw4CjiKRyKW6OBMmlKWy+1LDNNB5jgOhr3vm9IN2xkihlCxIe357Cf+Y0fj/MuW9jlBgBL9tDxk9B7eRL/GB/p6jDtJMICXY6pz+Nq4xYoQR9yS0JYRVe8y6kVOW6qugM00JFLao="
   },
   "theophile-maheilyss": {
     "nom": "THÉOPHILE",
     "prenom": "Maheïlyss",
-    "infos": "9SeKzDK+gEfo11TiyNuhSisWFl3GH9C/F8KcxfEt1fQmQBy0BVRthFYwJI7v28YyjKbob42Drp9rySS2j/gH5ZSt68bTe7e/Kocuq8hjCHgSsBqYixk7LCiBiM09VW2MNtDAvA5j4ZyKOQ=="
+    "musicien": true,
+    "infos": "r22N/oHpllwrkdwIZZ41pnwndZGnYFMl2HSz+AauuVF82Kebg7PSJeVhjMj0GUzUKI/Ehe8/9/KZMLRCnGCjwRrKpqw5UofEVnsw+TpVK3CvW2ljuox8DVFbGv+zTQ4MYR4PMyU2BEFKcA=="
   },
   "thomias-cecile": {
     "nom": "THOMIAS",
     "prenom": "Cécile",
-    "infos": "6/feLOPfnwv9ECQ32UqydQUCw7SyrmPJ8LLm9a0UQYDW+kzaxKVqF6JXz8vCLq78tQdTckz6k1YSnJbQTX/gx37Oo9Nsm2s3tUb2rjjX7Z3o2Asv6LXYRFS4xhUk9rM0WiPCglUNCuDbTytYwqxYxts="
+    "musicien": true,
+    "infos": "YJqojNbAOwyMrCKAbRevrU4+jAy479lMJExAMTWrQwiNFpXIyfKj/64HrfbwMyKmUmtzih49SWBlmW/xxMQOctVhV4BuYL8CuJ+7yeXbImp6ztH/fuh1FJTmoxEUOpSHN/22WIZfjbQj7Mpd2GUSmZg="
   },
   "tirolien-karina": {
     "nom": "TIROLIEN",
     "prenom": "Karina",
-    "infos": "XbP3ocQhkyh+qRhIzZx9CqCgNbt6N9tzAsrcStKV4f47VK5Jn4IO8U4q37PmGnQjdAE9NPOamh62H4UaqgcMDqdh1bFdKfZwfkdCNS/gYa87R6camf6hV8KiN8ydVotCtmvXC8pF7iuWRw6bDtzEQw=="
+    "musicien": false,
+    "infos": "7dbeiMp3oZPfvKan07W5WD/m/5GoS4DSbA87arVR2OWxKFDvM45zwI3clUoua6M8elw6WrZi1NkYoLbHrVFx1oRRNElA4YPhfeT4M+Vd2ciy8NrHOKVQFLiqyMt1XCkC1N8ZbtUu0nALqRW65+LAlg=="
   },
   "van-der-straeten-miguel": {
     "nom": "VAN DER STRAETEN",
     "prenom": "Miguel",
-    "infos": "iUJ4xxSZLoMqpbTB6XAOVkKOzFoDfBmK/VeH+GA6W332DyLTzlX4VAjAqhsvilJGWpCBYas3WWYXCbHmzEszBpJZ6XbeBi5rZFv8COIS1zDeW4ShUJXQQc1eGWZX2JlrnhynU8jqMEEmDHsPDg=="
+    "musicien": true,
+    "infos": "Q7Cmqas9GU5he8LSnV1ce0dhQ6yfzzWgg5vu7C8pDL5RZjZxnYvu9q8P7IBLwHepxH39R+KI6QlbgPvJvwyWsnRRML4cR5VGtH3zCg6z3JaurluoD14rLNE1gSl9g/U5uy9nduk+SL93B6Gd+Q=="
   },
   "vouemba-maily": {
     "nom": "VOUEMBA",
     "prenom": "Maïly",
-    "infos": "AlkAR/8xdkX+XhvSlGoMS6pNuS7XypCzarZhwy+oIcvsQ328i45rFMJgvxyuZ2U3ANJqmk3Kw2KDysECl1bP/3WlDBb7ZPjk4dByqQPgVCMob/RYqLhqzh9x46fLQyi8vlyVUpzezKe08oDtlZA="
+    "musicien": false,
+    "infos": "OoFIfg8Sb5/nD1cjPdtqYDJzDEm7qlpmjiUJPbQ6R5Vn6QKxsbN2Zr6Dcbra95n7TH4Y1dw/X7OOEbieSX11W1Y6x4QAilxhRCgCZ/KwpPS7QvmD7bFAMKM8eoauRQGfJ6p5+1fTY+TLlRF3tPQ="
   },
   "apatout-megane": {
     "nom": "APATOUT",
     "prenom": "Mégane",
-    "infos": "POcC6MjSI0s8pFFLzBISBQVL301lnHwyjnyJr3I335TNAMeccAGUx1dPxQz4GKma3Ah7bSVbjNUfsvNFys3AXaSqjHnuZDu+A78pxepkqyC651MlaRBoTNVd8hijk2TM+KBHuRtVrPis3J5Wxm1s"
+    "musicien": true,
+    "infos": "uBNJAeLleVq2Ui3nOScAC310ACbPGxt7nJV+hY7BgHveLTkFl1e3DI1obLLlo/cO/TAnZdo3hgnTTsdcaQUkhz0w6vgyvIaww1SHk32N1m7WlW5zLpgXqvsmWySoHmMi1nR5atzBrnojEsdZLS5u"
   },
   "barry-steve": {
     "nom": "BARRY",
     "prenom": "steve",
-    "infos": "O5tdIPksJKs2fzzMB5n5joy8SZ/mQIZSlC7BsliGfVmk4GJ6TSNiuKrEzrGld3T5TlbtWuQMKpsozzoAtNIUG8KWE5tXfAkE7On6P245GJqGyBR/5O7J94y6CeKehhZc8VROEzf7kdsMUeVP"
+    "musicien": false,
+    "infos": "ev1ejQmP+I/d5//AoxEd/t2DM21DZG9FfNsP7JDVDV6dmJaGZq9IUSK8LC1xwImj/uGwAhweb/qBUJeecQlDVnZcoQNU4UBijREWUVwoFwe4LNN1xrelQz5HwOKx3I+xmHeaFVmYIMIvIETT"
   },
   "bacar-haile-swann": {
     "nom": "BACAR",
     "prenom": "Hailé-swann",
-    "infos": "A4ko+45IAxGy6XG25UxkpVpKdCWn3OAy+QqzgIwqFe4PVsMDuKeaI3TyL0aOPWf06UeDgH7gN7CFNzhPEUJyRkA5Jl4xrh1n7iXzAamGxUtgMKuRe2ft0BRKyhShtR1YJeNiaEGmuszW/y8="
+    "musicien": false,
+    "infos": "U2LomVrZWaBC8jodX3ARchWBe425ZzUBkJRjXg7Ts62UkJAKwqmXWnRVVb/q0rLcPi8457PkWCmanzM5akhdXAfk5uzb2fih18AO/Y4DmCEKJggay0zSY/A8gVXe4nCxB8XZHmO7xKFsBuM="
   },
   "barry-keyve": {
     "nom": "BARRY",
     "prenom": "Keyve",
-    "infos": "A8AeGXLodw79KwdrJH1QiO4VVNIyYJxgVf4VqFGKWLIJ4iq+FytserBfdVkE4k1MwJlyBVZaE5ezLFJFvK+Y74QTqlR+vniiBdaXGMp4EMjGt+vpEJ2upTRXL8gKC4+kYZmZtldrxa+iwYM="
+    "musicien": false,
+    "infos": "zoJISQfqgMtYXznwGXnyj9YukHsgrNpI+5Gjmfk7b9Gd6D0k54Rtp1jppgw+obJnwixgIEbQVmRUp4d1ql1gDQP759kcTq/be/ajqJK8svgzmM01ftH8DTbiOZjOlxjESA9r69lDC4DdrX4="
   },
   "barry-levy": {
     "nom": "BARRY",
     "prenom": "Lévy",
-    "infos": "U1d19pu/ryuJD4rFVx3YFfXgFD3B/jVdmxlVxUiqj8MwCKvEt0p8ddAfVpR3jZuUTLEtvsr9Ss0L8pY5FcDQnoGTGiOlCNwdIPMR3ZAP8qAXa4hhEYOtCMH2afJObJJ3NPCvl2jxk9Sc2Q=="
+    "musicien": false,
+    "infos": "zXUQiFIovXTBTCN4+Ggyy2aok7GFQ8ZmKMW1VRfciQes2c0Ap96fm6jI4mIgp806ve8HrsKQkvJ+I8c9NwtuxNmkDkDbnZOqtWMz3VSMk00+tDwJRLUTYJmBWJMv6kuDp3ZMmTxnlT49Hg=="
   },
   "beauge-jordan": {
     "nom": "BEAUGE",
     "prenom": "Jordan",
-    "infos": "w6B8JPCZgFqwwi/iUcB0eOpvjEDB7W7XVKsYggiJWCJ/AoMQ7NNtWXlo18RQbrC4Eaezy1DFkdB3/fexFxclJQxyHXWRKmJVELytu04="
+    "musicien": false,
+    "infos": "QCfix32AgWuT9UyLf0VdKl0IYt9fbeIrs25grrWUbJh6eZo46+xbSsS8eog9hdVlKXtu9pMyikmTLEJvtuh1tcLOXup3SU58KD73Y7s="
   },
   "bellone-laura": {
     "nom": "BELLONE",
     "prenom": "Laura",
-    "infos": "9i+lX9nKsJcovuR2ilkYppHFGv51SuzhCICVUnmo7yIHNCE2iyFMsWhMlIfmAH90FR+OwyJn7W8S/OOx+4Pxx2v0SVt41uCYja+26Tw="
+    "musicien": false,
+    "infos": "YOD/hseGylhp2bzkpFRO2dnSC1HXLgaVx6/t/mRqYgUWbedTq1yAJpjXG5x4nixiwuUKgLC6X6OG89Mvy/mv6ckECKT6Yr5iF4NRONk="
   },
   "beppo-nomed-manuel": {
     "nom": "BEPPO-NOMED",
     "prenom": "Manuel",
-    "infos": "rxsSmBGe1kGb3wB7TLWNzL9hXk2PYPZfuHakQgDtOv8g+/rum94EBGRCmxrH7GGVc5YclFF42T7wQaAq8qxRD4j3KbjybUFYLmvpCjFu2nO19nT/FVd9qsDbCu9Aq422wt3b4dnTp/sFKA=="
+    "musicien": false,
+    "infos": "wLRjGAIfLpPkYInVTXdIFOEXDiCHa9g9AmauMJYvcOfrtydUX1QY78alNpnmVNMCsINsUKNmM8n38tOP8oHOjdgQLEqNfR+GzIV+ilZYIRKF0QkjQE2hc0Eq1j5CBIsJY4rZ0lv2GET7Cg=="
   },
   "bertogal-lucie": {
     "nom": "BERTOGAL",
     "prenom": "Lucie",
-    "infos": "Yd4k4yDu0RtfuHiHL1s7OUXq2B71YVGEUPQTHdvm1W5fPn+5tQDakLmmkxtTqbCiapu23DsG61q/hCezblG5RSuxRyG2B6CuYKK83NbWvNiCuLqlO2T8slRbQuyeDd1Vx7WAML/euZVCCe7yNM42"
+    "musicien": true,
+    "infos": "uanNbrPhpdn3OkLlTIeq2ZCli2mRlehLm1sSKKfBjNzPjXFt6IJkaRf5jcAtDdX2CWKhHi5KAV4N3KWwhl23jKEcGhX5EvEfYsfP3l5FTtEDz+O4alHQujZU+9g6neuxWFokb7fPtO6Ho8LKSyqZ"
   },
   "bievre-marce-mailys": {
     "nom": "BIEVRE-MARCE",
     "prenom": "Maïlys",
-    "infos": "yqHNe7vqUSCf77tc8xd+8Oyxj1Un697uHtL4oiLCi3OnRx/xrkJxNj1SMTHZGkw4q9bLefFXPrkLhwX6Y2+47eKl45XBhzm5cp8Xscdmqyzjnz1oXC+W3kY5o98QyfAwIQcRZnYGXblQCCCQLodWVluPooYzEgo="
+    "musicien": false,
+    "infos": "Y4pTqegz8Pz7eYuVHMHDD89Tw6X0x4UUcWeKVFe6s9wxg0tkTVjI5DaRNudPiNTm06RZHCnM8tVVnZYEUJ73NreRFJzGpe5CJ0wLbXC7GKizNMWtmQdTAWcEnQZJqKWsTh+S0NKJnXI+CtiXQTD3z6f+PYW4FOU="
   },
   "birhus-keyza": {
     "nom": "BIRHUS",
     "prenom": "Keyza",
-    "infos": "lvsaMSSRrPyzjCbgOLnWWOpTQh19DTclxJrMs2ZrQEoPOnFFjPD8LuMveygTxp3i+jMgNVC/wTeFREZKMN/ftYixXUp7O199jYL3eN1dH0qgCil664kMEfJJmAcu414IdorTJ4UzlD4AoA=="
+    "musicien": false,
+    "infos": "nAYO7IB3EioP21MYz4RdF5/5et7AnbhPT5K/ql2TKlNqoWuJZiXUNIc0TeHmJ3pFFiYVHok1Ca7kFuG/BoHwnfsaNVfQWIfKs388gmI4ylAj4NHdJygCKgU7dPfMLusPKMOjw4Bmk+ZVtA=="
   },
   "bolomier-maud": {
     "nom": "BOLOMIER",
     "prenom": "Maud",
-    "infos": "yEwThxXphfypr84Ldp5kPXWHYOZWTHY6IM7J+pkwtp/MMl6xC+wyMYICXzU8M1yJjr/jmQV1RSNlsQM5EU+LqiL9XxwPwWyndSkryIBcGXDT4uAvukKMUpCWhucQLp4d4D//WvKM+L5+jA8="
+    "musicien": true,
+    "infos": "HlN9PNMdRFX6OBkTuz9PvcuULJ423yD2U/gtS/7aH1oICrKVG7DpTcyNO46jTKHgv7iPkE2jqKs7awIaXowqvyV8fzQDdZ/IbLB5PoXSci8J1hXgFaYrrUySNo13ZZ6ERSt9hEK+Sf/6pvQ="
   },
   "braflan-nina": {
     "nom": "BRAFLAN",
     "prenom": "Nina",
-    "infos": "Umhf3WnuuwyKouLbe1EnHqgTn8E56N/RvTY/0f19reHEw/9lLbveF6o3JHHEhBNtPXZNCySYuphrRYiNwlSBEA2K5QPujDeaSGPvS9npriipebQRgavZrpOtb3ls6jRupoNunP141YPs5cDgNKGv"
+    "musicien": false,
+    "infos": "tAQNqK71vROf+2ieLwO9uqUCjWRw7og6VHmgahQLq8mCGPj4MxWyktl0aNh+c8aLVuI2dhEAsXmpYNd/JkKSUKGyNVAyeNRPRJqbnYsTd8/rfiUqG3J1kdR0EBqIeTW/dCM+UCQv/S8WaXpnoXKX"
   },
   "bruyere-cedrine": {
     "nom": "BRUYÈRE",
     "prenom": "Cédrine",
-    "infos": "KgbptcNNos5Yo8r+rAgeUruz1qUEGwNfS6dh82mfxBeYgUywU4jj9JzsoKG5TDujAxfADHlhSCTtdVIG0cmCkwtpAwsBq+YcWMlKKHuG5y83VqYw7SeT+1IJoN05mEYMVmts1fAnhDCiuY77nKdT"
+    "musicien": false,
+    "infos": "ScEmN1ftXIdnx9iPFBbl2hc1aahS+xMr6hxG+8YCbpa90JJeCJCjcisuodtWhyPHTh0vbYjVliMnYJh/5YxoFkLRlqZONvp0ZCiXfjoW8l1wh9w92VWhv53yxEgCdksz4MVL7rxq70jxdt3/2ix0"
   },
   "cerival-sebastien": {
     "nom": "CERIVAL",
     "prenom": "Sébastien",
-    "infos": "/ko0nijJ6JADoB+ApULFoyVG89rDBHW2gXGib7sCnGL/UjJmvEc2gaZAWZa+zv6dEQ9NhbQs5GQWSjTBgasYcrzyY91J1xJsFNBAZKzShkS6wB6dISCKiI2ams0mj8L6QJSt5rJh9F04"
+    "musicien": true,
+    "infos": "lp4GlfTJVKJAgLP9IU21qivEb0wRFQvB274j+jU19v18ufIa7EJgIJRUIY37XdnnHzMKo/BgD/rMah5xaEyjjef7Ehcwp/7R/ArfjEolLYuqAn+ng4bbbzySCh1evs5fADeihVFtjE9o"
   },
   "chaudrin-claire": {
     "nom": "CHAUDRIN",
     "prenom": "Claire",
-    "infos": "vSYTyDxWNNdnv9K1JZKRVGfmzvTtgIYfM+MIlgw8F58sIngcUUDvRomG7icvb+6oESNKsSi2UOOHfijgQxo98DOurDvzPRyngP9aVzY="
+    "musicien": false,
+    "infos": "tG4pFo6hYxwDm9hpACDbccOBClc0jGqcvsXWo1I4LVGlrmcNeoAfMELSMhZiQf8JyRJdbSKC3txNT7KsmciFptZI1MdU5/4O+nQH0w0="
   },
   "dacalor-maeva": {
     "nom": "DACALOR",
     "prenom": "Maëva",
-    "infos": "NgRPcRLqgBdhr9n88U9PRouQx8fvGneut+A0GQIIGGFD3sMo/e0Vu6nzM1n5kVL8EyXsFVVEgDLJhThhRApJV+WjYbWy56HyXsq5Qo+OE69r1cER3mYHgXcDSOr8hlXaXWRjemgVTFXl5MVqXiM="
+    "musicien": false,
+    "infos": "D6uKUIFpz05X2MUda6R9l2evewzfaIkJ+WR8WwQgvH8O7cFcbz9FpcgMWd9D27EE/oG5gEoAkl4nnuJ++/ldqZkkYPuJLd4oSHfdZJiIPdCUQUsPcVFd+Wr+c1OPc/GslFb+KW7mPd1SEvg44rE="
   },
   "dagnet-vanessa": {
     "nom": "DAGNET",
     "prenom": "Vanessa",
-    "infos": "5WzwdNtB0KLF+xQXEer2G8JU/AeoNl86ZhiMEfQdpY3s8wncj1cgfvRm5hKS2upj4gmZnzTC6C1C9ISlAqyXfjGTkZVGxyWENsaqlDf+nJvKDXO9k26Hi5iWkoVFDnA0WJ7IXdXpEirgoOd7cen0nsEqhhw="
+    "musicien": false,
+    "infos": "r7BcErjzhL50Rz7Ut+CJ7SsgqUPB+Rj1PWedC/rCSXCgquDRXoljKvUfJ58jfk6vTbY6XXeYeK9TWXs1Ih04EhRYpel8Hu86HU1ehgNE6yWWIGbFWWRZPvF8k7AZ6GGrtYPrz/IYBwiigJlSNLFOyDCgfPY="
   },
   "dorville-eraville-jany": {
     "nom": "DORVILLE ERAVILLE",
     "prenom": "Jany",
-    "infos": "h18lqFGJH4lwjxNdBY7X9vOwd+tY/iX+ZIZlh0HhrWG7zCrooalIkE6jgLd1QHVVPFgFpaBsWw85fhNJEcw0pasl2v5R9jgQ0i/YhFeWvaV36rxdixjd38dmUSEHaz+m6zyju+JIwWn9SUs="
+    "musicien": false,
+    "infos": "DgEzKApKc/QXq9M7g1CpVtiqLU1cAz3A+5w/OL79ReNASjYXaCNo4n3R2sMHM/JtPi341OuW56yS4Td5cet84EjIEHwiWNxZg06MHGcAEqs4YGX/gMy0oXA1iPuP6lyWGu4+j5s14N8wxB4="
   },
   "dulac-miya": {
     "nom": "DULAC",
     "prenom": "Miya",
-    "infos": "OSU4JYJ8VszdhTTOVmMcyOb34pVdCAFFpC8d5gx5OSO1dCxardxi7JsHefbYOgFhq8zquFUy/q97SFWkZ5n6SbVXlIiCXMqReV61UvQ85ckqFrLwrmVANOm4PElVHDfYblHYKMp95dDC7Ng="
+    "musicien": false,
+    "infos": "KElPKm+4UzWxe1h1bwfPVX+xPfSZPCdE9ZMM4Lg4TxNPgaP5gmZ69FJiSjzDQ80fvQZAbLTaQpxoC6IDGvDc7LSX9YLGOVWzgGrzpyxaybL93dsFcNauK94tkYMbcKeztjfTevHsqNbvgyw="
   },
   "duplessis-jordan": {
     "nom": "DUPLESSIS",
     "prenom": "JORDAN",
-    "infos": "FaVCaY/gY6FgJ2SpMolXuvf0P/ZWddp8eDNyElLQeL0tAtew6FtRNNjjxpbM7Qh5oZQu/kPW2/useX8Otw1hPNypzo3/vBJr4AnGMC8FO/kntlvrnrkb42DS+yGDFYr5z90xOdNjaAZn1iqivg=="
+    "musicien": false,
+    "infos": "KxlJdXVT1vPb9aKZ8Q/4YktWqgjxUtxhEFZ+tDwEjGMyuKvPoXQtcpUBQWIDGh+hoJp+aDy4OTh17Mda89n5IgND3/ziOERXrv/ksX3mNU9waEYoZWmr41b4djWPWwS1EAAMGGX0hOQuDQft7g=="
   },
   "dupont-raymon-bastien": {
     "nom": "DUPONT-RAYMON",
     "prenom": "Bastien",
-    "infos": "vu5+GA8jSkPiTEXiShM9cCQxoQi6wG9p68HVtrlYwVRvP4aylPxP7/xvRGQTKYqNcZ/bC0i1xAj6pKnX/LvybfvjZFFFVyUammpe5OXm9DlDnhc2H/kILUt8E7tz2d1363jtIBLWNwXaa/ds"
+    "musicien": false,
+    "infos": "l/jvUuDWwfTw12LthqoL0Sr4KYn4lz17i0L1ImjnCnuVPkXVoa5pEAe1AtiKouZFB2D+DaDZ2mFSn8ikAJuWhXA2I7W/EmWMuTfAKfPwgDw4BsjFKwNpZQIRI9FKrHTyl894XbyZEphKEb87"
   },
   "emerancienne-chantal": {
     "nom": "EMERANCIENNE",
     "prenom": "Chantal",
-    "infos": "47AaGmGYSYpkV6ixJqLtX+Ip2K1mSWqkH/NYxWaNnV0vEkNkz70UmUPUvwceKUqVnrEIgHUcTTRdscxhanduqYwh/X/SjfEYtJYWtMCAVSjxxY8aBB71H0LqWRenrlS+aXYk8U+L4VYI"
+    "musicien": false,
+    "infos": "EVkbEz8BdoSmjkq6fTOKKz2jvxNsNQE364FznvE/6z/mowddZwOh5dU+la/yv1S/zLCaBQoVpU3KWp3icz6a/SOCV1vTHiLa+pCcgf/2eYdD3y5YG46clACH3SL+AhUsC3rlm7usEVZt"
   },
   "emerancienne-raymond": {
     "nom": "EMERANCIENNE",
     "prenom": "Raymond",
-    "infos": "OdUzWT2VDRDVVuV9lXlAzf1h0jvRWG5YF6zkT5r4bO4yabySVPeAftKcW7SHQp527sSc1d5TkNqCdTc/gygKQvGn00za5aVinjtU3YcL/91nXc9+fhVcOubH8q2x2FeZycL8stjzvmP5"
+    "musicien": false,
+    "infos": "Js2hl9L8vO7rOusWrpKvsj+6+JnHBsBh7CEbeTNZe5HMinCbckyB3osV+74zoabJs9J17URZ/DKnv85J76tltrUQhz7jRufhQjOK1+geSFlZZlaoPQYdHHj3GStm9+o8WTPVGdRIbgzC"
   },
   "erbland-cassandra": {
     "nom": "ERBLAND",
     "prenom": "Cassandra",
-    "infos": "PiR7X1wFHraCZFETEJYI0KBUprg0ho7t7u4zUTh+hHra7zYSH7ZJ/bbY2K1YW3umlcGrEO475RwYpvXfmHCTowa7TpxksHD32i5MAzY="
+    "musicien": false,
+    "infos": "8Sm1sNHKE/MeaTyqrWHRbzxnXcYBCtC3yCKk/VGi8Tr8oqM+8/qol44+/6B3Kw5dXX2qtOWBkJt7XwrwEj+JqKTWG28jAsRUicFkr1o="
   },
   "fairn-sandy": {
     "nom": "FAIRN",
     "prenom": "Sandy",
-    "infos": "H91htQ9+14S8CqWpP6885QA3XiCUpRIe9tjL+IERviWirkyz/wuvyb6JZdJEerubRN8mQziMyB6md/uF3TsdEKPm+HV8cQ9eNzchTOq+UVHo9Ls5qszCrkEXId7brCA5ZlahQ1aHzsiAOA=="
+    "musicien": false,
+    "infos": "zUy1iunmZ81QdKymmtnnR+AZeyROFetktUZpSn8/o42+8bgQA594U9MzNQmoBKDT8Tfp16+qU4eZQ9JnDkSkMxc5/TSt8hGnPHNEqAFz/lxW0UyMChcvikNaLKZnfJVsZeK379D9RnnDaw=="
   },
   "fortune-yannick": {
     "nom": "FORTUNÉ",
     "prenom": "Yannick",
-    "infos": "kTjEDIb5r+4yndoTxW6f9Ma7ZjQyqK9I89038mABdSv6bhW5yeBEGPs2xC4qVQwDT6BZDh1MgBC7IQfJsHiV/aRJdzxkhjoLzn/UWZTSW//hbdUW/dX46AZwmo4l3gxzBsN8CPgi+xl+2LOGMMw="
+    "musicien": true,
+    "infos": "ZykagsLdRyYtiMvsQ/McreLsNJv103oJDGsmAYi3YRXR3YLZTbM8msTzB2cJ7M1aUifnjonmupa6op3G8r2lRHJ2Ui7igBGEQEjNeepX1+V4GLALiw5NvpbPlrblKbDpUjglO+3mfvDRpF97870="
   },
   "francisque-sarah": {
     "nom": "FRANCISQUE",
     "prenom": "Sarah",
-    "infos": "cq7CeKdQEDrNXkqbF+FccB/87vFLHFzEa8modjKlJ8m1nBmVfrEmWxzNrgI32YvFkScAD9eDQlHBeO61uFtEORbetCJwUM+RH4hPLSJWJMWVncPDxS26jE89jDzUyQRAKe6uFHk+2PM9ahFx92LxL3SlsMj4Iw=="
+    "musicien": false,
+    "infos": "j/qr3CZBnslpIoCTLIUPIuHCmPi62aSqRuawwo/7aSFn55vblcdxeGJV7o5SCL+j7v8mVGaqKbpcMGdJp949NB4h2yVSKR88P9wFYb9QT3KO5rYzvy6D6O4B36PkWp6bZWj7JQsoJmMuqg+MTNUv9x4VDK2Alw=="
   },
   "frenet-jonathan": {
     "nom": "FRENET",
     "prenom": "Jonathan",
-    "infos": "6fyrXJ3VmAiGHjFnGRcdb2gpVJyaggB2iPLc64WfFm+uMy+eJ5+hm5GUDBPJPx8sSQOKbv5R1qFjpHQHU8kLMar0bnJcBGsuQsrCPiI="
+    "musicien": false,
+    "infos": "fe5wweMdz3POIOMV4nS5N87urv9TSy/pshjYYBaRCIZNxI/+pmZMMGSuKEjrsdNkrstagscgCgqffAvkmfLkw3EcPXAL3em2r5WQBYw="
   },
   "galas-kensley": {
     "nom": "GALAS",
     "prenom": "Kensley",
-    "infos": "q7rPZQSzH6A1uD8s0IuGCq6jNdCFCvAKRTANUHZSUMt/xNAIfFayD65nowqPYIbdToSP82o7qZTVmGdDO6K29x01746RKNRYO+RmyvcaiYd59hNPfMQOj8rVCbNnc5D/HlMPVnczB0gDgqNDzg=="
+    "musicien": false,
+    "infos": "f5KGUIQigiqxRAm3U+15dvk8sdnSPgY+RUcBMng9qBeiMRXujx888frBYo18Uk16buvE2rx5bw5hwymuhFC+4ZJ3kvBdjbqHxI/9IdL9DeWwofggowyA/brefa6USHxfBLnCtGlMb2LD9bTAaQ=="
   },
   "godard-pressula": {
     "nom": "GODARD",
     "prenom": "Pressula",
-    "infos": "MqFNUe+qf9hxzUIzWT75ST/SbPjDyZnUGU+o+OLYYhtDLrwd0JpxDT9JY65du6f+Mej3wCaKK1L99PjvhR9kQoyFUv3WrwWjPBPRtQrC1XK/hRWEv/FOFtewdQWqdvEjSF4DirQCATxADUGRS+pXjBo="
+    "musicien": true,
+    "infos": "77gFrRLozjgNtTZlWtraRa2Vdh0z3zhkRQHKp3c7n9VkVayLoWPPz78YC4kAZ/6WVCTMA3Lq7om/ujT1ChA415fDL9uRxq0mv1EYv+uBIF3kE4XfP0RV6JRWg2+yxK7WpNM6YJOol8zIlRx01PcRxzQ="
   },
   "goudou-nathalie": {
     "nom": "GOUDOU",
     "prenom": "Nathalie",
-    "infos": "E363mBKSPflNKKpS0UuE/4C7hVhcpD8OjMLeER+z8bIa038fgU/gWnaCWxMcwBEFhQhPhhPWhUNtYng9vCItfhrQJKPWBe6xi+MdT7BT6ayS4XTWtQ4UWKxeYDLFlGITZwwNAQaEulHRnw=="
+    "musicien": false,
+    "infos": "ZRlSPT+h8poeSPkrexb8qh1sYDno8O0liPcCLv+am7VY/4nvlgvPzEuHk3f5aeb0t/+D8HMa3IQ9exHLNP/3uGgOdHUsT5A/5xYU4xkFo9a1YCWPn4iG5N08YVxQbQkQ/XrtwU7blzc2uQ=="
   },
   "guayroso-nadia": {
     "nom": "GUAYROSO",
     "prenom": "Nadia",
-    "infos": "72oiwMSDRosDKLA3wlp2+KFuKnJTxiG49Xaj54tUtykBcOEOXNW65zgZuMDnpqeUF922eEJNea5wf/1lU/jL9zA1Fmr2QEe3vniaTDrZn7a72SoSHz+AaUxcrkAr7f2V8hFz85/OpWv+rYb68A5Q"
+    "musicien": false,
+    "infos": "Ei+HLMKORGCcQXniqXectQBywM780heZZkkeC5QgaGBes7K5ImufqUjYVbYE56+2iblCgLDkKFhZPtT5iTJTjanKhEwipu3GOtXFPTBZtDDK0pHpRsp25zRP9bVnb7I3ERupLDqfA49455lN9Nfn"
   },
   "jean-marie-dina": {
     "nom": "JEAN-MARIE",
     "prenom": "Dina",
-    "infos": "L+Y1Y1LixP8cwk4V3e+Vt50jMNrla2w+P4zWZpofxQRR4acjO+SAh6R7r7tP/CEFPcH5KuqsTZV9+Wo1Z5VN2bkfwUzLbL5yLE9qVbhP7S8g98rQ6Db81FM="
+    "musicien": false,
+    "infos": "Zt3PWVDJp6SJrMH+emtsbvsgnDdHgqAlA0a2XR7YDGSzwXtDPusGw8RH7PhTEJp5N98Gn7C9NfFMdB/IqJBDY63wYKzYARGD8RNmkHDETdWvF81QRlZ38B4="
   },
   "jean-marie-beuze-shanysse": {
     "nom": "JEAN-MARIE BEUZE",
     "prenom": "Shanysse",
-    "infos": "iK7FSWv0npaa1ykhHSzUldZ9tQD7MNqF8K8yA4iOZx4LQ3lsDM+X+YDM0qXxS8ACNVtW6Vw3H5sjBPtug8aQkHkIgZgr4hTckUVX2JEOwSJg8GKHu9z3ZKpYz0gN2M3we0bt1mvc+AhM5Z4gag=="
+    "musicien": false,
+    "infos": "vpNK21kFBmXsSIAveZQKqzIlfm5jptlmUKxTkmvGZrsbOITw+AC6vz9tlbn8UZwrorEcCuijOWEocCjfRxm8RPZTeTPjbU27073SwdMkIBn92UYAFYOc48qc2MIDG7B1EKlZcv2yO1z893Xx6w=="
   },
   "labri-sabrina": {
     "nom": "LABRI",
     "prenom": "Sabrina",
-    "infos": "HxAFfhJZckkjXjQa8LIhLv2bXePpJCLhVOnuwN9xAZlm63iHJgq620dViL9M6HWDcYTt1DtyysioMdpknxNxFQYbJQ99wtUcy5WTaYA="
+    "musicien": false,
+    "infos": "iZ2FBJuJ4/BN3EwMm3w/jWMsGrtC5uB8K7Ca3+VEEdOrvt9C9ZPndXKJVoO/hehMAcF3LLsp9Nk/nkEGpVNiKlDovAjZX1BPiYwPkXs="
   },
   "labri-emma": {
     "nom": "LABRI",
     "prenom": "Emma",
-    "infos": "6hzlbRXP58vaYAiG1tiIAPtVnNOE00lfZZw/umC7hqDfqKNMbqI/ZEpkbS5m9g+levKH9coJ6U+xHvVwmdhLac/QkbTXnWjV1/Fbyh8="
+    "musicien": false,
+    "infos": "JQpgN0kP9/+XuPeodnNTvb27DFOiejHhVix9QKvz9QBLJBPgLPrAqbFXB9bMaE/4xUWB9e5MzuHqxP8dTFYp8gwSngoRwJMGf/96soI="
   },
   "lacroix-carole": {
     "nom": "LACROIX",
     "prenom": "Carole",
-    "infos": "IIaod0FtkNvq4adiCTJkmrkJM7xC+xRvrBYu7+DhpFKIwdx37PJNHpNpPErgCiTXS3LnTKTYqQbILsGadYhCXl0lH5lGt0ntLY78D9FBDVJuObsy5uhA8UmCLvF9yVk9LjahJzgUx2tk+y10vDg="
+    "musicien": false,
+    "infos": "3GBCZfrOgzy9uTvSFhO63mQ32cTrCTQPqxf3eZ9i4tPmR1aUrwzaGf0uFwWrBXQwUXynVKHfoU6dyIGqetbG9uGzMp562udxjvED/kIWeoW8AzFF2k+XAGpzzPJ4UlmmhEfqU1rnLXttuiuv0+A="
   },
   "lafleur-jeylann": {
     "nom": "LAFLEUR",
     "prenom": "JEYLANN",
-    "infos": "7q3Jg7z+RcVGfbGCZueRyS3OqgsSFPlVCG54JWUsbZ4kbT9WhYgyP1KF9U88nR2bWcP0l+TnT60JRIYQx6xdhu5I2ijsCD1CYi38WcxWSjdmSKbzlYcTg/FfUGNJDQliY6qS5R0S/AiYrM2fgIO3Aw=="
+    "musicien": false,
+    "infos": "mva/ctxwJ8rrfLBIny9Xn1PqcrMd3WCdAlhXTrS0zuGJOO1fmAg4sO5zlKghhEK3/XWcp6mc8EUy5vsD3T4yDBj58vi5xZy2ufKDq7EsQiHNsO+xPdwj2ZjhKib4hxGHtmBOf0eGDYN6WmsaMS6EXA=="
   },
   "lassus-melise": {
     "nom": "LASSUS",
     "prenom": "Mélise",
-    "infos": "XZO57btEVAG7wZXeBWFNWFTcCry6kjLrfLgsLanmSXBiZhbPhnQjZE5tZ26dGP8N3JIYvwq7gTUpwwZHC/xGexXORM1G05xfVMLqXFxYKFqORpYxbf2gd+H4Obk4KU1BlonDy2WeAMhzPheVCMLvaPuf7spWJLg="
+    "musicien": false,
+    "infos": "zQREwV9hLEFCFnT1mlr9YahLi5QlLWQ0YIEMECwD3EGw3QXLr4YBYrUuflAmCdbyyP4PBXqWjGmaNmX6WswhVnQtcYDC24tSTMlCFOLHz90mbNsyGw8DhwVULCXPRn2C8TEEkSpww0pJul1ESNOIaZZ6ZoCZQxo="
   },
   "ledreck-marie-claire": {
     "nom": "LEDRECK",
     "prenom": "Marie-claire",
-    "infos": "igI30ft+ESqQbWf1y5efy+TjhN6vdWN40bIboSem8nPSzTBlFMQjT1jHAercSC1R2yUK7m5AmTNkh4/POR5d89UXXzQXv3rVTuWc5Ti+qhRQKu+SU5OKTBN4jlsdQTPwhWx+LLjmakfWiLDxu5FzaYM="
+    "musicien": false,
+    "infos": "vx0BgtgPbYVxK2ZvGXsHd7COCXp+GUw/OV/JD9EeaErZf0vzPR+Dg71W015xh+UiiZXre4wFbLSj+lxB9k0dRCeM+4vdhuz67oDC0Vk59mfsVlG1f4qI7E56gsFsCQLe1QFJ85nKlCUtbXHebyX0bdI="
   },
   "loial-maisha": {
     "nom": "LOÏAL",
     "prenom": "Maïsha",
-    "infos": "0Mgv7e3sk6nXUdBfL/8tmtf97yFLZXLqUCQXwC0yleZRpNLIOTB1rlFTZr+Kv/XpoC0/pYLkCgmdX52896ZlGRN5/9JTg29kprLm/MlTKajcdhOIzn2B8VMDo+P5r55vrGvTT2a/ZkEsCF3I/fht"
+    "musicien": false,
+    "infos": "6UUcxa98dcYEi9pOlhCB0YIgHHEIWwLGSEQSeJF5JntH/e/p/1tH+RVvonU7x3TPQRfaCnv75Chcei0VN83W0ObAQEAhq42y+phVk3RDnugiCA9HIChO0l1yMr4njnk0d/b1nKVbOecCBrDfdgNr"
   },
   "loques-jeremy": {
     "nom": "LOQUES",
     "prenom": "Jeremy",
-    "infos": "jWtp8MlvxZtF7LBhneqc7gDQkCtCkH1ba4djMRWt9qokrWBzZc1EbJgvVHmDPJyrnAhrc+1ZU+NAHr1Pz5uKH47EzU018M21eJ/9x10="
+    "musicien": false,
+    "infos": "XTrl+aysA29vFyj78IaWwFY3JzaYlIvugVfpwbcCS60XwngAOmZE3OwbGeuronmBkbyR9qQ0znDL9kVx6MzJYTG7HDVrkKQPNRTJgdo="
   },
   "lorquin-jean-philippe": {
     "nom": "LORQUIN",
     "prenom": "Jean-Philippe",
-    "infos": "8xpb+ncBCZ0WniLeDVHsjG/EPHEtnFbuP0Nv5hcLn15N6utZi0k6UfXBV8fycO21ErhTtUOHRRkKGIn8YT7VCHpiVD4t4oW2eU9k5qbvqUxHUdDn68z/7WA/h1t5bFze0I+th/Pe8F5JRyoT"
+    "musicien": true,
+    "infos": "fe07pZjGQn62tj3EUrVwuFCw3LCFnpGA5SDCVZ2lZ/zWVEiLbd80q69j9HaQJGf6tr+iQwfgpuBIJ6PZJBiIyrUBOqMGypQjDQkfeEx3J4GQaJeXoPcZJMacapHiH5dLY+0OhE4itwMnses8"
   },
   "magloire-diana": {
     "nom": "MAGLOIRE",
     "prenom": "Diana",
-    "infos": "wlwuAyB+MrVmNaVcXpOs+ObQAkb+IIPVSsY7vOZYTu1IYPZ5U/Lt5EmSvyHLtQyDgNcbjl73+4l20T7YYvvxgMGf6JuRv4TSR1AnpQa1puWYrDzfqOU2R1Vu7qc2AJOvq41JNsukO94yJD+O4QZN"
+    "musicien": false,
+    "infos": "CBy97zcjHHk+ZgNyh4i2EKaI0S1CmzsYWT/XYC4iWw4THF+74ZUDwIqicSSoqMxIbawLQs9cI+egA0Lt3OyVYs6NGDpIEzR3iVXDHFX9OgiYXc/OVc0JetDUp93C2f163mpkCrD5hBoQXcAf/xkx"
   },
   "mandrin-marjorie": {
     "nom": "MANDRIN",
     "prenom": "Marjorie",
-    "infos": "pyckiQZRCGrYg3MsPR9XWyir39JLqQHCZfKWfgay9/y+Ar2icmiOsaiNQvn5RpMvI2BHiXxqKsBn/y84vX316NUP4utmjfcuhv6N65X7Mjp5QwJYI2YgkKkgqDOaJBQrxr2a5BPyWv9Wk7Q="
+    "musicien": false,
+    "infos": "/a4T8L+gjElYkAeHks+K8mNxj1YFlg2vyMDvZu1f7VhdOR++1pEaxwHr0ZTNlrxi0+ytLFdMQf+/f8QBWyBu+0YxoCXrBHO5uST0g0YCDai28bED67llcbNsNg0tZ2VRM7zrqQqDdudplY8="
   },
   "marie-louise-yann": {
     "nom": "MARIE-LOUISE",
     "prenom": "Yann",
-    "infos": "tVlSLkuCXZe7DQ9dIe8bBYBJEAUi86QJvk8np+Kh/piILWk38XPFHaxJDn0hPbxPf6etgs1ghnXJQfLe/8Iw8c+2Khk6JIpyrmH8ZfAWBwayg1d/a1Imt8rumx/sR/qC1XnISMHUKvLQzbHjD9zVTg=="
+    "musicien": true,
+    "infos": "x5KOWA19+5QLzsOJJZREfEr1rvE8T4EyPi2zhwnSQee4In36iRPY60HD2wBG1H/FdS5Kd6/AEtKzvYzze+50xQkJa7pDeZ/ntbKBGkhuH5G4vSorLrjx22n4ei/ogzSesGxxfJBC16vy42tY992dOw=="
   },
   "marinette-jemmy": {
     "nom": "MARINETTE",
     "prenom": "Jemmy",
-    "infos": "iM8HyJAH9Z530nPjrBaxFem3FhhI2Iai/ikcs/MskBei/oH8PuYcdd/USEeM+8NxQhTtX9Wyy7LLML/7Ftjvg4hUinjv/YbMtynIh3ViLPI/jSVWZZC3vuZ3Siyc8vvd7Y9Za7c0J4AQN9l7xw=="
+    "musicien": true,
+    "infos": "tdUg2KZwqhNB/dE7QeZZooIS+bHHabs3G4VkhdLVe+SHHwd2b2AsmwpBno7eO969ObFwEOHY4mUjcUIvsy0RHlVK8L8pSAYEFPdd5r3YzuMVsF+Pr6Hx9O1ugkeHtNUB9yUYfv98rQOG2KHt1w=="
   },
   "messoah-sandra": {
     "nom": "MESSOAH",
     "prenom": "Sandra",
-    "infos": "qi3ot06w48cFCkrfzd9NBWTp/8FzbJzSXKLKZMCgnoI+uv+9aY/QH+tPd6e2k0/TZkbMnVlBgx2ZU71GLfMVMx+Gt5rEWBC6LQUJOu3bCXS+YSk+SXbNPrXduZDO4xo6iXS1M61T+sdAT4o="
+    "musicien": true,
+    "infos": "y9rOjNRm3e1vX1jcTT3ccEHX3RlGBkSwcEriFPQM+7r0+Ul54iM9tdcD8foQjQ/asznrR+F3M8c40UUvn4ndMoseYK2u4BqpKMxG5u27Zsw4F6+3o4oyWJpdHcZiApzCWJhULgR+U1YyLnk="
   },
   "mondor-mikelya": {
     "nom": "MONDOR",
     "prenom": "Mikelya",
-    "infos": "MkU6mgzyNue3AjZ25pRdFVn2zWGDChJup6Qy5XMcYXUbkTzMG44tSZu1aCpW62AfMtUBMeZPR9x6Jv2JpF641++e+imqkUWVFhd0FME="
+    "musicien": false,
+    "infos": "Sy/hoGivqzAt+goGUVlRFv2BQQi75Fh9nyuDgYiBzU5x9vGUYyDFAj1w/ceh8pcBcz7KFbS7dTdA29I5kWxRJesJ8vryTiSrgWIG1E0="
   },
   "monitor-tonton-gary": {
     "nom": "MONITOR TONTON",
     "prenom": "Gary",
-    "infos": "4UYjl1AzN8dqjplEclagyH5/3xRmKQWif9qra39s3C7+JF3D+ZAP+TcXsDDglzmS7d98JUhNAcHEziGJvA4z6OTOVCBvHHzl2OYR/WTAhtkjMXHgp4Wf3dRQQg1SnbSkW8TpwtOAONPwtHWOPA=="
+    "musicien": false,
+    "infos": "uKYzHVc3KaCzO22JNUQQzlcLpDa0jpS+ykpJxvaWF1wMgR11FYrqRGIZ8qtFjWoltGkrsUbaXjC87M9XrK3oI5JrLnt9nc4+YBMBOryJzt0RXHtEQRq3J80wcpHu1Fc4ETWpyRFad6YpcHEehA=="
   },
   "nabajoth-emma": {
     "nom": "NABAJOTH",
     "prenom": "Emma",
-    "infos": "fb6EVDRpTeI4Ds5a+9bknqiFUZgcIhM47Ld8D/w2qtLvW+9i8G6NSVFe/k06fZjobuxpsFNGPsOZNF5qfnW8sr6qTiQZRzt8yTS/LMkx/YhT2bsogAlUN3gf9+OjLK5/M2DjABgAPQ=="
+    "musicien": false,
+    "infos": "WQXKdiS8wztMijJHUfhU6gT1qtjQkkGCM6LsRLTL74EX6qQZvROsngrMX/mr6CSwK8jDlfXMh5ka81ebxKo8mE/2tEufeqsQLgMntX9huWJpVzPJ5AjyBXtVdF98HUW2oNfmtHC4OQ=="
   },
   "negrit-kelly": {
     "nom": "NEGRIT",
     "prenom": "Kelly",
-    "infos": "YKWW4CZvcVSdTFkxc8wZBxFmf78jKsLGNSRjmA4kbhmuDJtVDqGyifWieLzQdi8wbuRn7cPpAKUdhWizQfMcFafDGX8hef/Mv88DODz/pLi7W+HFZD3uwlr/QD71e4JbmO1TXbRV72qQUC+wWcU="
+    "musicien": false,
+    "infos": "u2qmhpc9JOtXG6XCjKGTOkOcWpDkrw62XP2phBjn5SYpnMcqSVzvEPq/k7UqGzIQSugOVBbAkcL1XRdAyT4b9qvoit7NyVSsNPUWbTyeCHqRl4+VMGWgqGcky6qUjBskDwDultN9UULfqgoqCVM="
   },
   "neree-yannick": {
     "nom": "NEREE",
     "prenom": "Yannick",
-    "infos": "MtHxlflNMbJ81ZwhjXhAgiYyQQ0Q0n+txz+odMpqqEASlBag/a9TImBoMagm/NeePTrkR0jdtMJONMw/Rxgq/rf3FePLBk4WCJtKv30/gpMs1S2g2jX3CMHMy1Hoe/nKK4xssfb36JNnpg=="
+    "musicien": true,
+    "infos": "8Ib5rZKmueqd9HtQErYEfWbeI+AMvHOqSs4gfBQAKkUwlqFpHenwVfl77/56FW4xa3JJ2dvgkVsQYwbp1XJSHWz7HQ2W847rlPmJhHt3V7l4bGdUjL+MDRh266JtlNSpQl2AH69jSj3vMQ=="
   },
   "noel-mike": {
     "nom": "NOEL",
     "prenom": "MIKE",
-    "infos": "ucjDMSi+F/ifmgVXLbnF/DJRIlnyDPbnX2T1qc00TSQmxGQpOw8CFAMleG6W/gzyYR9PUj/O4RYEM1ojfSt96atkSZFcNp6g8pz6uIxwiVLtL0QqHh4JDxn2Cnx8+LmH4QJA1b40LiqT1mSulw=="
+    "musicien": true,
+    "infos": "ELgItvpqGL4Q7DG//VrVoSomDu2AA5rI08a7EGO++Nn1sfqHoDCFf+KUfggYiTXDVczMZypOWrCWuiG8fwb2qPDsRdbeY2iNsnyVHcFZvcoIiwXAsv/IBGMurMNhEBMUHhUn+QfdA51aQR9VaQ=="
   },
   "noel-steven": {
     "nom": "NOEL",
     "prenom": "Steven",
-    "infos": "LKGHmbnuIwBisVGnka/vW7K5aRPb3sNzGdlJCHUxmOBTzxA5PLiO2Ga7EhtFLYrk6edK9JPuWohPlzC5ey98Spbd+VPH32Y9Twhe2kM="
+    "musicien": true,
+    "infos": "R90WsUSE6YhEAo90ujdsSoHbOizR1K1kPZ2WM+uZbRWsP1BUVHEkzIMiO/XVPeSwbKC7oU05RqKpMRc4M0s5xRBwQlCmGC1IlYrTWt0="
   },
   "oranger-malika": {
     "nom": "ORANGER",
     "prenom": "Malika",
-    "infos": "ueQl4tY2bmdtqMt1l9uzpMyQ62wAlOdb7GZv4JGAigcaepWSU3uPfVBkIrFmH4WQYPCRB4gE0TPxc7RgR6/0MWHDfN7k1EAGCAdgshg="
+    "musicien": false,
+    "infos": "y5K47oNEyyeCVxou1BD2DmRKr59ykhTHpw1bxo5qDbqtTjTL6PAeNQbUCbx/A8Kh1b40+kSGw1GCNxnNbxlmAkGJIWATKQA3a0bauQ0="
   },
   "phillip-khadija": {
     "nom": "PHILLIP",
     "prenom": "Khadija",
-    "infos": "hxRzefrF8GPraxKW3QEMLqbNfKqpj7JIPkoYfE5FPJB42Rtl4EOdUHNGV6+atTHCAMPdcKFd3Xf9f8DBy4mqKxFlVgHBtlRLqiuv6X7zhRN1cwvkANunz9K7GnBrcW9moSWz3rXtBsjm8v/keA=="
+    "musicien": false,
+    "infos": "lvdu54VCRRpZ7m1TgVyMw0UKIADHgEq5uO+QgBsCkjR0Ctv4wIjFMyrmOuQr3xsP405RN+e+bF3NMVcRC2EA3LjW0XEzYSNy2m9mdSu8dZEmKvWNQRdEoFPKPwUPMizim8+nu1EMH3pmeNHwyg=="
   },
   "plumain-syndra": {
     "nom": "PLUMAIN",
     "prenom": "Syndra",
-    "infos": "T7ePq3xGqhe9cSpsa7UIXAB1ZxfF/NsK/RH6T4szJSu8nTf+lYiiGJH+MkwkznxsYnBlqdYDYsc8gEnMXqNyjTSYgbXUcrZd//IVHNcxbZrubyh7b7MzuyVXrMdoc5lLhvt+FOU9ZKOocGk="
+    "musicien": false,
+    "infos": "yzNuImvqHAOgsqf4DRlqxLg0c4rooxAwi2G1ZpNYCqHbKBm9RkedlCuH36ZMadTBBDDmx5Cz3jcWRfPIlfzZoc2GmS00TF6Idlb4khLhEkLBONQJLa+SxDtOnUoYduoqkz/7dh78Vi+6VOk="
   },
   "racon-jean-jacques": {
     "nom": "RACON",
     "prenom": "Jean-Jacques",
-    "infos": "HZn/xd0MCJ7/gXsEUBe2jo4Zx8o/nhZHn16I41JnKF5k/JLuMT/7sdwnrtVVaBUrqMJkLoqOVMlIqsgv1ZO9tHCsyx4BazmE07XaXoBOxQ=="
+    "musicien": true,
+    "infos": "hJgOg2aD79mCU3HdsavZ66KhAT+w3ELWNaadB7EXAvJjd9Or+NoWCvmUrlku0u4OQQPV+vYFWtyr51Gm24iNwD1KF6pJcImEMXVCDIvZ5Q=="
   },
   "ramlall-marceline": {
     "nom": "RAMLALL",
     "prenom": "Marceline",
-    "infos": "17uOIT2QVhyG2BdOkNYP+jzk2Ds6ySJTTRjqs07PfggYxKOpxF4oLJkcMRfwN2I5qL6cO0Nw3ih4yObU8ahrb+uglpE/Vm76kVFbZXc="
+    "musicien": false,
+    "infos": "88AaPQ1AdH67YgyG4fUXsBD0vmz0+XOoDk9MiZla9SYU2LOdxR3ds0+FkG+Y+b5LQFj6VWwTbJxksZQDRFA37QaLQX+8kcUEi2f2Eqs="
   },
   "rennela-stacy": {
     "nom": "RENNELA",
     "prenom": "Stacy",
-    "infos": "UprwMxIwSNhJ8MlKzEYVMLD3yHym73ZS55Cm6tFb5JMYHMZer7VmR+kuOe4ghVTrilFFzjhlshg1ZHqo0zz9zb6FtfUByXJri11sgxinP21BCFFHu4X9Hu+Ys6gXPiKL8RYwhOXWmUQdvfc7qkMil8o="
+    "musicien": true,
+    "infos": "7h1qHymaoqtpx6mFoqR6xIKlE7Y29w9NmZ0/dmKEoJpnDRSWoDSFMzoG2yimbHeRVRL/A0viziWx324qIKJey/cjZERxVN7LUmTp9uogATLEJqeFrbJsRkR6BcAE6xSp+F9I5SJcKgjn/R1h+9cvWU8="
   },
   "rilcy-romaric": {
     "nom": "RILCY",
     "prenom": "Romaric",
-    "infos": "XamsyvgDa9oNWQ9/pjqQ2mkYfZQX7JbFgEY2SBAZVc13ic8kFvNR3e86MHlCewa1ezXk8OhaV5OyAn4ekkKeYJU5+9yRD+Sk7+SFGCDYpyaU9VIFUozXpvvHo0Jo0Ex7p55r854HSk+N5JY="
+    "musicien": true,
+    "infos": "XGJ/GcmmGTVzVmtRp5MK7lu4NEY7UtFJ6uYhOyz60zT8tUIyulnVFINZvVhbtnMqb6H1wZWxfaGG8OkAdMD/IzQUKevJOVGiGycYP1ga/5Q6KAYKKFtWBWs/Im37VRQBjPxyKW2Zq2zaqqQ="
   },
   "rupaire-celia": {
     "nom": "RUPAIRE",
     "prenom": "Célia",
-    "infos": "qfntWx7rZDBD41jiyUh4ZUOFPnFfQXcngp55e+xC0tQI7Io/OeWKhrNwbtCImNoZGLhzu34tce8+30n0XL6s6601QNsa0Crc/tJYMf07Qj+7y/bKRZ1Byhp/ytkVegWpsgq5IggyXpOfppEFjg=="
+    "musicien": false,
+    "infos": "3Fr8jhhX0Kbso3y87ST2NoY48if+dTZHh3lINEKPS8F765kn5GLcfYnhfrJRoZuxFemHflTu+oBtfB6VOxP9x7PjUFkCsZe00JfTzEPnpFdH+1/W50YU3q8oxyfjrWwfPHF6ZJ1L0Kqe4a810A=="
   },
   "sagna-myriam": {
     "nom": "SAGNA",
     "prenom": "Myriam",
-    "infos": "5CSBtO1T/Nq41I4Q2wV7617bEsmrdjE7WoDnHVl8rzu6q2Pd93mvlPmtd6u14to6j6YOBbxCG/kP2ajoiaZGZ+JQfcpVuWvniWgVl63j/85QS1fgktEjc8w1knz/HG1fpQBxV3v3q5cOQrQ="
+    "musicien": false,
+    "infos": "/vVt0EIZucKZUWFT8+MIA5a3zzuNp5pc6RA8Yby59GWUPVfq2LSq/KNgSWAuz3UHtxi5F2MgSlHygGQs5JfxYXEDFeFVP5L/TTFneH8wHtpV85rI6s+zWqM3rukJhsDeF1UYN3Qzk5Mq264="
   },
   "sellin-gaelle": {
     "nom": "SELLIN",
     "prenom": "GAELLE",
-    "infos": "7pDymHj6C8Xqxf9MQ7ZTowi/HmK2LjmGjzLgt+gdwDvU/SPb9RT3RciAu4rS+SBe1s7Y8f7FbW91FnzqN9epAZ22C43QhUAAQQH/Mh/cvv5QbzChCHDTpIBmcRFUIpZ1jd6RKou5NThx1UwtZGWdDA=="
+    "musicien": false,
+    "infos": "aNrZvBqTttOLW/PlD1eEtYz5ZAajISJy6k6okOw4WPwiubhSVQFW9sPS4rPamk2TuAesKdCWdiaBFvmZJNFKEYrVdX9Yn7esvHTuq7ARMBjKmWepOOu3fzWyTSXdxmcvdkrRTQSDyGxmyw5keAo6kg=="
   },
   "sizam-bastareaud-sarah": {
     "nom": "SIZAM-BASTAREAUD",
     "prenom": "Sarah",
-    "infos": "AFAdkvgP/sR5Deb8u3VaGi8KN8IttkSN83aEJoAlzxhlJYb7JPr50tTPGl1qx9q5EpsgYJZr0JGA2Rp7sQAhFHr0A6PaniH7HjLoBaI5lBXflTRIklBHEGI5veCoDkQ0YeMNAZXMrXgbrW3zf+8="
+    "musicien": true,
+    "infos": "yDS+fzx5qNXZe8KUPnrGbb34fVk9yOjKQIL0nLPwR2kBAoU9MW9LgE9E7wN3czz+kmJU+0O0GVJD4tLgiNwjftkUv0y+H99EnzLjpuWOjh3pzE4Rio+PKmh6G60221U8OIJp/1w82TO2Q/2Dox8="
   },
   "thelemaque-christine": {
     "nom": "THELEMAQUE",
     "prenom": "Christine",
-    "infos": "JG7UImp1aEzDrNloFXTxJTfDo0aD7yjCeqL4OoOssvcWDLhlTHnKLOvabFDiby5MoY+0u8Lqj/3N2lg1BY1ZGhMVIrLHI2HViM5i7uygMXWe+Ee0Y41+SYk3FtQMYRIUAMTfHHyeMTopCJ8JKg=="
+    "musicien": false,
+    "infos": "0aY7L3ydQgAVIJQdym+zQK3qI8zNMJGto9d+iMbv3e6FsWkP1vEB5ErlQ40SshDD2NLLzDCGdFpsmVcRZ/kQ2amx+eabkW02reWsjYbDKlQkAVtd7PvhCnl7mRCpT2Af1y9F9uWgr9TZIL9E/w=="
   },
   "valentin-salhy": {
     "nom": "VALENTIN",
     "prenom": "Salhy",
-    "infos": "zjj+m/CYSv7mHsHuq2+jt6HXWdQRLUBP2ySPennuqJvrX7YH5AhpJMzP/mS0yk/6BU33tcOReEnH/L9Q3/fdXh5O5fwcQzgBpUAnjoY="
+    "musicien": false,
+    "infos": "l0knnovKTPnUSOg0zWgOqpHD6PnSGp9YBA8XPNlmQcKXu10TPv3WolhVtxYhEpLUSHkCAUuCSDBx3otrhb59OMk7pjFmUVk3ZtBX9ME="
   },
   "valentin-shailya": {
     "nom": "VALENTIN",
     "prenom": "Shailya",
-    "infos": "56sCzse1cq8P3Pc2NfN5sCYjKdVKqEDwQyYAcwDycCNLdkZZkE1Cb6Q3x7NHf1brVui0X0aH0uHxpdRiO6MEUuzZkOri3/UDc348D3g="
+    "musicien": false,
+    "infos": "UmTLjOBx/Hr7JWqpv7cTsP3mz0ah+8DNyKsKFvXSh4fKrnf6jRfHreGHO9E23barefX+b+vCAzQ7UvNXPVuNeZIj1DT8+JYCiH1XRKw="
   },
   "virginius-karelle": {
     "nom": "VIRGINIUS",
     "prenom": "Karelle",
-    "infos": "WRap4NzgmuYMyW1sWytiPC5MDKUTt2fat0H4G/1jPvzoxEyPJ6d6DoJnwcWexyjBgcvACZT5F05PWQv/noIEMs4YiJkc15LQj2hLFypJewrwT9PAQH8CwXfx3vXqByqZVRvNoH0buOnq2R+iLkGBt4QBWgl2J75j0eB1"
+    "musicien": false,
+    "infos": "H3iDiOpTYULVfpltPWqOOqpQjekOa8ORAHmaIUg7QWsR+JdRs2vQs6bx4W0z7KVOPtCcuh92btnF4mgemL2Is8Yb2T5Yh/7GuddPD274dUYoZ/DQ/JOevdvBtv5SkpPfBCeadLvy/yEzoKPNfa5V90waK9kDoehZ0YhZ"
   },
   "negrit-keran": {
     "nom": "NEGRIT",
     "prenom": "Keran",
-    "infos": "/ElbFPCnIv3zd70558rfaopftBGQsyw3ZkaBXmftXIF/AlX0MUXmHKz+f1PEsGNISn61oyrwQp6N4aFmlm94zrx1vKw7aWDe1zbtv/85Dop7Xy2K4Li3P9P+JppLrLHZgwQ2Le2G9HCpt4EJwLU="
+    "musicien": false,
+    "infos": "OBTGwd2i1Skr40nRmusSb8HcJqzd9Kux7xYRgxJ3Yun6Bfs04SbUAzuXJa811ROA0QK3e0BwErPyGOa29LWW8IrSEOvquArtetJ1vlN7xR6HXptBVOVE1zyvzYemy62Ps/YUi/iV4EsFzkgFDy4="
   },
   "nabajoth-solenn": {
     "nom": "NABAJOTH",
     "prenom": "Solenn",
-    "infos": "W88CVlLhhsTTHg3x9/HFjLA1mXEIlJn5K/g8+uIF4wYMwadUTdByOtRkI6+caHP4gPwy7j2ZWxi5AAsDHbK+tuv8yIYnxLJ+1J1AJe3Isp62VnpgzgfyY/TjMnhFcO+uFDJbBYmIgaQcODXOQw=="
+    "musicien": false,
+    "infos": "DjGUw9FZGD4W5pmvs36GQQbRX5cJp2F8bXd/0RhoM1mRUy3cFGusBJpPgUZKUwRNdqrwAZNvbilXEKIWhwsavJ/FHHYR0TC7lyVckSf5oYkdBkoYIFdpfBLQvky3RYQI6T30C14le+8FhANX/w=="
   }
 }
