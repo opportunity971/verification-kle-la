@@ -314,6 +314,34 @@
     cursor: pointer;
   }
 
+  /* ===== Groupe WhatsApp des musiciens ===== */
+  .bloc-whatsapp {
+    display: none;
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--ligne);
+  }
+
+  .bloc-whatsapp.visible { display: block; }
+
+  .bloc-whatsapp p {
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: #666;
+  }
+
+  .bouton-whatsapp {
+    display: inline-block;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    background: #1b6e3c;
+    border-radius: 10px;
+    padding: 12px 20px;
+    text-decoration: none;
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .indice-signature path { animation: none; stroke-dashoffset: 0; }
     .zone-signature.invite { animation: none; }
@@ -329,7 +357,7 @@
   <div class="chargement" id="chargement">Chargement…</div>
 
   <div class="formulaire masque" id="formulaire">
-    <h1>Entrez le code adhérent</h1>
+    <h1>Entrez le code administrateur</h1>
     <div class="champ-code" id="champCode">
       <input type="tel" inputmode="numeric" maxlength="1" autocomplete="off">
       <input type="tel" inputmode="numeric" maxlength="1" autocomplete="off">
@@ -357,6 +385,10 @@
       <button type="button" class="bouton-principal" id="btnValiderRemise">Valider</button>
     </div>
     <div class="message-remise" id="messageRemise"></div>
+    <div class="bloc-whatsapp">
+      <p>Vous êtes musicien : rejoignez le groupe WhatsApp.</p>
+      <a class="bouton-whatsapp" href="#" target="_blank" rel="noopener">🎺 Rejoindre le groupe WhatsApp des musiciens</a>
+    </div>
     <button type="button" class="lien-admin" id="btnFermerRemise">Accès administrateur</button>
   </div>
 
@@ -449,6 +481,19 @@
       }
     });
   });
+
+  // Lien d'invitation du groupe WhatsApp des musiciens (à changer ici si le lien est régénéré)
+  const LIEN_WHATSAPP_MUSICIENS = "https://chat.whatsapp.com/HrFEytDUd3RLcmXAhss8hW?s=cl&p=a&iam=2";
+
+  // Affiche le bouton uniquement si adherents.json marque la personne comme musicien
+  // ("musicien": true). Appelé après la saisie du code ou la confirmation du badge.
+  function afficherGroupeMusiciens(personne) {
+    if (!personne || personne.musicien !== true) return;
+    document.querySelectorAll('.bloc-whatsapp').forEach(bloc => {
+      bloc.querySelector('a').href = LIEN_WHATSAPP_MUSICIENS;
+      bloc.classList.add('visible');
+    });
+  }
 
   async function recupererNom(id) {
     try {
@@ -660,6 +705,7 @@
       if (donnees && donnees.ok) {
         blocRemise.classList.remove('visible');
         panneauRemise.classList.add('fait');   // on ne garde que le message de remerciement
+        recupererNom(identifiant).then(afficherGroupeMusiciens);
         if (donnees.mail === 'oui') {
           afficherMessageRemise('Merci ! Votre récépissé vient de vous être envoyé par mail.', true);
         } else if (donnees.mail === 'en attente') {
@@ -670,6 +716,7 @@
       } else if (donnees && donnees.deja) {
         blocRemise.classList.remove('visible');
         panneauRemise.classList.add('fait');
+        recupererNom(identifiant).then(afficherGroupeMusiciens);
         afficherMessageRemise('La réception de ce badge a déjà été confirmée.', true);
       } else {
         afficherMessageRemise("Impossible d'enregistrer la confirmation. Réessayez ou contactez l'association.");
